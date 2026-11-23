@@ -3,7 +3,7 @@ import { Store } from 'lucide-react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
-import { useProducts } from '@/hooks/useProducts'
+import { useProducts } from '@/features/catalog/hooks/useProducts'
 import { useShop } from '@/hooks/useShops'
 import type { Shop } from '@/types/marketplace'
 import { buttonStyles } from '@/components/ui/button-styles'
@@ -52,12 +52,12 @@ function ShopProfile({ shop }: { shop: Shop }) {
   return (
     <>
       <ShopProfileHeader shop={shop} />
-      <ShopSectionNav productCount={products.data?.length} />
+      <ShopSectionNav productCount={products.data?.total} />
       <Container className="space-y-16 py-12 sm:space-y-20 sm:py-16">
-        <ShopOverview shop={shop} productCount={products.data?.length} />
+        <ShopOverview shop={shop} productCount={products.data?.total} />
         <ShopProducts
           shopName={shop.name}
-          products={products.data}
+          products={products.data?.items}
           isPending={products.isPending}
           isError={products.isError}
           onRetry={() => void products.refetch()}

@@ -6,6 +6,7 @@ import { ShopCard, ShopCardSkeleton } from '@/components/marketplace/ShopCard'
 import { AsyncGrid } from '@/components/ui/AsyncGrid'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
+import { EmptyState } from '@/components/ui/EmptyState'
 import { SearchField } from '@/components/ui/SearchField'
 import { ShopFiltersPanel } from './ShopFiltersPanel'
 
@@ -92,19 +93,17 @@ export function ShopsPage() {
 
 function NoResults({ onClear, canClear }: { onClear: () => void; canClear: boolean }) {
   return (
-    <div className="flex flex-col items-center rounded-lg border border-dashed border-line bg-white px-6 py-16 text-center">
-      <span className="flex size-14 items-center justify-center rounded-full bg-beige text-brown">
-        <SearchX className="size-6" aria-hidden="true" />
-      </span>
-      <h2 className="mt-5 text-2xl font-semibold">No shops match your search</h2>
-      <p className="mt-2 max-w-md text-muted">
-        Try a different keyword, choose another city or browse all categories.
-      </p>
-      {canClear && (
-        <Button variant="secondary" className="mt-6" onClick={onClear}>
-          Clear all filters
-        </Button>
-      )}
-    </div>
+    <EmptyState
+      icon={SearchX}
+      title="No shops match your search"
+      description="Try a different keyword, choose another city or browse all categories."
+      action={
+        canClear && (
+          <Button variant="secondary" onClick={onClear}>
+            Clear all filters
+          </Button>
+        )
+      }
+    />
   )
 }

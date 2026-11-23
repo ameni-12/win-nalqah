@@ -1,12 +1,12 @@
 import { ROUTES } from '@/config/routes'
-import { useProducts } from '@/hooks/useProducts'
+import { useProducts } from '@/features/catalog/hooks/useProducts'
 import { ProductCard, ProductCardSkeleton } from '@/components/marketplace/ProductCard'
 import { AsyncGrid } from '@/components/ui/AsyncGrid'
 import { Container } from '@/components/ui/Container'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 
 export function PopularProductsSection() {
-  const { data, isPending, isError, refetch } = useProducts({ sort: 'popular', limit: 8 })
+  const { data, isPending, isError, refetch } = useProducts({ sort: 'popular', pageSize: 8 })
 
   return (
     <section aria-labelledby="products-title" className="py-16 sm:py-20">
@@ -20,7 +20,7 @@ export function PopularProductsSection() {
         />
         <AsyncGrid
           className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4"
-          items={data}
+          items={data?.items}
           isPending={isPending}
           isError={isError}
           onRetry={() => void refetch()}

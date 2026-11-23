@@ -1,9 +1,8 @@
 import { X } from 'lucide-react'
-import { useCategories } from '@/hooks/useCategories'
+import { CategoryChips } from '@/components/marketplace/CategoryChips'
 import type { ShopFilters } from '@/hooks/useShopFilters'
 import { useShopCities } from '@/hooks/useShops'
 import { isShopSort, SHOP_SORT_OPTIONS } from '@/lib/shop-query'
-import { FilterChip } from '@/components/ui/FilterChip'
 import { SelectField } from '@/components/ui/SelectField'
 
 interface ShopFiltersPanelProps {
@@ -14,27 +13,13 @@ interface ShopFiltersPanelProps {
 }
 
 export function ShopFiltersPanel({ filters, onChange, onClear, hasActiveFilters }: ShopFiltersPanelProps) {
-  const { data: categories = [] } = useCategories()
   const { data: cities = [] } = useShopCities()
 
   const cityOptions = [{ value: '', label: 'All cities' }, ...cities.map((city) => ({ value: city, label: city }))]
 
   return (
     <div className="space-y-5">
-      <div role="group" aria-label="Filter by category" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
-        <FilterChip selected={!filters.category} onClick={() => onChange('category', '')}>
-          All categories
-        </FilterChip>
-        {categories.map((category) => (
-          <FilterChip
-            key={category.id}
-            selected={filters.category === category.slug}
-            onClick={() => onChange('category', filters.category === category.slug ? '' : category.slug)}
-          >
-            {category.name}
-          </FilterChip>
-        ))}
-      </div>
+      <CategoryChips value={filters.category} onChange={(slug) => onChange('category', slug)} />
 
       <div className="flex flex-wrap items-end gap-3">
         <SelectField

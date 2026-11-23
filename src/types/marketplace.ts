@@ -25,8 +25,15 @@ export interface OpeningHoursEntry {
 
 export interface ShopContact {
   phone?: string
+  /** International format without "+", e.g. "216XXXXXXXX"; used for wa.me links. */
+  whatsapp?: string
   email?: string
   website?: string
+}
+
+export interface RatingSummary {
+  average: number
+  count: number
 }
 
 export interface SocialLink {
@@ -54,24 +61,72 @@ export interface Shop {
   openingHours?: OpeningHoursEntry[]
   contact?: ShopContact
   socialLinks?: SocialLink[]
+  /** Populated once reviews exist (phase 3). */
+  rating?: RatingSummary
 }
 
 export type ShopSummary = Pick<Shop, 'id' | 'slug' | 'name'>
+
+export interface ProductVariant {
+  id: string
+  sku: string
+  /** Display label, e.g. "28 cm" or "Large · Blue". */
+  label: string
+  /** Structured options, e.g. { Size: "28 cm" }. */
+  attributes: Record<string, string>
+  /** Price in Tunisian dinars (TND). */
+  price: number
+  stock: number
+}
 
 export interface Product {
   id: string
   slug: string
   name: string
   description: string
-  /** Price in Tunisian dinars (TND). */
+  /** First image is the cover. */
+  images: string[]
+  /** Lowest variant price, in TND (denormalised for listing and sorting). */
   price: number
-  imageUrl?: string
-  availability: ProductAvailability
+  /** Always at least one variant; single-option products use one "Standard" variant. */
+  variants: ProductVariant[]
+  /** Produced after ordering; stock does not limit availability. */
+  madeToOrder: boolean
   category: CategorySummary
   shop: ShopSummary
+  /** ISO 8601 creation date. */
+  createdAt: string
+  rating?: RatingSummary
 }
 
+/** Derived from variant stock and `madeToOrder`; never stored. */
 export type ProductAvailability = 'in_stock' | 'low_stock' | 'out_of_stock' | 'made_to_order'
+
+export interface ServiceAvailabilityRule {
+  /** 0 = Sunday … 6 = Saturday. */
+  weekday: number
+  /** "HH:mm", local time. */
+  start: string
+  end: string
+}
+
+/** Bookable service (catalogue in phase 1.4, booking in phase 3). */
+export interface Service {
+  id: string
+  slug: string
+  name: string
+  description: string
+  images: string[]
+  /** Price in TND; null when quoted on request. */
+  price: number | null
+  durationMinutes: number
+  /** Parallel bookings allowed per slot. */
+  capacity: number
+  availability: ServiceAvailabilityRule[]
+  category: CategorySummary
+  shop: ShopSummary
+  createdAt: string
+}
 
 export interface PaginatedResponse<T> {
   items: T[]
@@ -92,9 +147,17 @@ export interface ShopQuery {
   pageSize?: number
 }
 
+export type ProductSort = 'popular' | 'newest' | 'price_asc' | 'price_desc'
+
 export interface ProductQuery {
+  search?: string
   category?: string
   shopId?: string
-  sort?: 'popular' | 'newest'
-  limit?: number
+  minPrice?: number
+  maxPrice?: number
+  /** Exclude out-of-stock products (made-to-order products are kept). */
+  inStock?: boolean
+  sort?: ProductSort
+  page?: number
+  pageSize?: number
 }

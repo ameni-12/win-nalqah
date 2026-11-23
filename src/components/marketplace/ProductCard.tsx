@@ -4,6 +4,7 @@ import { paths } from '@/config/routes'
 import { cn } from '@/lib/cn'
 import { formatPrice } from '@/lib/format'
 import type { Product } from '@/types/marketplace'
+import { getProductAvailability } from '@/features/catalog/lib/product-availability'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { availabilityStyles } from './availability'
 
@@ -15,14 +16,15 @@ interface ProductCardProps {
 }
 
 export function ProductCard({ product, showShop = true, showDescription = false }: ProductCardProps) {
-  const availability = availabilityStyles[product.availability]
-  const isUnavailable = product.availability === 'out_of_stock'
+  const status = getProductAvailability(product)
+  const availability = availabilityStyles[status]
+  const isUnavailable = status === 'out_of_stock'
 
   return (
     <article className="group relative flex h-full flex-col">
       <div className="relative overflow-hidden rounded-lg bg-beige-200">
         <MediaImage
-          src={product.imageUrl}
+          src={product.images[0]}
           alt={product.name}
           fallbackIcon={Package}
           className={cn(
@@ -38,7 +40,7 @@ export function ProductCard({ product, showShop = true, showDescription = false 
       <div className="flex flex-1 flex-col pt-4">
         <p className="text-xs font-semibold tracking-wide text-brown uppercase">{product.category.name}</p>
         <h3 className="mt-1.5 font-sans text-base leading-snug font-semibold text-navy">
-          <Link to={paths.product(product.slug)} className="after:absolute after:inset-0 group-hover:underline">
+          <Link to={paths.product(product.id)} className="after:absolute after:inset-0 group-hover:underline">
             {product.name}
           </Link>
         </h3>
@@ -54,7 +56,10 @@ export function ProductCard({ product, showShop = true, showDescription = false 
           </p>
         )}
         {showDescription && <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-muted">{product.description}</p>}
-        <p className="mt-auto pt-3 text-lg font-semibold text-navy">{formatPrice(product.price)}</p>
+        <p className="mt-auto pt-3 text-lg font-semibold text-navy">
+          {product.variants.length > 1 && <span className="text-sm font-medium text-muted">From </span>}
+          {formatPrice(product.price)}
+        </p>
       </div>
     </article>
   )

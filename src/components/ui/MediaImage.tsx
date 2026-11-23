@@ -6,10 +6,12 @@ interface MediaImageProps {
   alt: string
   className?: string
   fallbackIcon?: LucideIcon
+  /** Load immediately with high priority (above-the-fold hero images). */
+  priority?: boolean
 }
 
 /** Cover image that falls back to a branded placeholder when no image is available. */
-export function MediaImage({ src, alt, className, fallbackIcon: FallbackIcon = ImageOff }: MediaImageProps) {
+export function MediaImage({ src, alt, className, fallbackIcon: FallbackIcon = ImageOff, priority = false }: MediaImageProps) {
   if (!src) {
     return (
       <div className={cn('flex items-center justify-center bg-beige-200 text-brown/60', className)} role="img" aria-label={alt}>
@@ -18,5 +20,14 @@ export function MediaImage({ src, alt, className, fallbackIcon: FallbackIcon = I
     )
   }
 
-  return <img src={src} alt={alt} loading="lazy" decoding="async" className={cn('object-cover', className)} />
+  return (
+    <img
+      src={src}
+      alt={alt}
+      loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : undefined}
+      decoding="async"
+      className={cn('object-cover', className)}
+    />
+  )
 }

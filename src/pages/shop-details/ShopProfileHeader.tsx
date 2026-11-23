@@ -29,6 +29,7 @@ export function ShopProfileHeader({ shop }: { shop: Shop }) {
             src={shop.imageUrl}
             alt={`${shop.name} — shop photo`}
             fallbackIcon={Store}
+            priority
             className="aspect-[16/9] w-full sm:aspect-[21/8]"
           />
         </div>
