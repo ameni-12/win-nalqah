@@ -1,0 +1,28 @@
+Temporary development images from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:<name>).
+Resized and converted to WebP. Replace with seller-uploaded images once the backend exists.
+
+hero/medina-store.webp           A_store_in_the_old_medina_of_Tunis.jpg                               CC BY-SA 4.0
+hero/nabeul-ceramist.webp        Ceramist_in_Nabeul_painting_a_plate.jpg                              CC BY-SA 2.0
+hero/nabeul-plate.webp           Medium_Nabeul_plate.jpg                                              CC0
+mock/product-nabeul-plate.webp   Medium_Nabeul_plate.jpg                                              CC0
+mock/product-mini-tajine.webp    Miniature_tajine_and_stand.jpg                                       CC0
+mock/product-harissa.webp        Harissa_in_a_jar_(vertical).jpg                                      CC BY 3.0
+mock/product-dates.webp          Dates_from_Douz.jpg                                                  CC BY-SA 4.0
+mock/product-oil-honey.webp      Olive_oil_and_honey.jpg                                              CC BY-SA 4.0
+mock/product-silk-tassel.webp    Artisan_jewelry,_Tunisia_Tunis_Photographed_by_Brahim_Guedich-2344.jpg CC BY-SA 4.0
+mock/product-tabouna-bread.webp  Breads_of_Tunisia.jpg                                                CC BY-SA 2.0
+mock/product-jebba.webp          Jebba_from_Tunisia.JPG                                               CC BY-SA 4.0
+mock/product-makroudh.webp       Makroudh_Pâtisserie_tunisienne_08.jpg                                CC BY-SA 4.0
+mock/shop-nabeul-pottery.webp    Potteries_in_Nabeul.jpg                                              CC BY-SA 2.0
+mock/shop-chechia.webp           Chechia_Maker_in_his_shop.jpg                                        CC BY-SA 4.0
+mock/shop-perfume.webp           Perfume_shop_in_the_old_medina_of_Tunis.jpg                          CC BY-SA 4.0
+mock/shop-kairouan-carpets.webp  Kairouan_carpets_shop.jpg                                            CC BY 2.0
+mock/shop-hergla-bakery.webp     Traditional_bakery,_fresh_bread_from_the_bakery_in_Hergla,_,Tunisia.jpg CC BY-SA 4.0
+mock/shop-sousse-jewelry.webp    A_young_man_designs_jewelry_in_medina_of_Souse,_Tunisia.jpg          CC BY-SA 4.0
+mock/shop-guellala-pottery.webp  Guellala_shop.jpg                                                    Public domain
+
+mock/shop-sfax-grocer.webp       Epiciers.jpg                                                         CC BY-SA 4.0
+mock/shop-douz-spices.webp       Spice_shop_at_Douz_1.jpg                                             CC BY-SA 4.0
+mock/shop-gabes-henna.webp       Feuilles_de_henne_Gabes_Tunisie_souk_Jara_01.jpg (accented)          CC0
+mock/shop-sousse-dressmaker.webp Dressmaker_in_the_old_medina_off_Sousse,_Tunisia.jpg                 CC BY-SA 4.0
+mock/shop-tunis-tailor.webp      The_tailor_01.jpg                                                    CC BY-SA 4.0
