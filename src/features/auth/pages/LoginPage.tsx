@@ -1,4 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod'
+import { useQuery } from '@tanstack/react-query'
 import { Loader2, ShoppingBag, Store } from 'lucide-react'
 import { useForm } from 'react-hook-form'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
@@ -6,10 +7,9 @@ import { ROUTES, safeRedirect } from '@/config/routes'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { getErrorMessage } from '@/lib/api-error'
 import { toast } from '@/lib/toast-store'
-import { DEMO_ACCOUNTS, DEMO_PASSWORD } from '@/mocks/db'
-import { env } from '@/config/env'
 import { Button } from '@/components/ui/Button'
 import { TextField } from '@/components/ui/TextField'
+import { getDemoAccounts, type DemoAccount } from '../api/auth.service'
 import { AuthLayout } from '../components/AuthLayout'
 import { useLogin, useSession } from '../hooks/useSession'
 import { loginSchema, type LoginValues } from '../lib/auth-schemas'
@@ -21,6 +21,7 @@ export function LoginPage() {
   const navigate = useNavigate()
   const { isAuthenticated } = useSession()
   const loginMutation = useLogin()
+  const { data: demoAccounts = [] } = useQuery({ queryKey: ['auth', 'demo-accounts'], queryFn: getDemoAccounts, staleTime: Infinity })
 
   const {
     register,
@@ -40,9 +41,9 @@ export function LoginPage() {
     }),
   )
 
-  const fillDemo = (email: string) => {
-    setValue('email', email, { shouldValidate: true })
-    setValue('password', DEMO_PASSWORD, { shouldValidate: true })
+  const fillDemo = (account: DemoAccount) => {
+    setValue('email', account.email, { shouldValidate: true })
+    setValue('password', account.password, { shouldValidate: true })
   }
 
   const registerLink = params.get('redirect') ? `${ROUTES.register}?redirect=${encodeURIComponent(redirectTo)}` : ROUTES.register
@@ -59,26 +60,27 @@ export function LoginPage() {
         </>
       }
     >
-      {env.useMocks && (
+      {demoAccounts.length > 0 && (
         <div className="mb-6 rounded-xl border border-dashed border-turquoise/50 bg-turquoise-50 p-4">
           <p className="text-sm font-semibold text-navy">Try a demo account</p>
           <div className="mt-3 grid grid-cols-2 gap-2">
-            <button
-              type="button"
-              onClick={() => fillDemo(DEMO_ACCOUNTS.customer)}
-              className="flex items-center gap-2 rounded-lg bg-white px-3 py-2.5 text-left text-sm font-medium text-ink ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-turquoise"
-            >
-              <ShoppingBag className="size-4 text-turquoise-700" aria-hidden="true" />
-              Customer
-            </button>
-            <button
-              type="button"
-              onClick={() => fillDemo(DEMO_ACCOUNTS.seller)}
-              className="flex items-center gap-2 rounded-lg bg-white px-3 py-2.5 text-left text-sm font-medium text-ink ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-turquoise"
-            >
-              <Store className="size-4 text-brown" aria-hidden="true" />
-              Seller
-            </button>
+            {demoAccounts.map((account) => {
+              const Icon = account.role === 'seller' ? Store : ShoppingBag
+              return (
+                <button
+                  key={account.email}
+                  type="button"
+                  onClick={() => fillDemo(account)}
+                  className="flex items-center gap-2 rounded-lg bg-white px-3 py-2.5 text-left text-sm font-medium text-ink ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-turquoise"
+                >
+                  <Icon
+                    className={account.role === 'seller' ? 'size-4 text-brown' : 'size-4 text-turquoise-700'}
+                    aria-hidden="true"
+                  />
+                  {account.role === 'seller' ? 'Seller' : 'Customer'}
+                </button>
+              )
+            })}
           </div>
         </div>
       )}

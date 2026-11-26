@@ -69,6 +69,22 @@ export const cartActions = {
   remove(variantId: string) {
     setState({ items: state.items.filter((line) => line.variantId !== variantId) })
   },
+  /**
+   * Accepts a server quote: updates prices and stock limits, trims quantities to what's available
+   * and removes lines that can no longer be ordered.
+   */
+  applyQuote(quote: { lines: { variantId: string; status: string; price: number; available: number | null }[] }) {
+    const byVariant = new Map(quote.lines.map((line) => [line.variantId, line]))
+    setState({
+      items: state.items.flatMap((item) => {
+        const line = byVariant.get(item.variantId)
+        if (!line) return [item]
+        if (line.status === 'unavailable' || line.available === 0) return []
+        const quantity = line.available === null ? item.quantity : Math.min(item.quantity, line.available)
+        return [{ ...item, price: line.price, maxQuantity: line.available, quantity }]
+      }),
+    })
+  },
   clearShop(shopId: string) {
     setState({ items: state.items.filter((line) => line.shop.id !== shopId) })
   },

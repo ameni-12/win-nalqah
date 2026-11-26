@@ -1,4 +1,4 @@
-import type { ShopSummary } from './marketplace'
+import type { ServiceSlot, ShopSummary } from './marketplace'
 
 export type UserRole = 'customer' | 'seller'
 
@@ -74,7 +74,8 @@ export interface DeliveryAddress {
 
 export interface OrderInput {
   shopId: string
-  items: Pick<OrderItem, 'productId' | 'variantId' | 'quantity'>[]
+  /** Lines with the unit price the customer saw; the server rejects the order if prices changed. */
+  items: Pick<OrderItem, 'productId' | 'variantId' | 'quantity' | 'price'>[]
   fulfilment: FulfilmentMethod
   contact: { name: string; phone: string }
   address?: DeliveryAddress
@@ -100,3 +101,37 @@ export interface Order {
   note?: string
   createdAt: string
 }
+
+export type ReservationStatus = 'pending' | 'confirmed' | 'proposed' | 'declined' | 'cancelled' | 'completed'
+
+export interface ReservationInput {
+  serviceId: string
+  /** Local start time of the chosen slot, "YYYY-MM-DDTHH:mm". */
+  slotStart: string
+  /** Seats taken in the slot (group workshops); 1 for private services. */
+  partySize: number
+  contact: { name: string; phone: string }
+  note?: string
+}
+
+export interface Reservation {
+  id: string
+  /** Human-friendly reference, e.g. "WR-204913". */
+  number: string
+  userId: string
+  /** Snapshot at booking time. */
+  service: { id: string; name: string; image?: string; durationMinutes: number; price: number | null }
+  shop: ShopSummary
+  slot: ServiceSlot
+  /** Set when the shop suggests another time (status "proposed"). */
+  proposedSlot?: ServiceSlot
+  partySize: number
+  status: ReservationStatus
+  history: { status: ReservationStatus; at: string; note?: string }[]
+  contact: { name: string; phone: string }
+  note?: string
+  createdAt: string
+}
+
+/** Seats already taken per slot start, for the availability picker. */
+export type SlotOccupancy = Record<string, number>
