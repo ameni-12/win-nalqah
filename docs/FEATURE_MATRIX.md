@@ -36,10 +36,10 @@ Roles: **G** guest · **C** customer · **S** seller · **A** admin. Phase refer
 | Feature | C | S | A | Phase | Status |
 |---|---|---|---|---|---|
 | Shop-scoped cart: add, quantity, stock check, remove | ✓ | | | 3 | ✅ |
-| Checkout: pickup/delivery, payment method (COD, on pickup) | ✓ | | | 3 | ✅ |
+| Checkout: pickup/delivery, payment method (COD, on pickup), re-pricing on change | ✓ | | | 3 | ✅ |
 | Order tracking + history, cancel while allowed | ✓ | view own shop | view all | 3 | ✅ customer side |
-| Service booking: pick date/slot, request reservation | ✓ | | | 3 | 🟡 slot picker, no request yet |
-| Reservation tracking: accept/decline alternative, cancel | ✓ | | view all | 3 | ⬜ |
+| Service booking: pick date/slot, request reservation | ✓ | | | 3 | ✅ live seats, capacity checks |
+| Reservation tracking: accept/decline alternative, cancel, add to calendar | ✓ | | view all | 3 | ✅ |
 | Reviews & ratings (verified purchase/booking) | ✓ | reply | moderate | 3 | ⬜ |
 | Favorites (products, services, shops) | ✓ | | | 3 | ✅ |
 | Messaging with shop | ✓ | ✓ | read on report | 3 (UI) / 7 (real-time) | ⬜ |
