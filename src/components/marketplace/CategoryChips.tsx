@@ -1,4 +1,4 @@
-import { useCategories } from '@/hooks/useCategories'
+import { useCategories } from '@/features/catalog/hooks/useCategories'
 import { FilterChip } from '@/components/ui/FilterChip'
 
 interface CategoryChipsProps {

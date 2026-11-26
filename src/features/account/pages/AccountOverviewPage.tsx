@@ -1,5 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod'
-import { ArrowRight, Heart, Loader2, ReceiptText, Store, Truck, type LucideIcon } from 'lucide-react'
+import { ArrowRight, CalendarDays, Heart, Loader2, ReceiptText, Store, Truck, type LucideIcon } from 'lucide-react'
 import { useForm } from 'react-hook-form'
 import { Link } from 'react-router-dom'
 import { paths, ROUTES } from '@/config/routes'
@@ -12,6 +12,8 @@ import { profileSchema, type ProfileValues } from '@/features/auth/lib/auth-sche
 import { useFavorites } from '@/features/favorites/hooks/useFavorites'
 import { OrderStatusBadge } from '@/features/orders/components/OrderStatusBadge'
 import { useMyOrders } from '@/features/orders/hooks/useOrders'
+import { useMyReservations } from '@/features/reservations/hooks/useReservations'
+import { isActiveReservation } from '@/features/reservations/lib/reservation-rules'
 import { isActiveOrder } from '@/features/orders/lib/order-status'
 import { Button } from '@/components/ui/Button'
 import { TextField } from '@/components/ui/TextField'
@@ -20,6 +22,7 @@ export function AccountOverviewPage() {
   useDocumentTitle('My account')
   const { user } = useSession()
   const { data: orders } = useMyOrders()
+  const { data: reservations } = useMyReservations()
   const favorites = useFavorites()
   if (!user) return null
 
@@ -27,27 +30,34 @@ export function AccountOverviewPage() {
   const stats: { label: string; value: string | number; icon: LucideIcon; to: string }[] = [
     { label: 'Orders', value: orders?.length ?? '—', icon: ReceiptText, to: ROUTES.orders },
     { label: 'In progress', value: orders ? activeOrders.length : '—', icon: Truck, to: ROUTES.orders },
+    {
+      label: 'Bookings',
+      value: reservations ? reservations.filter(isActiveReservation).length : '—',
+      icon: CalendarDays,
+      to: ROUTES.reservations,
+    },
     { label: 'Favorites', value: favorites.length, icon: Heart, to: ROUTES.favorites },
   ]
 
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_24rem]">
       <div className="space-y-8">
-        <dl className="grid grid-cols-3 gap-3">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Account summary">
           {stats.map((stat) => (
-            <Link
-              key={stat.label}
-              to={stat.to}
-              className="group rounded-xl border border-line bg-white p-4 transition-all hover:-translate-y-0.5 hover:shadow-card sm:p-5"
-            >
-              <dt className="flex items-center gap-2 text-xs font-semibold tracking-wide text-muted uppercase">
-                <stat.icon className="size-4 text-turquoise-700" aria-hidden="true" />
-                {stat.label}
-              </dt>
-              <dd className="mt-2 font-display text-3xl font-semibold text-navy">{stat.value}</dd>
-            </Link>
+            <li key={stat.label}>
+              <Link
+                to={stat.to}
+                className="group block h-full rounded-xl border border-line bg-white p-4 transition-all hover:-translate-y-0.5 hover:shadow-card sm:p-5"
+              >
+                <span className="flex items-center gap-2 text-xs font-semibold tracking-wide text-muted uppercase">
+                  <stat.icon className="size-4 text-turquoise-700" aria-hidden="true" />
+                  {stat.label}
+                </span>
+                <span className="mt-2 block font-display text-3xl font-semibold text-navy">{stat.value}</span>
+              </Link>
+            </li>
           ))}
-        </dl>
+        </ul>
 
         {user.role === 'seller' && (
           <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-amber/30 to-beige p-6">

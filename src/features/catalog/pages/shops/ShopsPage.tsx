@@ -1,6 +1,6 @@
 import { SearchX } from 'lucide-react'
-import { useShopFilters } from '@/hooks/useShopFilters'
-import { useInfiniteShops } from '@/hooks/useShops'
+import { useShopFilters } from '@/features/catalog/hooks/useShopFilters'
+import { useInfiniteShops } from '@/features/catalog/hooks/useShops'
 import { cn } from '@/lib/cn'
 import { ShopCard, ShopCardSkeleton } from '@/components/marketplace/ShopCard'
 import { AsyncGrid } from '@/components/ui/AsyncGrid'

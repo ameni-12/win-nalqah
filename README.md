@@ -19,6 +19,7 @@ npm run dev        # http://localhost:5173
 | `npm run build` | Type-check and production build to `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | ESLint |
+| `npm test` | Unit tests (Vitest); `npm run test:watch` while developing |
 
 ### Environment
 
@@ -35,7 +36,7 @@ Password for both: `demo1234` (also one click away on the login page).
 
 | Role | Email |
 |---|---|
-| Customer (has a past order) | `amira@demo.example` |
+| Customer (has a past order and booking) | `amira@demo.example` |
 | Seller | `lella@demo.example` |
 
 You can also register new accounts. Mock data is stored in your browser's `localStorage`; clear site data to reset it.
@@ -54,12 +55,18 @@ You can also register new accounts. Mock data is stored in your browser's `local
 - **Cart** grouped by shop, with a free-delivery progress bar (free from 150 DT).
 - **Checkout** per shop: home delivery with cash on delivery, or pickup in store.
 - **Order tracking** with a live status timeline. New orders move from confirmed to shipped over about 5 minutes (simulated seller), and can be cancelled while pending or confirmed.
+- If a price or stock level changes after you add an item, **checkout explains the change** and asks you to accept it before ordering.
 
-**Coming next:** service bookings and reservations, the seller dashboard, then admin, backend and AI features.
+**Service bookings**
+- Pick a day and time over the next two weeks. Slots show live seats left, full slots are disabled, and group workshops let you choose how many people.
+- Send a booking request (no payment; you pay at the shop). The simulated shop answers after about 20 seconds: it confirms, or, for private appointments from 16:00, suggests an earlier time you can accept or decline.
+- **My reservations** shows upcoming, past and cancelled bookings, with cancel and **Add to calendar** (.ics).
+
+**Coming next:** seller onboarding and the seller dashboard, then admin, backend and AI features.
 
 ## Tech stack
 
-React 19 · TypeScript · Vite · Tailwind CSS v4 · React Router 7 (lazy routes) · TanStack Query · React Hook Form + Zod · Axios · lucide-react.
+React 19 · TypeScript · Vite · Tailwind CSS v4 · React Router 7 (lazy routes) · TanStack Query · React Hook Form + Zod · Axios · lucide-react · Vitest.
 
 ## Project structure
 
@@ -71,13 +78,16 @@ src/
     account/      account layout and overview
     auth/         login, register, session, RequireAuth
     cart/         cart store and drawer
-    catalog/      products, services, categories
+    catalog/      shops, products, services, categories
     favorites/    favorites API, heart button, page
-    orders/       checkout, orders list, order details
+    home/         landing page sections
+    orders/       checkout (with re-pricing), orders list, order details
+    reservations/ booking rules, booking dialog, reservations pages, calendar export
     search/       global search page and command palette
   components/     shared UI (ui/), layout (Navbar, Footer, AccountMenu), marketplace cards
-  pages/          home, shops and shop details (moving into features/ when next touched)
-  mocks/          TEMPORARY data and the localStorage "database" (db.ts)
+  pages/          app-level pages (error, not found)
+  mocks/          TEMPORARY mock backend: data, localStorage "database" (db.ts), simulations
+  test/           shared test fixtures
   lib/ hooks/ types/
 ```
 
@@ -87,17 +97,23 @@ Pages never touch mock data directly. Each feature calls a **service** (`feature
 
 ```ts
 export async function getServices(query) {
-  if (env.useMocks) return mockResponse(applyServiceQuery(mockServices, query))
+  if (env.useMocks) {
+    const { mockResponse, mockServices, paginate } = await loadMocks()
+    return mockResponse(paginate(applyServiceQuery(mockServices, query), query.page, query.pageSize))
+  }
   const { data } = await apiClient.get('/services', { params: query })
   return data
 }
 ```
 
+Mocks are only reachable through `loadMocks()` (a dynamic import), so a build with `VITE_USE_MOCKS=false` never downloads them. Business rules (slot generation, booking validation, cart re-pricing, order status steps) are pure functions in `features/*/lib/`, shared by the UI and the mock backend and covered by unit tests.
+
 Services define the contract the backend must implement. Connecting the backend means implementing the same endpoints and setting `VITE_USE_MOCKS=false`, with no page changes. Server state goes through TanStack Query hooks (`use*.ts`, with query-key factories). The cart is client state (`cart-store.ts`, persisted per device). Toasts use a small store (`lib/toast-store.ts`).
 
 ### Conventions
 
-- Mock data lives only in `src/mocks/` and is marked temporary. Never use real contact details (use `.example` domains).
+- Mock data lives only in `src/mocks/` and is imported only through `loadMocks()`. Never use real contact details (use `.example` domains).
+- New business rules get a unit test next to them (`*.test.ts`).
 - Forms use React Hook Form + Zod schemas; validation messages are user-facing sentences.
 - Prices are in TND; format with `formatPrice` / `formatServicePrice` from `lib/format.ts`.
 - Accessibility: labelled controls, keyboard support for menus, dialogs and radio groups, and reduced-motion respected for animations.

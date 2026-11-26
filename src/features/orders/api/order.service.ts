@@ -3,41 +3,53 @@ import { deliveryFeeFor } from '@/config/commerce'
 import { env } from '@/config/env'
 import { ApiError } from '@/lib/api-error'
 import { apiClient } from '@/lib/api-client'
-import { currentUserId, db, newId } from '@/mocks/db'
-import { advanceMockOrder } from '@/mocks/order-simulation'
-import { mockProducts } from '@/mocks/products'
-import { mockResponse } from '@/mocks/utils'
+import { loadMocks } from '@/lib/mock-loader'
 import type { Order, OrderInput, OrderItem } from '@/types/account'
-import { getVariantAvailability, isPurchasable } from '@/features/catalog/lib/product-availability'
+import { buildCartQuote, type CartQuote, type QuoteRequestLine } from '../lib/cart-quote'
 import { CANCELLABLE_STATUSES } from '../lib/order-status'
 
-function requireUser(): string {
-  const userId = currentUserId()
+type Mocks = Awaited<ReturnType<typeof loadMocks>>
+
+function requireUser(mocks: Mocks): string {
+  const userId = mocks.currentUserId()
   if (!userId) throw new ApiError(401, 'Your session has expired. Please log in again.')
   return userId
 }
 
 /** Mock: applies simulated progress, persists it, and returns the signed-in user's orders. */
-function loadUserOrders(userId: string): Order[] {
-  const all = db.orders.all().map((order) => advanceMockOrder(order))
-  db.orders.save(all)
+function loadUserOrders(mocks: Mocks, userId: string): Order[] {
+  const all = mocks.db.orders.all().map((order) => mocks.advanceMockOrder(order))
+  mocks.db.orders.save(all)
   return all.filter((order) => order.userId === userId).sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 }
 
-/** Prices and stock are always re-checked server-side; the cart snapshot is never trusted. */
+/** Re-prices a shop's cart against current catalogue data (POST /orders/quote). */
+export async function quoteCart(shopId: string, items: QuoteRequestLine[]): Promise<CartQuote> {
+  if (env.useMocks) {
+    const { mockProducts, mockResponse } = await loadMocks()
+    return mockResponse(buildCartQuote(mockProducts, shopId, items), 250)
+  }
+
+  const { data } = await apiClient.post<CartQuote>('/orders/quote', { shopId, items })
+  return data
+}
+
+/** Prices and stock are re-checked server-side; a cart that changed since it was quoted is rejected (409). */
 export async function placeOrder(input: OrderInput): Promise<Order> {
   if (env.useMocks) {
-    await mockResponse(null, 900)
-    const userId = requireUser()
+    const mocks = await loadMocks()
+    await mocks.mockResponse(null, 900)
+    const userId = requireUser(mocks)
     if (!input.items.length) throw new ApiError(400, 'Your cart for this shop is empty.')
 
+    const quote = buildCartQuote(mocks.mockProducts, input.shopId, input.items)
+    if (quote.hasChanges) {
+      throw new ApiError(409, 'Some prices or stock levels changed while you were checking out. Please review your order.')
+    }
+
     const items: OrderItem[] = input.items.map((line) => {
-      const product = mockProducts.find((item) => item.id === line.productId && item.shop.id === input.shopId)
-      const variant = product?.variants.find((item) => item.id === line.variantId)
-      if (!product || !variant) throw new ApiError(409, 'An item in your cart is no longer available. Please review your cart.')
-      if (!isPurchasable(getVariantAvailability(product, variant)) || (!product.madeToOrder && line.quantity > variant.stock)) {
-        throw new ApiError(409, `Only ${variant.stock} × ${product.name} (${variant.label}) left. Please update your cart.`)
-      }
+      const product = mocks.mockProducts.find((item) => item.id === line.productId)!
+      const variant = product.variants.find((item) => item.id === line.variantId)!
       return {
         productId: product.id,
         variantId: variant.id,
@@ -49,15 +61,15 @@ export async function placeOrder(input: OrderInput): Promise<Order> {
       }
     })
 
-    const subtotal = items.reduce((sum, item) => sum + item.price * item.quantity, 0)
+    const subtotal = quote.subtotal
     const deliveryFee = deliveryFeeFor(subtotal, input.fulfilment)
-    const product = mockProducts.find((item) => item.id === items[0].productId)
+    const shop = mocks.mockProducts.find((item) => item.id === items[0].productId)!.shop
     const now = new Date().toISOString()
     const order: Order = {
-      id: newId('order'),
-      number: `WN-${String(Math.floor(100000 + Math.random() * 900000))}`,
+      id: mocks.newId('order'),
+      number: mocks.newReference('WN'),
       userId,
-      shop: product!.shop,
+      shop,
       items,
       subtotal,
       deliveryFee,
@@ -71,7 +83,7 @@ export async function placeOrder(input: OrderInput): Promise<Order> {
       note: input.note || undefined,
       createdAt: now,
     }
-    db.orders.save([...db.orders.all(), order])
+    mocks.db.orders.save([...mocks.db.orders.all(), order])
     return order
   }
 
@@ -80,7 +92,10 @@ export async function placeOrder(input: OrderInput): Promise<Order> {
 }
 
 export async function getMyOrders(): Promise<Order[]> {
-  if (env.useMocks) return mockResponse(loadUserOrders(requireUser()), 250)
+  if (env.useMocks) {
+    const mocks = await loadMocks()
+    return mocks.mockResponse(loadUserOrders(mocks, requireUser(mocks)), 250)
+  }
 
   const { data } = await apiClient.get<Order[]>('/me/orders')
   return data
@@ -89,7 +104,9 @@ export async function getMyOrders(): Promise<Order[]> {
 /** Returns null when the order doesn't exist or belongs to someone else. */
 export async function getOrder(orderId: string): Promise<Order | null> {
   if (env.useMocks) {
-    return mockResponse(loadUserOrders(requireUser()).find((order) => order.id === orderId) ?? null, 200)
+    const mocks = await loadMocks()
+    const order = loadUserOrders(mocks, requireUser(mocks)).find((item) => item.id === orderId) ?? null
+    return mocks.mockResponse(order, 200)
   }
 
   try {
@@ -103,9 +120,10 @@ export async function getOrder(orderId: string): Promise<Order | null> {
 
 export async function cancelOrder(orderId: string): Promise<Order> {
   if (env.useMocks) {
-    await mockResponse(null, 500)
-    const userId = requireUser()
-    const orders = db.orders.all().map((order) => advanceMockOrder(order))
+    const mocks = await loadMocks()
+    await mocks.mockResponse(null, 500)
+    const userId = requireUser(mocks)
+    const orders = mocks.db.orders.all().map((order) => mocks.advanceMockOrder(order))
     const index = orders.findIndex((order) => order.id === orderId && order.userId === userId)
     if (index < 0) throw new ApiError(404, 'Order not found.')
     const order = orders[index]
@@ -117,7 +135,7 @@ export async function cancelOrder(orderId: string): Promise<Order> {
       status: 'cancelled',
       history: [...order.history, { status: 'cancelled', at: new Date().toISOString() }],
     }
-    db.orders.save(orders)
+    mocks.db.orders.save(orders)
     return orders[index]
   }
 

@@ -3,7 +3,6 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { Banknote, Check, Loader2, Lock, Package, ShoppingBag, Store, Truck } from 'lucide-react'
 import { useForm, useWatch } from 'react-hook-form'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { z } from 'zod'
 import { deliveryFeeFor, FREE_DELIVERY_THRESHOLD, TUNISIAN_GOVERNORATES } from '@/config/commerce'
 import { paths, ROUTES } from '@/config/routes'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
@@ -13,7 +12,6 @@ import { formatPrice } from '@/lib/format'
 import { toast } from '@/lib/toast-store'
 import type { FulfilmentMethod, User } from '@/types/account'
 import { useSession } from '@/features/auth/hooks/useSession'
-import { tunisianPhone } from '@/features/auth/lib/auth-schemas'
 import { cartActions, groupByShop, useCartState, type CartGroup } from '@/features/cart/lib/cart-store'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Button } from '@/components/ui/Button'
@@ -23,26 +21,10 @@ import { EmptyState } from '@/components/ui/EmptyState'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { inputClassName } from '@/components/ui/input-styles'
 import { TextField } from '@/components/ui/TextField'
+import { QuoteChangesNotice } from '../components/QuoteChangesNotice'
+import { useCartQuote } from '../hooks/useCartQuote'
 import { usePlaceOrder } from '../hooks/useOrders'
-
-const checkoutSchema = z
-  .object({
-    name: z.string().trim().min(2, 'Enter the name for this order.'),
-    phone: tunisianPhone,
-    fulfilment: z.enum(['delivery', 'pickup']),
-    street: z.string().trim(),
-    city: z.string().trim(),
-    governorate: z.string(),
-    note: z.string().trim().max(300, 'Keep the note under 300 characters.'),
-  })
-  .superRefine((values, ctx) => {
-    if (values.fulfilment !== 'delivery') return
-    if (values.street.length < 5) ctx.addIssue({ code: 'custom', path: ['street'], message: 'Enter your street address.' })
-    if (values.city.length < 2) ctx.addIssue({ code: 'custom', path: ['city'], message: 'Enter your city.' })
-    if (!values.governorate) ctx.addIssue({ code: 'custom', path: ['governorate'], message: 'Choose a governorate.' })
-  })
-
-type CheckoutValues = z.infer<typeof checkoutSchema>
+import { checkoutSchema, type CheckoutValues } from '../lib/checkout-schema'
 
 const FULFILMENT_OPTIONS: { value: FulfilmentMethod; title: string; description: string; icon: typeof Truck }[] = [
   { value: 'delivery', title: 'Home delivery', description: 'Pay cash when it arrives', icon: Truck },
@@ -79,6 +61,8 @@ export function CheckoutPage() {
 function CheckoutForm({ group, user }: { group: CartGroup; user: User }) {
   const navigate = useNavigate()
   const placeOrder = usePlaceOrder()
+  const quote = useCartQuote(group.shop.id, group.items)
+  const hasQuoteChanges = Boolean(quote.data?.hasChanges)
   const {
     register,
     handleSubmit,
@@ -105,7 +89,7 @@ function CheckoutForm({ group, user }: { group: CartGroup; user: User }) {
     placeOrder.mutate(
       {
         shopId: group.shop.id,
-        items: group.items.map(({ productId, variantId, quantity }) => ({ productId, variantId, quantity })),
+        items: group.items.map(({ productId, variantId, quantity, price }) => ({ productId, variantId, quantity, price })),
         fulfilment: values.fulfilment,
         contact: { name: values.name, phone: values.phone },
         address:
@@ -120,6 +104,8 @@ function CheckoutForm({ group, user }: { group: CartGroup; user: User }) {
           toast({ title: `Order ${order.number} placed!`, description: `${group.shop.name} will confirm it shortly.` })
           navigate(`${paths.order(order.id)}?placed=1`, { replace: true })
         },
+        // Something changed server-side since the last quote: refresh it so the notice explains what.
+        onError: () => void quote.refetch(),
       },
     ),
   )
@@ -137,6 +123,18 @@ function CheckoutForm({ group, user }: { group: CartGroup; user: User }) {
 
       <form onSubmit={onSubmit} noValidate className="mt-8 grid gap-8 lg:grid-cols-[1fr_24rem] lg:gap-12">
         <div className="space-y-6">
+          {quote.data && hasQuoteChanges && (
+            <QuoteChangesNotice
+              quote={quote.data}
+              items={group.items}
+              isUpdating={quote.isFetching}
+              onAccept={() => {
+                cartActions.applyQuote(quote.data)
+                placeOrder.reset()
+                toast({ tone: 'info', title: 'Cart updated', description: 'Review the new total before placing your order.' })
+              }}
+            />
+          )}
           <Step number={1} title="Contact details">
             <div className="grid gap-4 sm:grid-cols-2">
               <TextField label="Full name" autoComplete="name" error={errors.name?.message} {...register('name')} />
@@ -300,7 +298,12 @@ function CheckoutForm({ group, user }: { group: CartGroup; user: User }) {
                   {getErrorMessage(placeOrder.error)}
                 </p>
               )}
-              <Button type="submit" size="lg" className="w-full" disabled={placeOrder.isPending}>
+              <Button
+                type="submit"
+                size="lg"
+                className="w-full"
+                disabled={placeOrder.isPending || quote.isPending || hasQuoteChanges}
+              >
                 {placeOrder.isPending ? (
                   <Loader2 className="size-5 animate-spin" aria-hidden="true" />
                 ) : (

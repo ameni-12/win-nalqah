@@ -1,13 +1,13 @@
 import { isAxiosError } from 'axios'
 import { env } from '@/config/env'
 import { apiClient } from '@/lib/api-client'
-import { applyShopQuery } from '@/lib/shop-query'
-import { mockShops } from '@/mocks/shops'
-import { mockResponse, paginate } from '@/mocks/utils'
+import { loadMocks } from '@/lib/mock-loader'
+import { applyShopQuery } from '@/features/catalog/lib/shop-query'
 import type { PaginatedResponse, Shop, ShopQuery } from '@/types/marketplace'
 
 export async function getShops(query: ShopQuery = {}): Promise<PaginatedResponse<Shop>> {
   if (env.useMocks) {
+    const { mockResponse, mockShops, paginate } = await loadMocks()
     return mockResponse(paginate(applyShopQuery(mockShops, query), query.page, query.pageSize))
   }
 
@@ -18,6 +18,7 @@ export async function getShops(query: ShopQuery = {}): Promise<PaginatedResponse
 /** Returns null when no shop exists with this id. */
 export async function getShopById(shopId: string): Promise<Shop | null> {
   if (env.useMocks) {
+    const { mockResponse, mockShops } = await loadMocks()
     return mockResponse(mockShops.find((shop) => shop.id === shopId) ?? null)
   }
 
@@ -33,6 +34,7 @@ export async function getShopById(shopId: string): Promise<Shop | null> {
 /** Cities that have at least one shop, for location filters. */
 export async function getShopCities(): Promise<string[]> {
   if (env.useMocks) {
+    const { mockResponse, mockShops } = await loadMocks()
     const cities = [...new Set(mockShops.map((shop) => shop.location.city))]
     return mockResponse(cities.sort((a, b) => a.localeCompare(b, 'fr')))
   }

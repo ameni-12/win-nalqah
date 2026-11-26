@@ -1,5 +1,5 @@
 import { ROUTES } from '@/config/routes'
-import { useShops } from '@/hooks/useShops'
+import { useShops } from '@/features/catalog/hooks/useShops'
 import { ShopCard, ShopCardSkeleton } from '@/components/marketplace/ShopCard'
 import { AsyncGrid } from '@/components/ui/AsyncGrid'
 import { Container } from '@/components/ui/Container'

@@ -1,10 +1,7 @@
 import { env } from '@/config/env'
 import { apiClient } from '@/lib/api-client'
-import { applyShopQuery } from '@/lib/shop-query'
-import { mockProducts } from '@/mocks/products'
-import { mockServices } from '@/mocks/services'
-import { mockShops } from '@/mocks/shops'
-import { mockResponse } from '@/mocks/utils'
+import { loadMocks } from '@/lib/mock-loader'
+import { applyShopQuery } from '@/features/catalog/lib/shop-query'
 import type { SearchResults } from '@/types/marketplace'
 import { applyProductQuery } from '@/features/catalog/lib/product-query'
 import { applyServiceQuery } from '@/features/catalog/lib/service-query'
@@ -14,6 +11,7 @@ const group = <T>(items: T[], limit: number) => ({ items: items.slice(0, limit),
 /** Searches shops, products and services in one request; each group is capped at `limit`. */
 export async function searchMarketplace(query: string, limit = 6): Promise<SearchResults> {
   if (env.useMocks) {
+    const { mockProducts, mockResponse, mockServices, mockShops } = await loadMocks()
     return mockResponse(
       {
         query,

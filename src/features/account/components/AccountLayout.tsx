@@ -1,4 +1,4 @@
-import { Heart, LayoutDashboard, LogOut, ReceiptText, Store } from 'lucide-react'
+import { CalendarDays, Heart, LayoutDashboard, LogOut, ReceiptText, Store } from 'lucide-react'
 import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { cn } from '@/lib/cn'
@@ -12,6 +12,7 @@ import { Container } from '@/components/ui/Container'
 const TABS = [
   { to: ROUTES.account, label: 'Overview', icon: LayoutDashboard, end: true },
   { to: ROUTES.orders, label: 'Orders', icon: ReceiptText, end: false },
+  { to: ROUTES.reservations, label: 'Reservations', icon: CalendarDays, end: false },
   { to: ROUTES.favorites, label: 'Favorites', icon: Heart, end: false },
 ]
 

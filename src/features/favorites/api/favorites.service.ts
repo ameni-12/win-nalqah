@@ -1,11 +1,7 @@
 import { env } from '@/config/env'
 import { ApiError } from '@/lib/api-error'
 import { apiClient } from '@/lib/api-client'
-import { currentUserId, db } from '@/mocks/db'
-import { mockProducts } from '@/mocks/products'
-import { mockServices } from '@/mocks/services'
-import { mockShops } from '@/mocks/shops'
-import { mockResponse } from '@/mocks/utils'
+import { loadMocks } from '@/lib/mock-loader'
 import type { Favorite, FavoriteKind } from '@/types/account'
 import type { Product, Service, Shop } from '@/types/marketplace'
 
@@ -15,15 +11,20 @@ export interface FavoriteItems {
   services: Service[]
 }
 
-function requireUser(): string {
-  const userId = currentUserId()
+type Mocks = Awaited<ReturnType<typeof loadMocks>>
+
+function requireUser(mocks: Mocks): string {
+  const userId = mocks.currentUserId()
   if (!userId) throw new ApiError(401, 'Log in to save favorites.')
   return userId
 }
 
 /** Lightweight list of saved ids, used to render heart states everywhere. */
 export async function getFavorites(): Promise<Favorite[]> {
-  if (env.useMocks) return mockResponse(db.favorites.all()[requireUser()] ?? [], 150)
+  if (env.useMocks) {
+    const mocks = await loadMocks()
+    return mocks.mockResponse(mocks.db.favorites.all()[requireUser(mocks)] ?? [], 150)
+  }
 
   const { data } = await apiClient.get<Favorite[]>('/me/favorites')
   return data
@@ -32,13 +33,16 @@ export async function getFavorites(): Promise<Favorite[]> {
 /** Saved items with full details, newest first, for the favorites page. */
 export async function getFavoriteItems(): Promise<FavoriteItems> {
   if (env.useMocks) {
-    const favorites = [...(db.favorites.all()[requireUser()] ?? [])].sort((a, b) => b.addedAt.localeCompare(a.addedAt))
+    const mocks = await loadMocks()
+    const favorites = [...(mocks.db.favorites.all()[requireUser(mocks)] ?? [])].sort((a, b) =>
+      b.addedAt.localeCompare(a.addedAt),
+    )
     const pick = <T extends { id: string }>(kind: FavoriteKind, source: T[]) =>
       favorites.flatMap((favorite) => (favorite.kind === kind ? (source.find((item) => item.id === favorite.id) ?? []) : []))
-    return mockResponse({
-      products: pick('product', mockProducts),
-      shops: pick('shop', mockShops),
-      services: pick('service', mockServices),
+    return mocks.mockResponse({
+      products: pick('product', mocks.mockProducts),
+      shops: pick('shop', mocks.mockShops),
+      services: pick('service', mocks.mockServices),
     })
   }
 
@@ -48,12 +52,13 @@ export async function getFavoriteItems(): Promise<FavoriteItems> {
 
 export async function setFavorite({ kind, id, saved }: { kind: FavoriteKind; id: string; saved: boolean }): Promise<void> {
   if (env.useMocks) {
-    const userId = requireUser()
-    const table = db.favorites.all()
+    const mocks = await loadMocks()
+    const userId = requireUser(mocks)
+    const table = mocks.db.favorites.all()
     const current = (table[userId] ?? []).filter((item) => !(item.kind === kind && item.id === id))
     table[userId] = saved ? [...current, { kind, id, addedAt: new Date().toISOString() }] : current
-    db.favorites.save(table)
-    await mockResponse(null, 250)
+    mocks.db.favorites.save(table)
+    await mocks.mockResponse(null, 250)
     return
   }
 

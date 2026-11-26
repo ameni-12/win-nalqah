@@ -2,7 +2,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { RootLayout } from '@/components/layout/RootLayout'
 import { ErrorPage } from '@/pages/ErrorPage'
-import { HomePage } from '@/pages/home/HomePage'
+import { HomePage } from '@/features/home/pages/HomePage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 
 /**
@@ -19,11 +19,11 @@ export const router = createBrowserRouter([
       { path: ROUTES.home, element: <HomePage /> },
       {
         path: ROUTES.shops,
-        lazy: () => import('@/pages/shops/ShopsPage').then((m) => ({ Component: m.ShopsPage })),
+        lazy: () => import('@/features/catalog/pages/shops/ShopsPage').then((m) => ({ Component: m.ShopsPage })),
       },
       {
         path: ROUTES.shopDetails,
-        lazy: () => import('@/pages/shop-details/ShopDetailsPage').then((m) => ({ Component: m.ShopDetailsPage })),
+        lazy: () => import('@/features/catalog/pages/shop-details/ShopDetailsPage').then((m) => ({ Component: m.ShopDetailsPage })),
       },
       {
         path: ROUTES.products,
@@ -94,6 +94,18 @@ export const router = createBrowserRouter([
           {
             path: ROUTES.orderDetails,
             lazy: () => import('@/features/orders/pages/OrderDetailsPage').then((m) => ({ Component: m.OrderDetailsPage })),
+          },
+          {
+            path: ROUTES.reservations,
+            lazy: () =>
+              import('@/features/reservations/pages/ReservationsPage').then((m) => ({ Component: m.ReservationsPage })),
+          },
+          {
+            path: ROUTES.reservationDetails,
+            lazy: () =>
+              import('@/features/reservations/pages/ReservationDetailsPage').then((m) => ({
+                Component: m.ReservationDetailsPage,
+              })),
           },
           {
             path: ROUTES.favorites,

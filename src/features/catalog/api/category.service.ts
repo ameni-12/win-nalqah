@@ -1,14 +1,13 @@
 import { env } from '@/config/env'
 import { apiClient } from '@/lib/api-client'
-import { mockCategories } from '@/mocks/categories'
-import { mockProducts } from '@/mocks/products'
-import { mockServices } from '@/mocks/services'
-import { mockShops } from '@/mocks/shops'
-import { mockResponse } from '@/mocks/utils'
+import { loadMocks } from '@/lib/mock-loader'
 import type { Category, CategoryOverview } from '@/types/marketplace'
 
 export async function getCategories(): Promise<Category[]> {
-  if (env.useMocks) return mockResponse(mockCategories)
+  if (env.useMocks) {
+    const { mockCategories, mockResponse } = await loadMocks()
+    return mockResponse(mockCategories)
+  }
 
   const { data } = await apiClient.get<Category[]>('/categories')
   return data
@@ -17,6 +16,7 @@ export async function getCategories(): Promise<Category[]> {
 /** Categories with shop, product and service counts. */
 export async function getCategoryOverview(): Promise<CategoryOverview[]> {
   if (env.useMocks) {
+    const { mockCategories, mockProducts, mockResponse, mockServices, mockShops } = await loadMocks()
     const count = (items: { category: { slug: string } }[], slug: string) =>
       items.filter((item) => item.category.slug === slug).length
     return mockResponse(
