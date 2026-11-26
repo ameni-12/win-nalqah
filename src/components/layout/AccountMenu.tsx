@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChevronDown, Heart, LayoutDashboard, LogOut, ReceiptText } from 'lucide-react'
+import { CalendarDays, ChevronDown, Heart, LayoutDashboard, LogOut, ReceiptText } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { cn } from '@/lib/cn'
@@ -11,6 +11,7 @@ import { useLogout } from '@/features/auth/hooks/useSession'
 const ITEMS = [
   { to: ROUTES.account, label: 'My account', icon: LayoutDashboard },
   { to: ROUTES.orders, label: 'My orders', icon: ReceiptText },
+  { to: ROUTES.reservations, label: 'My reservations', icon: CalendarDays },
   { to: ROUTES.favorites, label: 'Favorites', icon: Heart },
 ]
 

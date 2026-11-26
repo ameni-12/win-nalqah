@@ -13,6 +13,8 @@ export const ROUTES = {
   account: '/account',
   orders: '/account/orders',
   orderDetails: '/account/orders/:orderId',
+  reservations: '/account/reservations',
+  reservationDetails: '/account/reservations/:reservationId',
   favorites: '/account/favorites',
   checkout: '/checkout/:shopId',
 } as const
@@ -23,6 +25,7 @@ export const paths = {
   service: (serviceId: string) => `/services/${encodeURIComponent(serviceId)}`,
   search: (query: string) => `/search?q=${encodeURIComponent(query)}`,
   order: (orderId: string) => `/account/orders/${encodeURIComponent(orderId)}`,
+  reservation: (reservationId: string) => `/account/reservations/${encodeURIComponent(reservationId)}`,
   checkout: (shopId: string) => `/checkout/${encodeURIComponent(shopId)}`,
   /** Login page that returns to `redirect` (an in-app path) afterwards. */
   login: (redirect?: string) => (redirect ? `/login?redirect=${encodeURIComponent(redirect)}` : '/login'),

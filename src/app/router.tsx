@@ -96,6 +96,18 @@ export const router = createBrowserRouter([
             lazy: () => import('@/features/orders/pages/OrderDetailsPage').then((m) => ({ Component: m.OrderDetailsPage })),
           },
           {
+            path: ROUTES.reservations,
+            lazy: () =>
+              import('@/features/reservations/pages/ReservationsPage').then((m) => ({ Component: m.ReservationsPage })),
+          },
+          {
+            path: ROUTES.reservationDetails,
+            lazy: () =>
+              import('@/features/reservations/pages/ReservationDetailsPage').then((m) => ({
+                Component: m.ReservationDetailsPage,
+              })),
+          },
+          {
             path: ROUTES.favorites,
             lazy: () => import('@/features/favorites/pages/FavoritesPage').then((m) => ({ Component: m.FavoritesPage })),
           },
