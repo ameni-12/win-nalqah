@@ -10,39 +10,41 @@ Roles: **G** guest · **C** customer · **S** seller · **A** admin. Phase refer
 | Shop catalogue: search, category/city filter, sort, load more | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
 | Shop profile: products, about, hours, contact, similar shops | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
 | Shop profile: WhatsApp link | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
-| Shop profile: services tab | ✓ | ✓ | ✓ | ✓ | 1 | ⬜ |
+| Shop profile: services tab | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
 | Shop/product ratings display | ✓ | ✓ | ✓ | ✓ | 3 | ⬜ |
 | Product catalogue + product details (variants, stock) | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
-| Service catalogue + service details (duration, price, availability preview) | ✓ | ✓ | ✓ | ✓ | 1 | ⬜ |
-| Categories page | ✓ | ✓ | ✓ | ✓ | 1 | ⬜ |
-| Global search (shops, products, services) | ✓ | ✓ | ✓ | ✓ | 1 | ⬜ |
+| Service catalogue + service details (duration, price, availability preview) | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
+| Categories page | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
+| Global search (shops, products, services) + ⌘K command palette | ✓ | ✓ | ✓ | ✓ | 1 | ✅ |
 | Map / nearby shops | ✓ | ✓ | ✓ | ✓ | 3 | ⬜ |
 | QR code per shop page | ✓ | ✓ | ✓ | ✓ | 4 | ⬜ |
 
 ## Account & onboarding
 
-| Feature | G | C | S | A | Phase |
-|---|---|---|---|---|---|
-| Register (customer) / register as seller | ✓ | | | | 2 |
-| Login, logout, refresh session, password reset | ✓ | ✓ | ✓ | ✓ | 2 |
-| Profile & addresses | | ✓ | ✓ | ✓ | 2 |
-| Seller onboarding: create shop, submit verification | | | ✓ | | 2 |
-| Upgrade customer → seller | | ✓ | | | 2 |
+| Feature | G | C | S | A | Phase | Status |
+|---|---|---|---|---|---|---|
+| Register (customer) / register as seller | ✓ | | | | 2 | ✅ |
+| Login, logout, route guards, account menu | ✓ | ✓ | ✓ | ✓ | 2 | ✅ |
+| Refresh session, password reset | ✓ | ✓ | ✓ | ✓ | 2 / 6 | ⬜ |
+| Profile (name, phone, city) | | ✓ | ✓ | ✓ | 2 | ✅ |
+| Saved addresses | | ✓ | ✓ | ✓ | 2 | ⬜ |
+| Seller onboarding: create shop, submit verification | | | ✓ | | 2 | ⬜ |
+| Upgrade customer → seller | | ✓ | | | 2 | ⬜ |
 
 ## Customer commerce
 
-| Feature | C | S | A | Phase |
-|---|---|---|---|---|
-| Shop-scoped cart: add, quantity, stock check, remove | ✓ | | | 3 |
-| Checkout: pickup/delivery, payment method (COD, in store, on pickup) | ✓ | | | 3 |
-| Order tracking + history, cancel while allowed | ✓ | view own shop | view all | 3 |
-| Service booking: pick date/slot, request reservation | ✓ | | | 3 |
-| Reservation tracking: accept/decline alternative, cancel | ✓ | | view all | 3 |
-| Reviews & ratings (verified purchase/booking) | ✓ | reply | moderate | 3 |
-| Favorites (products/services) & follow shops | ✓ | | | 3 |
-| Messaging with shop | ✓ | ✓ | read on report | 3 (UI) / 7 (real-time) |
-| Notifications (order/reservation/message updates) | ✓ | ✓ | ✓ | 3 |
-| Report shop/product/review | ✓ | ✓ | | 3 |
+| Feature | C | S | A | Phase | Status |
+|---|---|---|---|---|---|
+| Shop-scoped cart: add, quantity, stock check, remove | ✓ | | | 3 | ✅ |
+| Checkout: pickup/delivery, payment method (COD, on pickup) | ✓ | | | 3 | ✅ |
+| Order tracking + history, cancel while allowed | ✓ | view own shop | view all | 3 | ✅ customer side |
+| Service booking: pick date/slot, request reservation | ✓ | | | 3 | 🟡 slot picker, no request yet |
+| Reservation tracking: accept/decline alternative, cancel | ✓ | | view all | 3 | ⬜ |
+| Reviews & ratings (verified purchase/booking) | ✓ | reply | moderate | 3 | ⬜ |
+| Favorites (products, services, shops) | ✓ | | | 3 | ✅ |
+| Messaging with shop | ✓ | ✓ | read on report | 3 (UI) / 7 (real-time) | ⬜ |
+| Notifications (order/reservation/message updates) | ✓ | ✓ | ✓ | 3 | 🟡 in-app toasts only |
+| Report shop/product/review | ✓ | ✓ | | 3 | ⬜ |
 
 ## Seller workspace
 

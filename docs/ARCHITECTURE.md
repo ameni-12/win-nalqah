@@ -65,6 +65,8 @@ src/
 
 Each feature: `api/*.service.ts` (Axios or mock), `hooks/use*.ts` (TanStack Query, query-key factory), `schemas/*.ts` (Zod, shared with forms), `components/`, `pages/`.
 
+Current state (2026-11-26): `features/` holds `auth`, `account`, `cart`, `catalog`, `favorites`, `orders` and `search`. Routes are lazy-loaded (`app/router.tsx`). `RequireAuth` lives in `features/auth/components` and wraps `/account/*` and `/checkout/:shopId`. Mock persistence for users, session, favorites and orders is `mocks/db.ts` (localStorage). Mock services throw `ApiError` (`lib/api-error.ts`) with the same status codes the API will return. Client-only state (cart, toasts) uses small `useSyncExternalStore` stores, not a global state library.
+
 Current → target mapping: `pages/home|shops|shop-details` → `features/catalog/pages`; `components/marketplace` → `features/catalog/components`; `services`, `hooks`, `types/marketplace.ts` → split per feature; `components/ui`, `lib` → `shared/`.
 
 Route areas: public `/`, `/shops`, `/shops/:id`, `/products/:id`, `/services/:id`, `/categories`, `/search` · auth `/login`, `/register`, `/register/seller` · customer `/account/*` (cart, orders, reservations, favorites, messages) · seller `/seller/*` · admin `/admin/*`.
