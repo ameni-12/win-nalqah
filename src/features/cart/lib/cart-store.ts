@@ -99,6 +99,9 @@ const subscribe = (listener: () => void) => {
 
 export const useCartState = () => useSyncExternalStore(subscribe, () => state)
 
+/** Current cart snapshot for non-React code (and tests). */
+export const getCartState = () => state
+
 export interface CartGroup {
   shop: ShopSummary
   items: CartItem[]
