@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { paths, ROUTES } from '@/config/routes'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import type { Product } from '@/types/marketplace'
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { buttonStyles } from '@/components/ui/button-styles'
 import { Container } from '@/components/ui/Container'
@@ -76,7 +77,10 @@ function ProductView({ product }: { product: Product }) {
             >
               {product.category.name}
             </Link>
-            <h1 className="mt-2 text-3xl leading-tight font-semibold sm:text-4xl">{product.name}</h1>
+            <div className="mt-2 flex items-start justify-between gap-4">
+              <h1 className="text-3xl leading-tight font-semibold sm:text-4xl">{product.name}</h1>
+              <FavoriteButton kind="product" id={product.id} name={product.name} variant="outline" className="shrink-0" />
+            </div>
             <p className="mt-4 text-lg leading-relaxed text-muted">{product.description}</p>
 
             <div className="mt-8">

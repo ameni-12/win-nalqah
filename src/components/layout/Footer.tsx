@@ -8,7 +8,8 @@ const FOOTER_SECTIONS = [
     title: 'Discover',
     links: [
       { to: ROUTES.shops, label: 'Local shops' },
-      { to: ROUTES.products, label: 'Products & services' },
+      { to: ROUTES.products, label: 'Products' },
+      { to: ROUTES.services, label: 'Services' },
       { to: ROUTES.categories, label: 'Categories' },
     ],
   },

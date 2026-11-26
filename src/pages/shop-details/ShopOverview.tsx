@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { BadgeCheck, CalendarDays, MapPin, Package, Tag } from 'lucide-react'
+import { BadgeCheck, CalendarClock, CalendarDays, MapPin, Package, Tag } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { paths } from '@/config/routes'
@@ -12,7 +12,15 @@ interface Fact {
   value: ReactNode
 }
 
-export function ShopOverview({ shop, productCount }: { shop: Shop; productCount?: number }) {
+interface ShopOverviewProps {
+  shop: Shop
+  productCount?: number
+  serviceCount?: number
+}
+
+export function ShopOverview({ shop, productCount, serviceCount }: ShopOverviewProps) {
+  const isServiceOnly = productCount === 0 && Boolean(serviceCount)
+
   const facts: Fact[] = [
     {
       icon: Tag,
@@ -25,11 +33,9 @@ export function ShopOverview({ shop, productCount }: { shop: Shop; productCount?
     },
     { icon: MapPin, label: 'Location', value: formatLocation(shop.location) },
     { icon: CalendarDays, label: 'On Win Nal9ah since', value: formatMonthYear(shop.createdAt) },
-    {
-      icon: Package,
-      label: 'Products listed',
-      value: productCount === undefined ? '—' : productCount,
-    },
+    isServiceOnly
+      ? { icon: CalendarClock, label: 'Services offered', value: serviceCount }
+      : { icon: Package, label: 'Products listed', value: productCount === undefined ? '—' : productCount },
   ]
 
   if (shop.isVerified) facts.push({ icon: BadgeCheck, label: 'Status', value: 'Verified shop' })

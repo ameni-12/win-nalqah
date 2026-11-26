@@ -4,6 +4,7 @@ import { Link, useLocation, useParams } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useProducts } from '@/features/catalog/hooks/useProducts'
+import { useServices } from '@/features/catalog/hooks/useServices'
 import { useShop } from '@/hooks/useShops'
 import type { Shop } from '@/types/marketplace'
 import { buttonStyles } from '@/components/ui/button-styles'
@@ -13,6 +14,7 @@ import { ShopAbout } from './ShopAbout'
 import { ShopOverview } from './ShopOverview'
 import { ShopProducts } from './ShopProducts'
 import { ShopProfileHeader } from './ShopProfileHeader'
+import { ShopServices } from './ShopServices'
 import { ShopSectionNav } from './ShopSectionNav'
 import { SimilarShops } from './SimilarShops'
 
@@ -40,7 +42,11 @@ export function ShopDetailsPage() {
 
 function ShopProfile({ shop }: { shop: Shop }) {
   const products = useProducts({ shopId: shop.id })
+  const services = useServices({ shopId: shop.id })
   const { hash } = useLocation()
+  const serviceCount = services.data?.total ?? 0
+  // Service-only shops: drop the empty Products section instead of showing "no products".
+  const hideProducts = products.data?.total === 0 && serviceCount > 0
 
   // Honour deep links such as /shops/:id#about once the sections exist.
   useEffect(() => {
@@ -52,16 +58,23 @@ function ShopProfile({ shop }: { shop: Shop }) {
   return (
     <>
       <ShopProfileHeader shop={shop} />
-      <ShopSectionNav productCount={products.data?.total} />
+      <ShopSectionNav
+        productCount={products.data?.total}
+        serviceCount={services.data?.total}
+        hideProducts={hideProducts}
+      />
       <Container className="space-y-16 py-12 sm:space-y-20 sm:py-16">
-        <ShopOverview shop={shop} productCount={products.data?.total} />
-        <ShopProducts
-          shopName={shop.name}
-          products={products.data?.items}
-          isPending={products.isPending}
-          isError={products.isError}
-          onRetry={() => void products.refetch()}
-        />
+        <ShopOverview shop={shop} productCount={products.data?.total} serviceCount={services.data?.total} />
+        {!hideProducts && (
+          <ShopProducts
+            shopName={shop.name}
+            products={products.data?.items}
+            isPending={products.isPending}
+            isError={products.isError}
+            onRetry={() => void products.refetch()}
+          />
+        )}
+        {services.data?.items.length ? <ShopServices shopName={shop.name} services={services.data.items} /> : null}
         <ShopAbout shop={shop} />
       </Container>
       <SimilarShops shop={shop} />

@@ -1,20 +1,31 @@
-import type { MouseEvent } from 'react'
+import { useMemo, type MouseEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useActiveSection } from '@/hooks/useActiveSection'
 import { cn } from '@/lib/cn'
 import { Container } from '@/components/ui/Container'
 
-const SHOP_SECTIONS = [
-  { id: 'overview', label: 'Overview' },
-  { id: 'products', label: 'Products' },
-  { id: 'about', label: 'About' },
-] as const
-
-const SECTION_IDS = SHOP_SECTIONS.map((section) => section.id)
+interface ShopSectionNavProps {
+  productCount?: number
+  /** Hide the Products tab, e.g. for service-only shops. */
+  hideProducts?: boolean
+  /** The Services tab is shown only when the shop offers services. */
+  serviceCount?: number
+}
 
 /** Sticky in-page navigation; sections must render with matching ids. */
-export function ShopSectionNav({ productCount }: { productCount?: number }) {
-  const [activeId, setActiveId] = useActiveSection(SECTION_IDS)
+export function ShopSectionNav({ productCount, serviceCount, hideProducts = false }: ShopSectionNavProps) {
+  const hasServices = Boolean(serviceCount)
+  const sections = useMemo(
+    () => [
+      { id: 'overview', label: 'Overview', count: undefined },
+      ...(hideProducts ? [] : [{ id: 'products', label: 'Products', count: productCount }]),
+      ...(hasServices ? [{ id: 'services', label: 'Services', count: serviceCount }] : []),
+      { id: 'about', label: 'About', count: undefined },
+    ],
+    [hasServices, hideProducts, productCount, serviceCount],
+  )
+  const sectionIds = useMemo(() => sections.map((section) => section.id), [sections])
+  const [activeId, setActiveId] = useActiveSection(sectionIds)
   const navigate = useNavigate()
 
   const handleClick = (event: MouseEvent<HTMLAnchorElement>, id: string) => {
@@ -29,7 +40,7 @@ export function ShopSectionNav({ productCount }: { productCount?: number }) {
     <nav aria-label="Shop sections" className="sticky top-18 z-30 border-y border-line bg-beige-50/95 backdrop-blur">
       <Container>
         <ul className="flex gap-1 overflow-x-auto">
-          {SHOP_SECTIONS.map((section) => {
+          {sections.map((section) => {
             const isActive = activeId === section.id
             return (
               <li key={section.id}>
@@ -43,8 +54,8 @@ export function ShopSectionNav({ productCount }: { productCount?: number }) {
                   )}
                 >
                   {section.label}
-                  {section.id === 'products' && productCount !== undefined && (
-                    <span className="rounded-full bg-navy/5 px-2 py-0.5 text-xs text-muted">{productCount}</span>
+                  {section.count !== undefined && (
+                    <span className="rounded-full bg-navy/5 px-2 py-0.5 text-xs text-muted">{section.count}</span>
                   )}
                 </a>
               </li>

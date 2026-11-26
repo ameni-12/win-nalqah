@@ -1,8 +1,9 @@
-import { ArrowRight, MapPin } from 'lucide-react'
+import { ArrowRight, MapPin, Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { buttonStyles } from '@/components/ui/button-styles'
 import { Container } from '@/components/ui/Container'
+import { SHORTCUT_LABEL, useCommandPalette } from '@/features/search/lib/command-palette-context'
 
 const captionClass =
   'absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-md bg-navy/85 px-2.5 py-1.5 text-xs font-medium text-beige backdrop-blur-sm'
@@ -45,6 +46,8 @@ function HeroVisual() {
 }
 
 export function HeroSection() {
+  const palette = useCommandPalette()
+
   return (
     <section className="overflow-hidden bg-beige">
       <Container className="grid items-center gap-12 py-16 sm:py-20 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:py-24">
@@ -60,7 +63,21 @@ export function HeroSection() {
             Find local artisans, small shops and trusted service providers near you — and support the people who make
             Tunisia unique.
           </p>
-          <div className="mt-10 flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={() => palette.open()}
+            className="group mt-8 flex h-14 w-full max-w-xl items-center gap-3 rounded-full border border-line bg-white pr-2 pl-5 text-left text-muted shadow-card transition-all hover:-translate-y-0.5 hover:border-navy/30"
+          >
+            <Search className="size-5 text-turquoise-700" aria-hidden="true" />
+            <span className="flex-1 truncate">Search pottery, henna, tailors…</span>
+            <kbd className="hidden rounded-full bg-beige-50 px-2.5 py-1 font-sans text-xs font-semibold ring-1 ring-line sm:inline">
+              {SHORTCUT_LABEL}
+            </kbd>
+            <span className="flex size-10 items-center justify-center rounded-full bg-navy text-white transition-colors group-hover:bg-turquoise group-hover:text-navy">
+              <ArrowRight className="size-4.5" aria-hidden="true" />
+            </span>
+          </button>
+          <div className="mt-6 flex flex-wrap gap-3">
             <Link to={ROUTES.shops} className={buttonStyles({ size: 'lg' })}>
               Explore shops
               <ArrowRight className="size-4.5" aria-hidden="true" />

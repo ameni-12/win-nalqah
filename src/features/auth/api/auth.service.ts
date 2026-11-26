@@ -1,0 +1,97 @@
+import { isAxiosError } from 'axios'
+import { env } from '@/config/env'
+import { ApiError } from '@/lib/api-error'
+import { apiClient } from '@/lib/api-client'
+import { currentUserId, db, newId, type MockUser } from '@/mocks/db'
+import { mockResponse } from '@/mocks/utils'
+import type { LoginInput, ProfileInput, RegisterInput, User } from '@/types/account'
+
+/** Strips mock-only fields; the API never returns passwords. */
+const toUser = ({ id, name, email, role, phone, city, createdAt }: MockUser): User => ({
+  id,
+  name,
+  email,
+  role,
+  phone,
+  city,
+  createdAt,
+})
+
+/** Contract: session is an httpOnly cookie set by the API; the client only reads `/auth/me`. */
+export async function getCurrentUser(): Promise<User | null> {
+  if (env.useMocks) {
+    const user = db.users.all().find((item) => item.id === currentUserId())
+    return mockResponse(user ? toUser(user) : null, 150)
+  }
+
+  try {
+    const { data } = await apiClient.get<User>('/auth/me')
+    return data
+  } catch (error) {
+    if (isAxiosError(error) && error.response?.status === 401) return null
+    throw error
+  }
+}
+
+export async function login(input: LoginInput): Promise<User> {
+  if (env.useMocks) {
+    await mockResponse(null, 500)
+    const user = db.users.all().find((item) => item.email.toLowerCase() === input.email.trim().toLowerCase())
+    if (!user || user.password !== input.password) throw new ApiError(401, 'Incorrect email or password.')
+    db.session.set(user.id)
+    return toUser(user)
+  }
+
+  const { data } = await apiClient.post<User>('/auth/login', input)
+  return data
+}
+
+export async function register(input: RegisterInput): Promise<User> {
+  if (env.useMocks) {
+    await mockResponse(null, 600)
+    const users = db.users.all()
+    const email = input.email.trim().toLowerCase()
+    if (users.some((item) => item.email.toLowerCase() === email)) {
+      throw new ApiError(409, 'An account with this email already exists. Try logging in instead.')
+    }
+    const user: MockUser = {
+      id: newId('user'),
+      name: input.name.trim(),
+      email,
+      password: input.password,
+      role: input.role,
+      createdAt: new Date().toISOString(),
+    }
+    db.users.save([...users, user])
+    db.session.set(user.id)
+    return toUser(user)
+  }
+
+  const { data } = await apiClient.post<User>('/auth/register', input)
+  return data
+}
+
+export async function logout(): Promise<void> {
+  if (env.useMocks) {
+    db.session.set(null)
+    await mockResponse(null, 150)
+    return
+  }
+
+  await apiClient.post('/auth/logout')
+}
+
+export async function updateProfile(input: ProfileInput): Promise<User> {
+  if (env.useMocks) {
+    await mockResponse(null, 400)
+    const users = db.users.all()
+    const index = users.findIndex((item) => item.id === currentUserId())
+    if (index < 0) throw new ApiError(401, 'Your session has expired. Please log in again.')
+    users[index] = { ...users[index], ...input, name: input.name.trim() }
+    db.users.save(users)
+    return toUser(users[index])
+  }
+
+  const { data } = await apiClient.patch<User>('/auth/me', input)
+  return data
+}

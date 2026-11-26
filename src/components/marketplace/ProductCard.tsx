@@ -5,6 +5,7 @@ import { cn } from '@/lib/cn'
 import { formatPrice } from '@/lib/format'
 import type { Product } from '@/types/marketplace'
 import { getProductAvailability } from '@/features/catalog/lib/product-availability'
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { availabilityStyles } from './availability'
 
@@ -36,6 +37,7 @@ export function ProductCard({ product, showShop = true, showDescription = false 
           <span className={cn('size-2 rounded-full', availability.dotClassName)} aria-hidden="true" />
           {availability.label}
         </span>
+        <FavoriteButton kind="product" id={product.id} name={product.name} className="absolute top-3 right-3" />
       </div>
       <div className="flex flex-1 flex-col pt-4">
         <p className="text-xs font-semibold tracking-wide text-brown uppercase">{product.category.name}</p>

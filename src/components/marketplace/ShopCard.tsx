@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { paths } from '@/config/routes'
 import { formatLocation } from '@/lib/format'
 import type { Shop } from '@/types/marketplace'
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { ShopAvatar } from './ShopAvatar'
 
@@ -19,6 +20,7 @@ export function ShopCard({ shop }: { shop: Shop }) {
           />
         </div>
         <ShopAvatar name={shop.name} logoUrl={shop.logoUrl} className="absolute -bottom-6 left-5" />
+        <FavoriteButton kind="shop" id={shop.id} name={shop.name} className="absolute top-3 right-3" />
       </div>
 
       <div className="flex flex-1 flex-col px-5 pt-9 pb-5">

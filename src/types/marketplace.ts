@@ -7,6 +7,13 @@ export interface Category {
   name: string
   description: string
   icon: CategoryIconKey
+  /** Cover image for category landing tiles. */
+  imageUrl?: string
+}
+
+/** Category with marketplace counts, for the categories overview. */
+export interface CategoryOverview extends Category {
+  counts: { shops: number; products: number; services: number }
 }
 
 export type CategorySummary = Pick<Category, 'id' | 'slug' | 'name'>
@@ -126,6 +133,16 @@ export interface Service {
   category: CategorySummary
   shop: ShopSummary
   createdAt: string
+  /** What is included, shown as a checklist on the details page. */
+  highlights?: string[]
+  rating?: RatingSummary
+}
+
+/** A bookable time window computed from availability rules (read-only preview until phase 3). */
+export interface ServiceSlot {
+  /** ISO 8601 start, local time. */
+  start: string
+  end: string
 }
 
 export interface PaginatedResponse<T> {
@@ -160,4 +177,23 @@ export interface ProductQuery {
   sort?: ProductSort
   page?: number
   pageSize?: number
+}
+
+export type ServiceSort = 'popular' | 'newest' | 'price_asc' | 'price_desc' | 'duration'
+
+export interface ServiceQuery {
+  search?: string
+  category?: string
+  shopId?: string
+  sort?: ServiceSort
+  page?: number
+  pageSize?: number
+}
+
+/** Global search across the marketplace; each group is capped at `limit` items. */
+export interface SearchResults {
+  query: string
+  shops: { items: Shop[]; total: number }
+  products: { items: Product[]; total: number }
+  services: { items: Service[]; total: number }
 }

@@ -6,6 +6,7 @@ import type { Shop } from '@/types/marketplace'
 import { ShopAvatar } from '@/components/marketplace/ShopAvatar'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Container } from '@/components/ui/Container'
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { ShopContactActions } from './ShopContactLinks'
 
@@ -24,7 +25,8 @@ export function ShopProfileHeader({ shop }: { shop: Shop }) {
       </Container>
 
       <Container className="mt-5">
-        <div className="overflow-hidden rounded-lg">
+        <div className="relative overflow-hidden rounded-lg">
+          <FavoriteButton kind="shop" id={shop.id} name={shop.name} className="absolute top-4 right-4 size-11" />
           <MediaImage
             src={shop.imageUrl}
             alt={`${shop.name} — shop photo`}

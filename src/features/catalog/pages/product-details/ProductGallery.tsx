@@ -3,7 +3,14 @@ import { Package } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { MediaImage } from '@/components/ui/MediaImage'
 
-export function ProductGallery({ images, name }: { images: string[]; name: string }) {
+interface ProductGalleryProps {
+  images: string[]
+  name: string
+  /** Main image aspect ratio class. */
+  aspectClassName?: string
+}
+
+export function ProductGallery({ images, name, aspectClassName = 'aspect-square' }: ProductGalleryProps) {
   const [activeIndex, setActiveIndex] = useState(0)
 
   return (
@@ -14,7 +21,7 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
           alt={images.length ? `${name} — image ${activeIndex + 1} of ${images.length}` : name}
           fallbackIcon={Package}
           priority
-          className="aspect-square w-full"
+          className={cn('w-full', aspectClassName)}
         />
       </div>
 
