@@ -1,4 +1,4 @@
-import { normalizeText } from '@/lib/shop-query'
+import { normalizeText } from '@/lib/text'
 import type { Product, ProductQuery, ProductSort } from '@/types/marketplace'
 import { getProductAvailability, isPurchasable } from './product-availability'
 

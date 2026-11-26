@@ -1,8 +1,8 @@
 import { X } from 'lucide-react'
 import { CategoryChips } from '@/components/marketplace/CategoryChips'
-import type { ShopFilters } from '@/hooks/useShopFilters'
-import { useShopCities } from '@/hooks/useShops'
-import { isShopSort, SHOP_SORT_OPTIONS } from '@/lib/shop-query'
+import type { ShopFilters } from '@/features/catalog/hooks/useShopFilters'
+import { useShopCities } from '@/features/catalog/hooks/useShops'
+import { isShopSort, SHOP_SORT_OPTIONS } from '@/features/catalog/lib/shop-query'
 import { SelectField } from '@/components/ui/SelectField'
 
 interface ShopFiltersPanelProps {

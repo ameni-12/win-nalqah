@@ -1,4 +1,4 @@
-import { normalizeText } from '@/lib/shop-query'
+import { normalizeText } from '@/lib/text'
 import type { Service, ServiceQuery, ServiceSort } from '@/types/marketplace'
 
 export const SERVICE_SORT_OPTIONS: ReadonlyArray<{ value: ServiceSort; label: string }> = [

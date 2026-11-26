@@ -1,7 +1,7 @@
 import { useCallback, useMemo } from 'react'
-import { DEFAULT_SHOP_SORT, isShopSort } from '@/lib/shop-query'
+import { DEFAULT_SHOP_SORT, isShopSort } from '@/features/catalog/lib/shop-query'
 import type { ShopSort } from '@/types/marketplace'
-import { useSearchParamsState } from './useSearchParamsState'
+import { useSearchParamsState } from '@/hooks/useSearchParamsState'
 
 export interface ShopFilters {
   search: string

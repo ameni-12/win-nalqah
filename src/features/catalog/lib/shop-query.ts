@@ -1,3 +1,4 @@
+import { normalizeText } from '@/lib/text'
 import type { Shop, ShopQuery, ShopSort } from '@/types/marketplace'
 
 export const SHOP_SORT_OPTIONS: ReadonlyArray<{ value: ShopSort; label: string }> = [
@@ -10,11 +11,6 @@ export const DEFAULT_SHOP_SORT: ShopSort = 'featured'
 
 export function isShopSort(value: string | null): value is ShopSort {
   return SHOP_SORT_OPTIONS.some((option) => option.value === value)
-}
-
-/** Lowercases and strips accents so "medenine" matches "Médenine". */
-export function normalizeText(value: string): string {
-  return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().trim()
 }
 
 const byNewest = (a: Shop, b: Shop) => b.createdAt.localeCompare(a.createdAt)

@@ -1,5 +1,5 @@
 import { ROUTES } from '@/config/routes'
-import { useCategories } from '@/hooks/useCategories'
+import { useCategories } from '@/features/catalog/hooks/useCategories'
 import { CategoryCard, CategoryCardSkeleton } from '@/components/marketplace/CategoryCard'
 import { AsyncGrid } from '@/components/ui/AsyncGrid'
 import { Container } from '@/components/ui/Container'

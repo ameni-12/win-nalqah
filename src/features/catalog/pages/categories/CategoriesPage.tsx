@@ -1,7 +1,7 @@
 import { ArrowUpRight, CalendarClock, ShoppingBag, Store } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { paths, ROUTES } from '@/config/routes'
-import { useCategoryOverview } from '@/hooks/useCategories'
+import { useCategoryOverview } from '@/features/catalog/hooks/useCategories'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { cn } from '@/lib/cn'
 import type { CategoryOverview } from '@/types/marketplace'

@@ -1,7 +1,7 @@
 import { isAxiosError } from 'axios'
 import { env } from '@/config/env'
 import { apiClient } from '@/lib/api-client'
-import { applyShopQuery } from '@/lib/shop-query'
+import { applyShopQuery } from '@/features/catalog/lib/shop-query'
 import { mockShops } from '@/mocks/shops'
 import { mockResponse, paginate } from '@/mocks/utils'
 import type { PaginatedResponse, Shop, ShopQuery } from '@/types/marketplace'

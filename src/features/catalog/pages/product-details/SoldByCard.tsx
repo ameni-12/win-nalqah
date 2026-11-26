@@ -1,7 +1,7 @@
 import { ArrowRight, BadgeCheck, MapPin } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { paths } from '@/config/routes'
-import { useShop } from '@/hooks/useShops'
+import { useShop } from '@/features/catalog/hooks/useShops'
 import { formatLocation } from '@/lib/format'
 import type { ShopSummary } from '@/types/marketplace'
 import { ShopAvatar } from '@/components/marketplace/ShopAvatar'

@@ -1,6 +1,6 @@
 import { env } from '@/config/env'
 import { apiClient } from '@/lib/api-client'
-import { applyShopQuery } from '@/lib/shop-query'
+import { applyShopQuery } from '@/features/catalog/lib/shop-query'
 import { mockProducts } from '@/mocks/products'
 import { mockServices } from '@/mocks/services'
 import { mockShops } from '@/mocks/shops'
