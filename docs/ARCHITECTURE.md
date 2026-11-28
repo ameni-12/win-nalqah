@@ -77,6 +77,8 @@ Route areas: public `/`, `/shops`, `/shops/:id`, `/products/:id`, `/services/:id
 
 ## 3. Backend module architecture
 
+Current state (2026-11-28): `server/` runs on Node 24 directly from TypeScript (`node --watch src/server.ts`; `tsc` only type-checks and builds `dist/`). All nine collections have Mongoose models; the public catalogue is served under `/api/v1` with the frontend's existing contract. Without `MONGODB_URI` the server starts an in-memory MongoDB and loads `server/seed/data`. Read-only modules keep HTTP mapping in `*.routes.ts` and logic in `*.service.ts`; separate controllers and policies arrive with write endpoints. See `server/README.md`.
+
 ```
 server/src/
   app.ts  server.ts  config/ (env via zod)  lib/ (db, logger, events, errors)

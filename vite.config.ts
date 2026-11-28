@@ -7,6 +7,10 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  server: {
+    // Same-origin API calls in development (cookies will work the same way in production).
+    proxy: { '/api': 'http://localhost:5000' },
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

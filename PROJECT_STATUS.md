@@ -5,7 +5,7 @@
 
 _Last updated: 2026-11-28_
 
-Backend groundwork: a seed data set (`server/seed/`): 46 shops across all 24 governorates, 236 products, 27 services, 220 orders, 180 reservations, 209 reviews. Deterministic generator + consistency checker (`npm run seed:generate`, `npm run seed:check`).
+Backend groundwork: an Express + TypeScript + MongoDB API in `server/` serving the public catalogue (`/api/v1`: categories, shops, products, services, occupancy, search) with the same contract as the frontend mocks; in-memory MongoDB auto-seeded in development; 24 API tests. Seed data set (`server/seed/`): 46 shops across all 24 governorates, 236 products, 27 services, 220 orders, 180 reservations, 209 reviews. Deterministic generator + consistency checker (`npm run seed:generate`, `npm run seed:check`).
 
 ## Current state
 
@@ -36,7 +36,7 @@ Remaining gaps
 | 3 | Customer features | shop-scoped carts, checkout, order tracking, service booking, reservations, reviews, favorites/follows, notifications, messaging UI | 🟡 cart, checkout, orders, favorites, bookings done; reviews, messaging, notifications pending |
 | 4 | Seller workspace | dashboard, shop settings, product/variant/stock CRUD, service availability, order & reservation management, promotions, analytics | 🟡 workspace shell + dashboard done |
 | 5 | Admin workspace | stats, users, verification queue, shops, categories, reports/moderation, activity logs | ⬜ |
-| 6 | Backend | Express modular monolith, MongoDB models, auth, policies, status machines, Cloudinary uploads | 🟡 seed data set ready |
+| 6 | Backend | Express modular monolith, MongoDB models, auth, policies, status machines, Cloudinary uploads | 🟡 foundation, models, seed loader and public catalogue API done; auth next |
 | 7 | Integration | replace mocks, real-time messaging/notifications (Socket.IO), maps | ⬜ |
 | 8 | AI | RAG chatbot, business assistant, image search, recommendations (Atlas Vector Search) | ⬜ |
 | 9 | Hardening | security review, tests, performance, deployment | ⬜ |
