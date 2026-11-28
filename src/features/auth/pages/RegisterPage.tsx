@@ -54,7 +54,7 @@ export function RegisterPage() {
     registerMutation.mutate({ name, email, password: secret, role: accountRole }, {
       onSuccess: (user) => {
         toast({ title: `Welcome to Win Nal9ah, ${user.name.split(' ')[0]}!`, description: 'Your account is ready.' })
-        navigate(user.role === 'seller' ? ROUTES.account : safeRedirect(params.get('redirect')), { replace: true })
+        navigate(user.role === 'seller' ? ROUTES.sellerOnboarding : safeRedirect(params.get('redirect')), { replace: true })
       },
     }),
   )

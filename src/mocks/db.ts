@@ -2,6 +2,9 @@
 // Tables live in localStorage so accounts, favorites, orders and reservations survive reloads;
 // falls back to memory when storage is unavailable.
 import type { Favorite, Order, Reservation, User } from '@/types/account'
+import type { SellerShop } from '@/types/seller'
+import { seedDemoShopBookings } from './demo-bookings'
+import { mockShops } from './shops'
 import { mockImage } from './utils'
 
 const memory = new Map<string, unknown>()
@@ -134,7 +137,31 @@ const seedReservations = (): Reservation[] => [
     contact: { name: 'Amira Ben Ali', phone: '20 000 000' },
     createdAt: '2026-10-12T18:20:00Z',
   },
+  ...seedDemoShopBookings(),
 ]
+
+/** The demo seller owns Couture Lella (verified); new shops are added by the onboarding wizard. */
+const seedSellerShops = (): SellerShop[] => {
+  const shop = mockShops.find((item) => item.id === 'shop-couture-lella')
+  if (!shop) return []
+  const weeklyHours = [1, 2, 3, 4, 5, 6, 0].map((weekday) => ({ weekday, open: weekday !== 0, from: '09:00', to: '18:00' }))
+  return [
+    {
+      ...shop,
+      ownerId: 'user-lella',
+      openingHours: [
+        { days: 'Mon – Sat', hours: '09:00 – 18:00' },
+        { days: 'Sunday', hours: null },
+      ],
+      weeklyHours,
+      verification: {
+        status: 'verified',
+        request: { document: 'rne_extract', registrationNumber: 'B0123456789', submittedAt: '2026-05-27T10:00:00Z' },
+        reviewedAt: '2026-05-29T09:00:00Z',
+      },
+    },
+  ]
+}
 
 /** Bump a version to reset a table when its shape changes. */
 const TABLES = {
@@ -142,7 +169,8 @@ const TABLES = {
   session: 'wn:mock:session',
   favorites: 'wn:mock:favorites',
   orders: 'wn:mock:orders',
-  reservations: 'wn:mock:reservations',
+  reservations: 'wn:mock:reservations:v2',
+  sellerShops: 'wn:mock:seller-shops',
 }
 
 export const db = {
@@ -166,6 +194,11 @@ export const db = {
   reservations: {
     all: () => readTable(TABLES.reservations, seedReservations),
     save: (reservations: Reservation[]) => writeTable(TABLES.reservations, reservations),
+  },
+  /** Shops with an owner account (seller workspace); merged into the public catalogue. */
+  sellerShops: {
+    all: () => readTable(TABLES.sellerShops, seedSellerShops),
+    save: (shops: SellerShop[]) => writeTable(TABLES.sellerShops, shops),
   },
 }
 

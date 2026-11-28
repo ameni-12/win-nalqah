@@ -16,6 +16,7 @@ import { useMyReservations } from '@/features/reservations/hooks/useReservations
 import { isActiveReservation } from '@/features/reservations/lib/reservation-rules'
 import { isActiveOrder } from '@/features/orders/lib/order-status'
 import { Button } from '@/components/ui/Button'
+import { buttonStyles } from '@/components/ui/button-styles'
 import { TextField } from '@/components/ui/TextField'
 
 export function AccountOverviewPage() {
@@ -62,14 +63,15 @@ export function AccountOverviewPage() {
         {user.role === 'seller' && (
           <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-amber/30 to-beige p-6">
             <Store className="absolute -right-4 -bottom-4 size-32 text-brown/10" aria-hidden="true" />
-            <p className="font-display text-2xl font-semibold text-navy">Your seller workspace is on its way</p>
+            <p className="font-display text-2xl font-semibold text-navy">Your seller workspace</p>
             <p className="mt-2 max-w-lg text-ink/80">
-              Soon you’ll manage your shop, products, stock and incoming orders right here — with sales charts and
-              customer messages.
+              See today’s orders and bookings, your revenue and your verification status. New here? Open your shop in
+              four short steps.
             </p>
-            <span className="mt-4 inline-flex rounded-full bg-navy px-3 py-1 text-xs font-semibold text-amber">
-              Coming in the next release
-            </span>
+            <Link to={ROUTES.seller} className={buttonStyles({ variant: 'secondary', size: 'sm' }, 'mt-4')}>
+              Open seller workspace
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
           </div>
         )}
 

@@ -3,7 +3,7 @@
 **Model:** hybrid local marketplace — product orders, service reservations, direct communication.
 **Scope:** customer, seller, admin and AI features. Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Features: [`docs/FEATURE_MATRIX.md`](docs/FEATURE_MATRIX.md).
 
-_Last updated: 2026-11-27_
+_Last updated: 2026-11-28_
 
 ## Current state
 
@@ -18,19 +18,21 @@ Done
 - Phase 2.1 + 3.1 (customer core): mock persistence layer (`src/mocks/db.ts`, localStorage) behind API-shaped services; auth (login/register with role choice, demo accounts, session query, `RequireAuth`, account menu); favorites for products/shops/services with optimistic hearts; shop-scoped cart (persisted store, drawer, free-delivery progress); checkout (delivery + COD or pickup, Zod-validated, server-side price/stock re-check in the mock); orders list + details with live status timeline (mock seller simulation), cancel while pending/confirmed; account overview with profile editing; toast notifications.
 - Phase 3.2 (service bookings + hardening): two-week slot picker with live seat counts and party size; booking requests with server-side capacity/slot/double-booking checks; simulated shop answers (confirm or propose an earlier time); My reservations with accept/decline proposal, cancel and .ics export. Hardening: all pages moved into `features/`; mocks lazy-loaded via `loadMocks()` and hashed mock passwords; checkout re-pricing with a change notice and 409 on stale carts; Vitest with 47 unit tests over business rules.
 
-Remaining gaps in Phase 1
+- Phase 2.2 + 4.1 (seller onboarding + workspace shell): `/seller/*` behind a seller-role guard (`RequireRole`); four-step onboarding wizard (shop details, location & contact, weekly opening hours, review) creating the shop through `POST /seller/shop`; new shops appear immediately in the public catalogue, search and category counts; verification request (`unverified → pending`) with document type and registration number; seller dashboard with today's orders/bookings/revenue, awaiting-reply counts, 7-day revenue chart, upcoming bookings and recent orders. The demo seller owns Couture Lella with a week of seeded bookings. 63 unit tests.
+
+Remaining gaps
 - Ratings are typed but not displayed (reviews arrive in phase 3).
-- Shops, home and shared UI still live in layer folders (`pages/`, `services/`, `hooks/`, `components/`); migrate to `features/` when next touched.
-- "Add to cart" is intentionally disabled until phase 3.
+- Shared UI still lives in layer folders (`components/`, `hooks/`, `lib/`); move to `shared/` when next touched.
+- Verification requests stay `pending` until the admin queue exists (phase 5); document upload waits for media storage (Cloudinary, phase 6).
 
 ## Roadmap
 
 | # | Phase | Key deliverables | Status |
 |---|---|---|---|
 | 1 | Public marketplace | product + service catalogues and details, categories page, global search, shop services tab, model alignment (services, variants, stock) | ✅ |
-| 2 | Auth & onboarding | login/register (customer, seller), session handling, route guards, seller shop creation + verification request | 🟡 auth done; seller onboarding pending |
+| 2 | Auth & onboarding | login/register (customer, seller), session handling, route guards, seller shop creation + verification request | ✅ (password reset with backend) |
 | 3 | Customer features | shop-scoped carts, checkout, order tracking, service booking, reservations, reviews, favorites/follows, notifications, messaging UI | 🟡 cart, checkout, orders, favorites, bookings done; reviews, messaging, notifications pending |
-| 4 | Seller workspace | dashboard, shop settings, product/variant/stock CRUD, service availability, order & reservation management, promotions, analytics | ⬜ |
+| 4 | Seller workspace | dashboard, shop settings, product/variant/stock CRUD, service availability, order & reservation management, promotions, analytics | 🟡 workspace shell + dashboard done |
 | 5 | Admin workspace | stats, users, verification queue, shops, categories, reports/moderation, activity logs | ⬜ |
 | 6 | Backend | Express modular monolith, MongoDB models, auth, policies, status machines, Cloudinary uploads | ⬜ |
 | 7 | Integration | replace mocks, real-time messaging/notifications (Socket.IO), maps | ⬜ |
@@ -39,10 +41,9 @@ Remaining gaps in Phase 1
 
 Phases 2–5 are built against mock services with the same contracts the backend will implement, so Phase 7 swaps transport only.
 
-## Recommended next milestone — Phase 2.2 + 4.1: seller onboarding and seller dashboard
+## Recommended next milestone — Phase 4.2: answer orders and bookings
 
-1. Seller onboarding wizard: shop details, category, location, opening hours, contact; verification request.
-2. Seller workspace shell (`/seller/*`) with role guard and dashboard KPIs (today's orders and bookings, revenue chart).
-3. Incoming orders: confirm/reject and status updates (replaces the mock order simulation for that shop).
-4. Booking agenda: confirm/decline or propose another time (replaces the mock reservation simulation).
-5. Public demo deployment (Netlify or Vercel) once the seller side is visible.
+1. Incoming orders: confirm/reject and status updates from the seller workspace (replaces the mock order simulation for seller-owned shops).
+2. Booking agenda: confirm/decline or propose another time (replaces the mock reservation simulation for seller-owned shops).
+3. Shop settings: edit profile, contact and weekly hours (reuses the onboarding schema and `WeeklyHoursField`).
+4. Public demo deployment (Netlify or Vercel) now that the seller side is visible.

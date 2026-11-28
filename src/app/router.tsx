@@ -113,6 +113,25 @@ export const router = createBrowserRouter([
           },
         ],
       },
+      {
+        path: ROUTES.seller,
+        lazy: () => import('@/features/seller/components/SellerLayout').then((m) => ({ Component: m.SellerLayout })),
+        children: [
+          {
+            index: true,
+            lazy: () =>
+              import('@/features/seller/pages/SellerDashboardPage').then((m) => ({ Component: m.SellerDashboardPage })),
+          },
+          {
+            path: ROUTES.sellerOnboarding,
+            lazy: () => import('@/features/seller/pages/OnboardingPage').then((m) => ({ Component: m.OnboardingPage })),
+          },
+          {
+            path: ROUTES.sellerVerification,
+            lazy: () => import('@/features/seller/pages/VerificationPage').then((m) => ({ Component: m.VerificationPage })),
+          },
+        ],
+      },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

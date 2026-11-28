@@ -28,7 +28,7 @@ Roles: **G** guest · **C** customer · **S** seller · **A** admin. Phase refer
 | Refresh session, password reset | ✓ | ✓ | ✓ | ✓ | 2 / 6 | ⬜ |
 | Profile (name, phone, city) | | ✓ | ✓ | ✓ | 2 | ✅ |
 | Saved addresses | | ✓ | ✓ | ✓ | 2 | ⬜ |
-| Seller onboarding: create shop, submit verification | | | ✓ | | 2 | ⬜ |
+| Seller onboarding: create shop, submit verification | | | ✓ | | 2 | ✅ review queue in phase 5 |
 | Upgrade customer → seller | | ✓ | | | 2 | ⬜ |
 
 ## Customer commerce
@@ -50,7 +50,7 @@ Roles: **G** guest · **C** customer · **S** seller · **A** admin. Phase refer
 
 | Feature | S | A | Phase |
 |---|---|---|---|
-| Dashboard: today's orders/reservations, KPIs | ✓ | | 4 |
+| Dashboard: today's orders/reservations, KPIs, 7-day revenue ✅ | ✓ | | 4 |
 | Shop settings: profile, cover/logo, hours, contact, WhatsApp, location | ✓ | edit/suspend | 4 |
 | Product CRUD with variants, images, stock | ✓ | moderate | 4 |
 | Inventory: stock adjustments, low-stock alerts | ✓ | | 4 |
