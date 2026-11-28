@@ -41,6 +41,7 @@ Before committing:
 - Run relevant tests.
 - Run the production build (`npm run build`).
 - Check for TypeScript and lint errors (`npm run lint`).
+- When `server/` changed: `npm run typecheck`, `npm test` and `npm run build` inside `server/`; when the seed data changed: `npm run seed:check`.
 - Review `git diff`.
 - Fix issues before proceeding.
 
