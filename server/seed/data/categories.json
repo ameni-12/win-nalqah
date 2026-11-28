@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "65c100000000000000000001",
+    "slug": "fashion",
+    "name": "Fashion",
+    "description": "Chechias, jebbas and jewellery",
+    "icon": "fashion",
+    "imageUrl": "/images/mock/shop-chechia.webp",
+    "sortOrder": 0
+  },
+  {
+    "_id": "65c100000000000000000002",
+    "slug": "food-grocery",
+    "name": "Food & Grocery",
+    "description": "Harissa, dates, olive oil and pastries",
+    "icon": "food",
+    "imageUrl": "/images/mock/shop-sfax-grocer.webp",
+    "sortOrder": 1
+  },
+  {
+    "_id": "65c100000000000000000003",
+    "slug": "handmade-crafts",
+    "name": "Handmade Crafts",
+    "description": "Pottery, ceramics and weaving",
+    "icon": "crafts",
+    "imageUrl": "/images/mock/shop-nabeul-pottery.webp",
+    "sortOrder": 2
+  },
+  {
+    "_id": "65c100000000000000000004",
+    "slug": "home-decor",
+    "name": "Home & Decor",
+    "description": "Carpets, tableware and lighting",
+    "icon": "home",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "sortOrder": 3
+  },
+  {
+    "_id": "65c100000000000000000005",
+    "slug": "beauty",
+    "name": "Beauty",
+    "description": "Perfumes, henna and natural care",
+    "icon": "beauty",
+    "imageUrl": "/images/mock/shop-perfume.webp",
+    "sortOrder": 4
+  },
+  {
+    "_id": "65c100000000000000000006",
+    "slug": "services",
+    "name": "Services",
+    "description": "Repairs, tailoring and events",
+    "icon": "services",
+    "imageUrl": "/images/mock/shop-tunis-tailor.webp",
+    "sortOrder": 5
+  }
+]

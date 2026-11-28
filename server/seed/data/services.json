@@ -1,0 +1,1634 @@
+[
+  {
+    "_id": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "categoryId": "65c100000000000000000003",
+    "name": "Pottery painting class",
+    "slug": "pottery-painting-class-dar-fakhar-nabeul",
+    "description": "Paint your own plate or bowl with traditional glazes.",
+    "images": [
+      "/images/mock/shop-nabeul-pottery.webp"
+    ],
+    "price": 39,
+    "durationMinutes": 90,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "All materials included",
+      "Pieces fired and ready in a week"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.4,
+      "count": 5
+    },
+    "createdAt": "2025-03-18T09:00:00.000Z",
+    "updatedAt": "2025-03-18T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000002",
+    "shopId": "65b100000000000000000002",
+    "categoryId": "65c100000000000000000001",
+    "name": "Chechia fitting",
+    "slug": "chechia-fitting-el-hedi-chechia",
+    "description": "Head measurement and shaping so your chechia fits perfectly.",
+    "images": [
+      "/images/mock/shop-chechia.webp"
+    ],
+    "price": 10,
+    "durationMinutes": 30,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Free with any purchase"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-02-09T09:00:00.000Z",
+    "updatedAt": "2025-02-09T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "categoryId": "65c100000000000000000004",
+    "name": "Rug cleaning pickup",
+    "slug": "rug-cleaning-pickup-zarbia-kairouan",
+    "description": "We collect, hand-wash and return wool rugs; priced by size.",
+    "images": [
+      "/images/mock/shop-kairouan-carpets.webp"
+    ],
+    "price": null,
+    "durationMinutes": 30,
+    "capacity": 3,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Pickup and delivery",
+      "Hand-washed"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3.7,
+      "count": 3
+    },
+    "createdAt": "2025-06-10T09:00:00.000Z",
+    "updatedAt": "2025-06-10T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "categoryId": "65c100000000000000000002",
+    "name": "Pastry workshop",
+    "slug": "pastry-workshop-mkhabez-hergla",
+    "description": "Shape makroudh and samsa with the bakers.",
+    "images": [
+      "/images/mock/shop-hergla-bakery.webp"
+    ],
+    "price": 57,
+    "durationMinutes": 120,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "Box of pastries to take home"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3.8,
+      "count": 5
+    },
+    "createdAt": "2025-09-11T09:00:00.000Z",
+    "updatedAt": "2025-09-11T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000005",
+    "shopId": "65b100000000000000000005",
+    "categoryId": "65c100000000000000000005",
+    "name": "Personal perfume blending",
+    "slug": "personal-perfume-blending-attar-el-medina",
+    "description": "Create a personal blend from jasmine, rose, amber and musk.",
+    "images": [
+      "/images/mock/shop-perfume.webp"
+    ],
+    "price": 40,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "30 ml bottle included",
+      "Formula kept for refills"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-06-27T09:00:00.000Z",
+    "updatedAt": "2025-06-27T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000006",
+    "shopId": "65b100000000000000000006",
+    "categoryId": "65c100000000000000000001",
+    "name": "Jewellery engraving",
+    "slug": "jewellery-engraving-atelier-fadhel",
+    "description": "Names or motifs engraved on rings, bracelets and pendants.",
+    "images": [
+      "/images/mock/shop-sousse-jewelry.webp"
+    ],
+    "price": 20,
+    "durationMinutes": 45,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Arabic or Latin lettering",
+      "Ready in 48 hours"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-10-21T09:00:00.000Z",
+    "updatedAt": "2025-10-21T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000007",
+    "shopId": "65b100000000000000000008",
+    "categoryId": "65c100000000000000000002",
+    "name": "Couscous cooking class",
+    "slug": "couscous-cooking-class-dar-ommi-terroir",
+    "description": "Roll couscous by hand and cook a seasonal sauce with the family.",
+    "images": [
+      "/images/mock/shop-sfax-grocer.webp"
+    ],
+    "price": 84,
+    "durationMinutes": 180,
+    "capacity": 8,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "Lunch included",
+      "Recipes to take home"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3.7,
+      "count": 3
+    },
+    "createdAt": "2025-09-11T09:00:00.000Z",
+    "updatedAt": "2025-09-11T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000008",
+    "shopId": "65b10000000000000000000a",
+    "categoryId": "65c100000000000000000005",
+    "name": "Henna application",
+    "slug": "henna-application-henna-souk-jara",
+    "description": "Hands or feet decorated with traditional patterns.",
+    "images": [
+      "/images/mock/shop-gabes-henna.webp"
+    ],
+    "price": 28,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "Natural henna",
+      "Aftercare advice"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-09T09:00:00.000Z",
+    "updatedAt": "2026-03-09T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000009",
+    "shopId": "65b10000000000000000000b",
+    "categoryId": "65c100000000000000000006",
+    "name": "Express alterations",
+    "slug": "express-alterations-couture-lella-sousse",
+    "description": "Hems, waist adjustments and sleeve shortening, done the same day.",
+    "images": [
+      "/images/mock/shop-sousse-dressmaker.webp"
+    ],
+    "price": 15,
+    "durationMinutes": 30,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Hems and waists while you wait",
+      "Pay in store"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 2,
+      "count": 2
+    },
+    "createdAt": "2026-06-13T09:00:00.000Z",
+    "updatedAt": "2026-06-13T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000a",
+    "shopId": "65b10000000000000000000b",
+    "categoryId": "65c100000000000000000006",
+    "name": "Made-to-measure consultation",
+    "slug": "made-to-measure-consultation-couture-lella-sousse",
+    "description": "Measurements and design advice for a traditional or tailored outfit.",
+    "images": [
+      "/images/mock/shop-sousse-dressmaker.webp"
+    ],
+    "price": 46,
+    "durationMinutes": 60,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "Fabric samples",
+      "Fee deducted from your order"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3,
+      "count": 2
+    },
+    "createdAt": "2026-06-10T09:00:00.000Z",
+    "updatedAt": "2026-06-10T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "categoryId": "65c100000000000000000006",
+    "name": "Express alterations",
+    "slug": "express-alterations-tailleur-ben-salah",
+    "description": "Hems, waist adjustments and sleeve shortening, done the same day.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": 15,
+    "durationMinutes": 30,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Hems and waists while you wait",
+      "Pay in store"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4,
+      "count": 5
+    },
+    "createdAt": "2026-08-18T09:00:00.000Z",
+    "updatedAt": "2026-08-18T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000c",
+    "shopId": "65b10000000000000000000c",
+    "categoryId": "65c100000000000000000006",
+    "name": "Made-to-measure consultation",
+    "slug": "made-to-measure-consultation-tailleur-ben-salah",
+    "description": "Measurements and design advice for a traditional or tailored outfit.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": 40,
+    "durationMinutes": 60,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "Fabric samples",
+      "Fee deducted from your order"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3,
+      "count": 2
+    },
+    "createdAt": "2026-08-31T09:00:00.000Z",
+    "updatedAt": "2026-08-31T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000d",
+    "shopId": "65b100000000000000000016",
+    "categoryId": "65c100000000000000000002",
+    "name": "Pastry workshop",
+    "slug": "pastry-workshop-harissa-cap-bon-kelibia",
+    "description": "Shape makroudh and samsa with the bakers.",
+    "images": [
+      "/images/mock/product-harissa.webp"
+    ],
+    "price": 55,
+    "durationMinutes": 120,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "Box of pastries to take home"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 2,
+      "count": 1
+    },
+    "createdAt": "2025-08-16T09:00:00.000Z",
+    "updatedAt": "2025-08-16T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000e",
+    "shopId": "65b100000000000000000018",
+    "categoryId": "65c100000000000000000003",
+    "name": "Wheel-throwing introduction",
+    "slug": "wheel-throwing-introduction-poterie-sejnane",
+    "description": "Learn to centre clay and throw your first pots on the wheel.",
+    "images": [
+      "/images/mock/shop-guellala-pottery.webp"
+    ],
+    "price": 81,
+    "durationMinutes": 120,
+    "capacity": 4,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "Small groups",
+      "Apron provided"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-07-08T09:00:00.000Z",
+    "updatedAt": "2025-07-08T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000000f",
+    "shopId": "65b100000000000000000018",
+    "categoryId": "65c100000000000000000003",
+    "name": "Pottery painting class",
+    "slug": "pottery-painting-class-poterie-sejnane",
+    "description": "Paint your own plate or bowl with traditional glazes.",
+    "images": [
+      "/images/mock/shop-guellala-pottery.webp"
+    ],
+    "price": 55,
+    "durationMinutes": 90,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "All materials included",
+      "Pieces fired and ready in a week"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3,
+      "count": 1
+    },
+    "createdAt": "2025-07-15T09:00:00.000Z",
+    "updatedAt": "2025-07-15T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000010",
+    "shopId": "65b10000000000000000001c",
+    "categoryId": "65c100000000000000000003",
+    "name": "Pottery painting class",
+    "slug": "pottery-painting-class-bois-d-olivier-sfax",
+    "description": "Paint your own plate or bowl with traditional glazes.",
+    "images": [
+      "/images/mock/product-mini-tajine.webp"
+    ],
+    "price": 35,
+    "durationMinutes": 90,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "All materials included",
+      "Pieces fired and ready in a week"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4,
+      "count": 1
+    },
+    "createdAt": "2026-10-16T09:00:00.000Z",
+    "updatedAt": "2026-10-16T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000011",
+    "shopId": "65b100000000000000000023",
+    "categoryId": "65c100000000000000000005",
+    "name": "Personal perfume blending",
+    "slug": "personal-perfume-blending-hendi-kasserine",
+    "description": "Create a personal blend from jasmine, rose, amber and musk.",
+    "images": [
+      "/images/mock/shop-perfume.webp"
+    ],
+    "price": 49,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "30 ml bottle included",
+      "Formula kept for refills"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 5,
+      "count": 2
+    },
+    "createdAt": "2026-09-15T09:00:00.000Z",
+    "updatedAt": "2026-09-15T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000012",
+    "shopId": "65b100000000000000000024",
+    "categoryId": "65c100000000000000000006",
+    "name": "Phone screen repair",
+    "slug": "phone-screen-repair-reparation-express-ariana",
+    "description": "Cracked screens and batteries replaced; price depends on the model.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": null,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Original or compatible parts",
+      "3-month warranty"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.5,
+      "count": 2
+    },
+    "createdAt": "2025-11-01T09:00:00.000Z",
+    "updatedAt": "2025-11-01T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000013",
+    "shopId": "65b100000000000000000024",
+    "categoryId": "65c100000000000000000006",
+    "name": "Small appliance repair",
+    "slug": "small-appliance-repair-reparation-express-ariana",
+    "description": "Kettles, fans, hair dryers and mixers diagnosed and repaired.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": null,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Diagnosis included",
+      "Quote before repair"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.5,
+      "count": 2
+    },
+    "createdAt": "2025-11-12T09:00:00.000Z",
+    "updatedAt": "2025-11-12T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000014",
+    "shopId": "65b100000000000000000025",
+    "categoryId": "65c100000000000000000006",
+    "name": "Bicycle tune-up",
+    "slug": "bicycle-tune-up-velo-atelier-la-marsa",
+    "description": "A full check of brakes, gears, tyres and chain.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": 33,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Brakes and gears adjusted",
+      "Chain cleaned and oiled"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.5,
+      "count": 2
+    },
+    "createdAt": "2026-02-05T09:00:00.000Z",
+    "updatedAt": "2026-02-05T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000015",
+    "shopId": "65b100000000000000000026",
+    "categoryId": "65c100000000000000000006",
+    "name": "Wedding henna design",
+    "slug": "wedding-henna-design-henna-art-bizerte",
+    "description": "Traditional or modern henna patterns for the bride and guests.",
+    "images": [
+      "/images/mock/shop-gabes-henna.webp"
+    ],
+    "price": 44,
+    "durationMinutes": 90,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "Natural henna only",
+      "Design sketch beforehand"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4,
+      "count": 1
+    },
+    "createdAt": "2026-06-15T09:00:00.000Z",
+    "updatedAt": "2026-06-15T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000016",
+    "shopId": "65b100000000000000000027",
+    "categoryId": "65c100000000000000000006",
+    "name": "Portrait photo session",
+    "slug": "portrait-photo-session-studio-lumiere-monastir",
+    "description": "Portraits for families, graduates or professional profiles.",
+    "images": [
+      "/images/mock/shop-sousse-dressmaker.webp"
+    ],
+    "price": 59,
+    "durationMinutes": 45,
+    "capacity": 1,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ],
+    "highlights": [
+      "10 retouched photos",
+      "Studio or outdoors"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4,
+      "count": 1
+    },
+    "createdAt": "2025-09-21T09:00:00.000Z",
+    "updatedAt": "2025-09-21T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000017",
+    "shopId": "65b10000000000000000002a",
+    "categoryId": "65c100000000000000000002",
+    "name": "Pastry workshop",
+    "slug": "pastry-workshop-jardins-de-sidi-bouzid",
+    "description": "Shape makroudh and samsa with the bakers.",
+    "images": [
+      "/images/mock/product-oil-honey.webp"
+    ],
+    "price": 60,
+    "durationMinutes": 120,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "Box of pastries to take home"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.3,
+      "count": 3
+    },
+    "createdAt": "2026-05-16T09:00:00.000Z",
+    "updatedAt": "2026-05-16T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000018",
+    "shopId": "65b10000000000000000002c",
+    "categoryId": "65c100000000000000000003",
+    "name": "Pottery painting class",
+    "slug": "pottery-painting-class-ksour-tataouine",
+    "description": "Paint your own plate or bowl with traditional glazes.",
+    "images": [
+      "/images/mock/shop-guellala-pottery.webp"
+    ],
+    "price": 51,
+    "durationMinutes": 90,
+    "capacity": 6,
+    "availability": [
+      {
+        "weekday": 6,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 0,
+        "start": "10:00",
+        "end": "16:00"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "18:00"
+      }
+    ],
+    "highlights": [
+      "All materials included",
+      "Pieces fired and ready in a week"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 3.5,
+      "count": 2
+    },
+    "createdAt": "2026-09-07T09:00:00.000Z",
+    "updatedAt": "2026-09-07T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e100000000000000000019",
+    "shopId": "65b10000000000000000002d",
+    "categoryId": "65c100000000000000000006",
+    "name": "Phone screen repair",
+    "slug": "phone-screen-repair-tech-service-ben-arous",
+    "description": "Cracked screens and batteries replaced; price depends on the model.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": null,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Original or compatible parts",
+      "3-month warranty"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 4.3,
+      "count": 4
+    },
+    "createdAt": "2026-03-30T09:00:00.000Z",
+    "updatedAt": "2026-03-30T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000001a",
+    "shopId": "65b10000000000000000002d",
+    "categoryId": "65c100000000000000000006",
+    "name": "Small appliance repair",
+    "slug": "small-appliance-repair-tech-service-ben-arous",
+    "description": "Kettles, fans, hair dryers and mixers diagnosed and repaired.",
+    "images": [
+      "/images/mock/shop-tunis-tailor.webp"
+    ],
+    "price": null,
+    "durationMinutes": 60,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Diagnosis included",
+      "Quote before repair"
+    ],
+    "status": "active",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-12T09:00:00.000Z",
+    "updatedAt": "2026-03-12T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65e10000000000000000001b",
+    "shopId": "65b10000000000000000002e",
+    "categoryId": "65c100000000000000000006",
+    "name": "Express alterations",
+    "slug": "express-alterations-couture-manouba",
+    "description": "Hems, waist adjustments and sleeve shortening, done the same day.",
+    "images": [
+      "/images/mock/shop-sousse-dressmaker.webp"
+    ],
+    "price": 19,
+    "durationMinutes": 30,
+    "capacity": 2,
+    "availability": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "12:30"
+      },
+      {
+        "weekday": 1,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 2,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 3,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 4,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 5,
+        "start": "14:30",
+        "end": "18:00"
+      },
+      {
+        "weekday": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ],
+    "highlights": [
+      "Hems and waists while you wait",
+      "Pay in store"
+    ],
+    "status": "hidden",
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-04T09:00:00.000Z",
+    "updatedAt": "2026-03-04T09:00:00.000Z",
+    "deletedAt": null
+  }
+]

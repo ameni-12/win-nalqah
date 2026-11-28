@@ -1,0 +1,3914 @@
+[
+  {
+    "_id": "65f300000000000000000035",
+    "userId": "65a100000000000000000020",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000f",
+    "shopId": "65b100000000000000000004",
+    "rating": 2,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000005c"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-04T05:38:00.000Z",
+    "updatedAt": "2026-07-04T05:38:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000034",
+    "userId": "65a100000000000000000020",
+    "targetType": "product",
+    "targetId": "65d100000000000000000011",
+    "shopId": "65b100000000000000000004",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000005c"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-06T23:51:00.000Z",
+    "updatedAt": "2026-07-06T23:51:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007b",
+    "userId": "65a100000000000000000019",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b8"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-07-11T00:24:00.000Z"
+    },
+    "createdAt": "2026-07-10T08:27:00.000Z",
+    "updatedAt": "2026-07-10T08:27:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007a",
+    "userId": "65a100000000000000000019",
+    "targetType": "product",
+    "targetId": "65d100000000000000000003",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b8"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-14T06:07:00.000Z",
+    "updatedAt": "2026-07-14T06:07:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000089",
+    "userId": "65a100000000000000000025",
+    "targetType": "product",
+    "targetId": "65d10000000000000000008a",
+    "shopId": "65b100000000000000000019",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000c9"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-15T01:57:00.000Z",
+    "updatedAt": "2026-07-15T01:57:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000060",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000e",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000086"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-15T17:29:00.000Z",
+    "updatedAt": "2026-07-15T17:29:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000079",
+    "userId": "65a100000000000000000035",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000f",
+    "shopId": "65b100000000000000000004",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b1"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-07-20T17:12:00.000Z"
+    },
+    "createdAt": "2026-07-18T17:16:00.000Z",
+    "updatedAt": "2026-07-18T17:16:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005f",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000d",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000086"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-20T12:06:00.000Z",
+    "updatedAt": "2026-07-20T12:06:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000036",
+    "userId": "65a100000000000000000040",
+    "targetType": "product",
+    "targetId": "65d100000000000000000014",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000005d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-21T15:03:00.000Z",
+    "updatedAt": "2026-07-21T15:03:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000031",
+    "userId": "65a10000000000000000001b",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000002",
+    "shopId": "65b100000000000000000002",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000055"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-22T16:57:00.000Z",
+    "updatedAt": "2026-07-22T16:57:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000030",
+    "userId": "65a10000000000000000001b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000007",
+    "shopId": "65b100000000000000000002",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000055"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-26T17:01:00.000Z",
+    "updatedAt": "2026-07-26T17:01:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002d",
+    "userId": "65a100000000000000000028",
+    "targetType": "product",
+    "targetId": "65d10000000000000000001c",
+    "shopId": "65b100000000000000000006",
+    "rating": 5,
+    "comment": "Great value for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000004b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-28T15:55:00.000Z",
+    "updatedAt": "2026-07-28T15:55:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000025",
+    "userId": "65a100000000000000000029",
+    "targetType": "product",
+    "targetId": "65d100000000000000000021",
+    "shopId": "65b100000000000000000007",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000038"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-29T07:04:00.000Z",
+    "updatedAt": "2026-07-29T07:04:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000024",
+    "userId": "65a100000000000000000029",
+    "targetType": "product",
+    "targetId": "65d100000000000000000025",
+    "shopId": "65b100000000000000000007",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000038"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-29T14:03:00.000Z",
+    "updatedAt": "2026-07-29T14:03:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000063",
+    "userId": "65a100000000000000000040",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000021",
+    "shopId": "65b100000000000000000021",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000008b"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-07-31T02:24:00.000Z"
+    },
+    "createdAt": "2026-07-30T12:31:00.000Z",
+    "updatedAt": "2026-07-30T12:31:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006a",
+    "userId": "65a100000000000000000002",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000d8",
+    "shopId": "65b10000000000000000002a",
+    "rating": 1,
+    "comment": "Very disappointed.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000009f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-07-30T12:47:00.000Z",
+    "updatedAt": "2026-07-30T12:47:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000009",
+    "userId": "65a10000000000000000000c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000008",
+    "shopId": "65b100000000000000000008",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000000d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-03T13:59:00.000Z",
+    "updatedAt": "2026-08-03T13:59:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000062",
+    "userId": "65a100000000000000000040",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b7",
+    "shopId": "65b100000000000000000021",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000008b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-03T17:41:00.000Z",
+    "updatedAt": "2026-08-03T17:41:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000081",
+    "userId": "65a100000000000000000023",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000012",
+    "shopId": "65b100000000000000000012",
+    "rating": 2,
+    "comment": "Not what I expected from the description.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bb"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-04T17:01:00.000Z",
+    "updatedAt": "2026-08-04T17:01:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007f",
+    "userId": "65a100000000000000000023",
+    "targetType": "product",
+    "targetId": "65d100000000000000000056",
+    "shopId": "65b100000000000000000012",
+    "rating": 1,
+    "comment": "The appointment was not respected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bb"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-08-06T20:39:00.000Z"
+    },
+    "createdAt": "2026-08-05T16:54:00.000Z",
+    "updatedAt": "2026-08-05T16:54:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000080",
+    "userId": "65a100000000000000000023",
+    "targetType": "product",
+    "targetId": "65d100000000000000000054",
+    "shopId": "65b100000000000000000012",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bb"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-06T15:16:00.000Z",
+    "updatedAt": "2026-08-06T15:16:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000008",
+    "userId": "65a10000000000000000000c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000002a",
+    "shopId": "65b100000000000000000008",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000000d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-07T17:44:00.000Z",
+    "updatedAt": "2026-08-07T17:44:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007e",
+    "userId": "65a100000000000000000023",
+    "targetType": "product",
+    "targetId": "65d100000000000000000057",
+    "shopId": "65b100000000000000000012",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bb"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-08T13:44:00.000Z",
+    "updatedAt": "2026-08-08T13:44:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008f",
+    "userId": "65a100000000000000000030",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000e",
+    "shopId": "65b100000000000000000003",
+    "rating": 2,
+    "comment": "Not what I expected from the description.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000d1"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-08-11T08:13:00.000Z"
+    },
+    "createdAt": "2026-08-09T07:42:00.000Z",
+    "updatedAt": "2026-08-09T07:42:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002f",
+    "userId": "65a10000000000000000003f",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b9",
+    "shopId": "65b100000000000000000021",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000054"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-08-14T09:47:00.000Z"
+    },
+    "createdAt": "2026-08-13T08:51:00.000Z",
+    "updatedAt": "2026-08-13T08:51:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000050",
+    "userId": "65a10000000000000000001b",
+    "targetType": "product",
+    "targetId": "65d10000000000000000001c",
+    "shopId": "65b100000000000000000006",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-14T21:39:00.000Z",
+    "updatedAt": "2026-08-14T21:39:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000026",
+    "userId": "65a100000000000000000047",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000a3",
+    "shopId": "65b10000000000000000001d",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000003a"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-08-20T12:21:00.000Z"
+    },
+    "createdAt": "2026-08-17T21:47:00.000Z",
+    "updatedAt": "2026-08-17T21:47:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000046",
+    "userId": "65a10000000000000000004c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000c",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000074"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-20T16:02:00.000Z",
+    "updatedAt": "2026-08-20T16:02:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000047",
+    "userId": "65a10000000000000000004c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000d",
+    "shopId": "65b100000000000000000003",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000074"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-08-22T03:38:00.000Z"
+    },
+    "createdAt": "2026-08-21T18:55:00.000Z",
+    "updatedAt": "2026-08-21T18:55:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001c",
+    "userId": "65a100000000000000000033",
+    "targetType": "product",
+    "targetId": "65d100000000000000000018",
+    "shopId": "65b100000000000000000005",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000030"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-08-25T15:47:00.000Z"
+    },
+    "createdAt": "2026-08-23T18:16:00.000Z",
+    "updatedAt": "2026-08-23T18:16:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000048",
+    "userId": "65a10000000000000000004c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 5,
+    "comment": "Top qualité, merci beaucoup.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000074"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-25T14:54:00.000Z",
+    "updatedAt": "2026-08-25T14:54:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000037",
+    "userId": "65a10000000000000000004f",
+    "targetType": "product",
+    "targetId": "65d10000000000000000001c",
+    "shopId": "65b100000000000000000006",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000005f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-26T01:00:00.000Z",
+    "updatedAt": "2026-08-26T01:00:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001f",
+    "userId": "65a10000000000000000000a",
+    "targetType": "product",
+    "targetId": "65d100000000000000000037",
+    "shopId": "65b10000000000000000000d",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000036"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-08-26T23:36:00.000Z"
+    },
+    "createdAt": "2026-08-26T09:48:00.000Z",
+    "updatedAt": "2026-08-26T09:48:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001b",
+    "userId": "65a100000000000000000033",
+    "targetType": "product",
+    "targetId": "65d100000000000000000015",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000030"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-27T14:40:00.000Z",
+    "updatedAt": "2026-08-27T14:40:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007c",
+    "userId": "65a100000000000000000014",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000c",
+    "shopId": "65b100000000000000000003",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b9"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-08-28T02:37:00.000Z"
+    },
+    "createdAt": "2026-08-27T17:10:00.000Z",
+    "updatedAt": "2026-08-27T17:10:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000020",
+    "userId": "65a10000000000000000000a",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000000d",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000036"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-28T09:31:00.000Z",
+    "updatedAt": "2026-08-28T09:31:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003b",
+    "userId": "65a100000000000000000018",
+    "targetType": "product",
+    "targetId": "65d100000000000000000017",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "Great value for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000062"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-29T02:36:00.000Z",
+    "updatedAt": "2026-08-29T02:36:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000007d",
+    "userId": "65a100000000000000000014",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b9"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-29T17:21:00.000Z",
+    "updatedAt": "2026-08-29T17:21:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003c",
+    "userId": "65a100000000000000000018",
+    "targetType": "product",
+    "targetId": "65d100000000000000000013",
+    "shopId": "65b100000000000000000005",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000062"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-30T01:48:00.000Z",
+    "updatedAt": "2026-08-30T01:48:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008c",
+    "userId": "65a10000000000000000003c",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000000d",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": "Top qualité, merci beaucoup.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000cc"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-30T14:19:00.000Z",
+    "updatedAt": "2026-08-30T14:19:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008b",
+    "userId": "65a10000000000000000003c",
+    "targetType": "product",
+    "targetId": "65d100000000000000000037",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000cc"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-08-31T13:30:00.000Z",
+    "updatedAt": "2026-08-31T13:30:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003e",
+    "userId": "65a100000000000000000020",
+    "targetType": "product",
+    "targetId": "65d100000000000000000093",
+    "shopId": "65b10000000000000000001a",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-02T07:10:00.000Z",
+    "updatedAt": "2026-09-02T07:10:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003f",
+    "userId": "65a100000000000000000020",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000001a",
+    "shopId": "65b10000000000000000001a",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-04T02:23:00.000Z",
+    "updatedAt": "2026-09-04T02:23:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003d",
+    "userId": "65a100000000000000000018",
+    "targetType": "product",
+    "targetId": "65d100000000000000000014",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "Great value for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000062"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-04T08:17:00.000Z",
+    "updatedAt": "2026-09-04T08:17:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000005",
+    "userId": "65a100000000000000000028",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ce",
+    "shopId": "65b100000000000000000028",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000009"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-07T05:40:00.000Z",
+    "updatedAt": "2026-09-07T05:40:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a7",
+    "userId": "65a100000000000000000048",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000002a",
+    "shopId": "65b10000000000000000002a",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000037"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-07T17:31:00.000Z",
+    "updatedAt": "2026-09-07T17:31:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004c",
+    "userId": "65a100000000000000000034",
+    "targetType": "product",
+    "targetId": "65d100000000000000000020",
+    "shopId": "65b100000000000000000006",
+    "rating": 1,
+    "comment": "Arrived damaged and the shop did not answer.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007a"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-09T13:44:00.000Z",
+    "updatedAt": "2026-09-09T13:44:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b8",
+    "userId": "65a100000000000000000047",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000069"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-09-11T11:38:00.000Z"
+    },
+    "createdAt": "2026-09-10T02:57:00.000Z",
+    "updatedAt": "2026-09-10T02:57:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000007",
+    "userId": "65a100000000000000000028",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000028",
+    "shopId": "65b100000000000000000028",
+    "rating": 1,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000009"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-09-11T17:55:00.000Z"
+    },
+    "createdAt": "2026-09-10T05:56:00.000Z",
+    "updatedAt": "2026-09-10T05:56:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000010",
+    "userId": "65a10000000000000000000c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000005b",
+    "shopId": "65b100000000000000000012",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000001a"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-10T09:56:00.000Z",
+    "updatedAt": "2026-09-10T09:56:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000017",
+    "userId": "65a10000000000000000000c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000e",
+    "shopId": "65b100000000000000000003",
+    "rating": 1,
+    "comment": "Very disappointed.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000024"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-10T12:09:00.000Z",
+    "updatedAt": "2026-09-10T12:09:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000006",
+    "userId": "65a100000000000000000028",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ca",
+    "shopId": "65b100000000000000000028",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000009"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-09-13T13:03:00.000Z"
+    },
+    "createdAt": "2026-09-11T09:12:00.000Z",
+    "updatedAt": "2026-09-11T09:12:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000018",
+    "userId": "65a10000000000000000000c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 2,
+    "comment": "Had to wait a long time and nobody called back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000024"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-11T15:11:00.000Z",
+    "updatedAt": "2026-09-11T15:11:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b5",
+    "userId": "65a100000000000000000047",
+    "targetType": "service",
+    "targetId": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000065"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-09-13T16:49:00.000Z"
+    },
+    "createdAt": "2026-09-13T12:01:00.000Z",
+    "updatedAt": "2026-09-13T12:01:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000004",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d100000000000000000081",
+    "shopId": "65b100000000000000000018",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000006"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-14T12:54:00.000Z",
+    "updatedAt": "2026-09-14T12:54:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a6",
+    "userId": "65a100000000000000000048",
+    "targetType": "service",
+    "targetId": "65e100000000000000000017",
+    "shopId": "65b10000000000000000002a",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000037"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-14T19:18:00.000Z",
+    "updatedAt": "2026-09-14T19:18:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009d",
+    "userId": "65a100000000000000000013",
+    "targetType": "service",
+    "targetId": "65e100000000000000000014",
+    "shopId": "65b100000000000000000025",
+    "rating": 5,
+    "comment": "Great value for the price.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000018"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-09-15T08:03:00.000Z"
+    },
+    "createdAt": "2026-09-15T00:49:00.000Z",
+    "updatedAt": "2026-09-15T00:49:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000003",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d100000000000000000082",
+    "shopId": "65b100000000000000000018",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000006"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-15T17:53:00.000Z",
+    "updatedAt": "2026-09-15T17:53:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ac",
+    "userId": "65a10000000000000000004c",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000045"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-16T14:25:00.000Z",
+    "updatedAt": "2026-09-16T14:25:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a5",
+    "userId": "65a10000000000000000004e",
+    "targetType": "service",
+    "targetId": "65e100000000000000000016",
+    "shopId": "65b100000000000000000027",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000036"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-17T14:17:00.000Z",
+    "updatedAt": "2026-09-17T14:17:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001e",
+    "userId": "65a10000000000000000002d",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000008",
+    "shopId": "65b100000000000000000008",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000034"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-17T16:03:00.000Z",
+    "updatedAt": "2026-09-17T16:03:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000076",
+    "userId": "65a100000000000000000024",
+    "targetType": "product",
+    "targetId": "65d100000000000000000073",
+    "shopId": "65b100000000000000000016",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ad"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-17T21:46:00.000Z",
+    "updatedAt": "2026-09-17T21:46:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000075",
+    "userId": "65a100000000000000000024",
+    "targetType": "product",
+    "targetId": "65d100000000000000000075",
+    "shopId": "65b100000000000000000016",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ad"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-18T03:31:00.000Z",
+    "updatedAt": "2026-09-18T03:31:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000cd",
+    "userId": "65a100000000000000000020",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000a5"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-18T23:38:00.000Z",
+    "updatedAt": "2026-09-18T23:38:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002a",
+    "userId": "65a100000000000000000021",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000001e",
+    "shopId": "65b10000000000000000001e",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000041"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-09-19T19:25:00.000Z"
+    },
+    "createdAt": "2026-09-18T23:47:00.000Z",
+    "updatedAt": "2026-09-18T23:47:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000022",
+    "userId": "65a10000000000000000004e",
+    "targetType": "product",
+    "targetId": "65d100000000000000000003",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000037"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-19T11:04:00.000Z",
+    "updatedAt": "2026-09-19T11:04:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000021",
+    "userId": "65a10000000000000000004e",
+    "targetType": "product",
+    "targetId": "65d100000000000000000002",
+    "shopId": "65b100000000000000000001",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000037"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-09-19T19:30:00.000Z"
+    },
+    "createdAt": "2026-09-19T11:07:00.000Z",
+    "updatedAt": "2026-09-19T11:07:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000aa",
+    "userId": "65a10000000000000000000c",
+    "targetType": "service",
+    "targetId": "65e100000000000000000017",
+    "shopId": "65b10000000000000000002a",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000003b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-19T13:01:00.000Z",
+    "updatedAt": "2026-09-19T13:01:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c2",
+    "userId": "65a10000000000000000004a",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000000b",
+    "shopId": "65b10000000000000000000b",
+    "rating": 3,
+    "comment": "Decent quality, packaging could be better.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000008f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-19T17:53:00.000Z",
+    "updatedAt": "2026-09-19T17:53:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a9",
+    "userId": "65a100000000000000000021",
+    "targetType": "service",
+    "targetId": "65e100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000039"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-19T18:17:00.000Z",
+    "updatedAt": "2026-09-19T18:17:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000072",
+    "userId": "65a10000000000000000003d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000c8",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ab"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-20T09:58:00.000Z",
+    "updatedAt": "2026-09-20T09:58:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000029",
+    "userId": "65a100000000000000000021",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ac",
+    "shopId": "65b10000000000000000001e",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000041"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-21T04:16:00.000Z",
+    "updatedAt": "2026-09-21T04:16:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b4",
+    "userId": "65a10000000000000000001e",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 1,
+    "comment": "Arrived damaged and the shop did not answer.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000062"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-09-26T22:40:00.000Z"
+    },
+    "createdAt": "2026-09-24T00:30:00.000Z",
+    "updatedAt": "2026-09-24T00:30:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000023",
+    "userId": "65a10000000000000000004e",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "Top qualité, merci beaucoup.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000037"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-24T05:00:00.000Z",
+    "updatedAt": "2026-09-24T05:00:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c1",
+    "userId": "65a10000000000000000004a",
+    "targetType": "service",
+    "targetId": "65e100000000000000000009",
+    "shopId": "65b10000000000000000000b",
+    "rating": 1,
+    "comment": "The appointment was not respected.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000008f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-25T13:44:00.000Z",
+    "updatedAt": "2026-09-25T13:44:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001d",
+    "userId": "65a10000000000000000002d",
+    "targetType": "product",
+    "targetId": "65d100000000000000000027",
+    "shopId": "65b100000000000000000008",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000034"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-09-28T07:12:00.000Z"
+    },
+    "createdAt": "2026-09-25T16:34:00.000Z",
+    "updatedAt": "2026-09-25T16:34:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b3",
+    "userId": "65a10000000000000000001e",
+    "targetType": "service",
+    "targetId": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 2,
+    "comment": "Not what I expected from the description.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000062"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-25T17:01:00.000Z",
+    "updatedAt": "2026-09-25T17:01:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000015",
+    "userId": "65a10000000000000000002c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000e",
+    "shopId": "65b100000000000000000003",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000020"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-25T20:43:00.000Z",
+    "updatedAt": "2026-09-25T20:43:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000cc",
+    "userId": "65a100000000000000000020",
+    "targetType": "service",
+    "targetId": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000a5"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-25T23:25:00.000Z",
+    "updatedAt": "2026-09-25T23:25:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000041",
+    "userId": "65a100000000000000000038",
+    "targetType": "product",
+    "targetId": "65d100000000000000000039",
+    "shopId": "65b10000000000000000000e",
+    "rating": 1,
+    "comment": "Very disappointed.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006e"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-09-26T08:22:00.000Z"
+    },
+    "createdAt": "2026-09-26T02:07:00.000Z",
+    "updatedAt": "2026-09-26T02:07:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000040",
+    "userId": "65a100000000000000000038",
+    "targetType": "product",
+    "targetId": "65d10000000000000000003d",
+    "shopId": "65b10000000000000000000e",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-26T03:54:00.000Z",
+    "updatedAt": "2026-09-26T03:54:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000016",
+    "userId": "65a10000000000000000002c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000020"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-27T23:42:00.000Z",
+    "updatedAt": "2026-09-27T23:42:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000061",
+    "userId": "65a100000000000000000010",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b9",
+    "shopId": "65b100000000000000000021",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000089"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-09-28T07:36:00.000Z",
+    "updatedAt": "2026-09-28T07:36:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000014",
+    "userId": "65a10000000000000000002c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000d",
+    "shopId": "65b100000000000000000003",
+    "rating": 2,
+    "comment": "Not what I expected from the description.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000020"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-10-03T09:03:00.000Z"
+    },
+    "createdAt": "2026-09-30T17:43:00.000Z",
+    "updatedAt": "2026-09-30T17:43:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000002",
+    "userId": "65a10000000000000000003d",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000013",
+    "shopId": "65b100000000000000000013",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000003"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-02T19:50:00.000Z",
+    "updatedAt": "2026-10-02T19:50:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000001",
+    "userId": "65a10000000000000000003d",
+    "targetType": "product",
+    "targetId": "65d100000000000000000060",
+    "shopId": "65b100000000000000000013",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000003"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-02T21:19:00.000Z",
+    "updatedAt": "2026-10-02T21:19:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000065",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000e5",
+    "shopId": "65b10000000000000000002b",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000091"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-06T08:20:00.000Z",
+    "updatedAt": "2026-10-06T08:20:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000066",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000e2",
+    "shopId": "65b10000000000000000002b",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000091"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-07T13:22:00.000Z",
+    "updatedAt": "2026-10-07T13:22:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000039",
+    "userId": "65a100000000000000000017",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000c",
+    "shopId": "65b100000000000000000003",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000061"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-10-09T07:46:00.000Z"
+    },
+    "createdAt": "2026-10-07T20:46:00.000Z",
+    "updatedAt": "2026-10-07T20:46:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ce",
+    "userId": "65a100000000000000000009",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000f",
+    "shopId": "65b100000000000000000018",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000ac"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-07T22:33:00.000Z",
+    "updatedAt": "2026-10-07T22:33:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002c",
+    "userId": "65a10000000000000000002b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000020",
+    "shopId": "65b100000000000000000006",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000044"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-08T09:09:00.000Z",
+    "updatedAt": "2026-10-08T09:09:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000038",
+    "userId": "65a10000000000000000001c",
+    "targetType": "product",
+    "targetId": "65d100000000000000000084",
+    "shopId": "65b100000000000000000018",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000060"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-09T12:23:00.000Z",
+    "updatedAt": "2026-10-09T12:23:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000073",
+    "userId": "65a10000000000000000004c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000a",
+    "shopId": "65b100000000000000000002",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ac"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-10T04:13:00.000Z",
+    "updatedAt": "2026-10-10T04:13:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002b",
+    "userId": "65a10000000000000000002b",
+    "targetType": "product",
+    "targetId": "65d10000000000000000001d",
+    "shopId": "65b100000000000000000006",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000044"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-10T14:34:00.000Z",
+    "updatedAt": "2026-10-10T14:34:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009b",
+    "userId": "65a10000000000000000003e",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000023",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000000d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-10T15:24:00.000Z",
+    "updatedAt": "2026-10-10T15:24:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000003a",
+    "userId": "65a100000000000000000017",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000e",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000061"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-10T18:33:00.000Z",
+    "updatedAt": "2026-10-10T18:33:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006d",
+    "userId": "65a100000000000000000033",
+    "targetType": "product",
+    "targetId": "65d100000000000000000058",
+    "shopId": "65b100000000000000000012",
+    "rating": 2,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a3"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-10-13T13:49:00.000Z"
+    },
+    "createdAt": "2026-10-12T00:10:00.000Z",
+    "updatedAt": "2026-10-12T00:10:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ba",
+    "userId": "65a100000000000000000044",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000c",
+    "shopId": "65b10000000000000000000c",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000073"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-14T16:50:00.000Z",
+    "updatedAt": "2026-10-14T16:50:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000090",
+    "userId": "65a10000000000000000000f",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000c3",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000d3"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-14T21:22:00.000Z",
+    "updatedAt": "2026-10-14T21:22:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000074",
+    "userId": "65a10000000000000000004c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000002",
+    "shopId": "65b100000000000000000002",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ac"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-15T06:13:00.000Z",
+    "updatedAt": "2026-10-15T06:13:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009a",
+    "userId": "65a10000000000000000003e",
+    "targetType": "service",
+    "targetId": "65e100000000000000000011",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": "Top qualité, merci beaucoup.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000000d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-15T22:39:00.000Z",
+    "updatedAt": "2026-10-15T22:39:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000082",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ac",
+    "shopId": "65b10000000000000000001e",
+    "rating": 3,
+    "comment": "Decent quality, packaging could be better.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bf"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-16T06:27:00.000Z",
+    "updatedAt": "2026-10-16T06:27:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ae",
+    "userId": "65a100000000000000000031",
+    "targetType": "service",
+    "targetId": "65e100000000000000000007",
+    "shopId": "65b100000000000000000008",
+    "rating": 3,
+    "comment": "Decent quality, packaging could be better.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000050"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-17T01:11:00.000Z",
+    "updatedAt": "2026-10-17T01:11:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000083",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ad",
+    "shopId": "65b10000000000000000001e",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bf"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-17T03:23:00.000Z",
+    "updatedAt": "2026-10-17T03:23:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000bf",
+    "userId": "65a100000000000000000003",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000002c",
+    "shopId": "65b10000000000000000002c",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000080"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-17T16:44:00.000Z",
+    "updatedAt": "2026-10-17T16:44:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000019",
+    "userId": "65a10000000000000000003c",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000aa",
+    "shopId": "65b10000000000000000001e",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000026"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-10-18T23:30:00.000Z"
+    },
+    "createdAt": "2026-10-18T06:27:00.000Z",
+    "updatedAt": "2026-10-18T06:27:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006c",
+    "userId": "65a100000000000000000033",
+    "targetType": "product",
+    "targetId": "65d10000000000000000005a",
+    "shopId": "65b100000000000000000012",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a3"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-19T05:45:00.000Z",
+    "updatedAt": "2026-10-19T05:45:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000099",
+    "userId": "65a10000000000000000004a",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000a",
+    "shopId": "65b10000000000000000000b",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000000a"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-19T10:14:00.000Z",
+    "updatedAt": "2026-10-19T10:14:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b0",
+    "userId": "65a100000000000000000014",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000005c"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-10-20T08:06:00.000Z"
+    },
+    "createdAt": "2026-10-19T17:02:00.000Z",
+    "updatedAt": "2026-10-19T17:02:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000091",
+    "userId": "65a10000000000000000000f",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000023",
+    "shopId": "65b100000000000000000023",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000d3"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-20T00:46:00.000Z",
+    "updatedAt": "2026-10-20T00:46:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004e",
+    "userId": "65a10000000000000000001c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000020",
+    "shopId": "65b100000000000000000020",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007b"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-10-23T10:37:00.000Z"
+    },
+    "createdAt": "2026-10-21T12:22:00.000Z",
+    "updatedAt": "2026-10-21T12:22:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000053",
+    "userId": "65a100000000000000000005",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000eb",
+    "shopId": "65b10000000000000000002c",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000080"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-21T14:11:00.000Z",
+    "updatedAt": "2026-10-21T14:11:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000032",
+    "userId": "65a100000000000000000039",
+    "targetType": "product",
+    "targetId": "65d100000000000000000016",
+    "shopId": "65b100000000000000000005",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000059"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-22T20:12:00.000Z",
+    "updatedAt": "2026-10-22T20:12:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000084",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000aa",
+    "shopId": "65b10000000000000000001e",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000bf"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-10-24T05:06:00.000Z"
+    },
+    "createdAt": "2026-10-23T02:07:00.000Z",
+    "updatedAt": "2026-10-23T02:07:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000054",
+    "userId": "65a100000000000000000005",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ea",
+    "shopId": "65b10000000000000000002c",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000080"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-10-25T10:59:00.000Z"
+    },
+    "createdAt": "2026-10-23T12:10:00.000Z",
+    "updatedAt": "2026-10-23T12:10:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000055",
+    "userId": "65a100000000000000000005",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000002c",
+    "shopId": "65b10000000000000000002c",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000080"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-23T16:02:00.000Z",
+    "updatedAt": "2026-10-23T16:02:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000043",
+    "userId": "65a100000000000000000036",
+    "targetType": "product",
+    "targetId": "65d100000000000000000035",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-23T17:43:00.000Z",
+    "updatedAt": "2026-10-23T17:43:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000033",
+    "userId": "65a100000000000000000039",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000005",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000059"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-24T01:07:00.000Z",
+    "updatedAt": "2026-10-24T01:07:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000064",
+    "userId": "65a10000000000000000001a",
+    "targetType": "product",
+    "targetId": "65d10000000000000000003f",
+    "shopId": "65b10000000000000000000e",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000008c"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-24T07:11:00.000Z",
+    "updatedAt": "2026-10-24T07:11:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000042",
+    "userId": "65a100000000000000000036",
+    "targetType": "product",
+    "targetId": "65d100000000000000000038",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000006f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-24T11:17:00.000Z",
+    "updatedAt": "2026-10-24T11:17:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000be",
+    "userId": "65a100000000000000000003",
+    "targetType": "service",
+    "targetId": "65e100000000000000000018",
+    "shopId": "65b10000000000000000002c",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000080"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-24T18:27:00.000Z",
+    "updatedAt": "2026-10-24T18:27:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009f",
+    "userId": "65a100000000000000000002",
+    "targetType": "service",
+    "targetId": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000001f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-25T15:09:00.000Z",
+    "updatedAt": "2026-10-25T15:09:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004d",
+    "userId": "65a10000000000000000001c",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b3",
+    "shopId": "65b100000000000000000020",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-25T16:26:00.000Z",
+    "updatedAt": "2026-10-25T16:26:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000cf",
+    "userId": "65a100000000000000000002",
+    "targetType": "service",
+    "targetId": "65e100000000000000000019",
+    "shopId": "65b10000000000000000002d",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000ae"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-25T16:46:00.000Z",
+    "updatedAt": "2026-10-25T16:46:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c4",
+    "userId": "65a100000000000000000031",
+    "targetType": "service",
+    "targetId": "65e100000000000000000019",
+    "shopId": "65b10000000000000000002d",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000091"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-25T17:36:00.000Z",
+    "updatedAt": "2026-10-25T17:36:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c8",
+    "userId": "65a10000000000000000002c",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000097"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-10-28T06:37:00.000Z"
+    },
+    "createdAt": "2026-10-26T12:18:00.000Z",
+    "updatedAt": "2026-10-26T12:18:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000b",
+    "userId": "65a100000000000000000004",
+    "targetType": "product",
+    "targetId": "65d10000000000000000007e",
+    "shopId": "65b100000000000000000017",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000011"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-26T14:34:00.000Z",
+    "updatedAt": "2026-10-26T14:34:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c3",
+    "userId": "65a100000000000000000040",
+    "targetType": "service",
+    "targetId": "65e100000000000000000014",
+    "shopId": "65b100000000000000000025",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000090"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-26T17:58:00.000Z",
+    "updatedAt": "2026-10-26T17:58:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000d0",
+    "userId": "65a100000000000000000051",
+    "targetType": "service",
+    "targetId": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000b2"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-27T15:44:00.000Z",
+    "updatedAt": "2026-10-27T15:44:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a0",
+    "userId": "65a100000000000000000002",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 3,
+    "comment": "Decent quality, packaging could be better.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000001f"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-10-31T00:08:00.000Z"
+    },
+    "createdAt": "2026-10-29T17:00:00.000Z",
+    "updatedAt": "2026-10-29T17:00:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000096",
+    "userId": "65a10000000000000000004d",
+    "targetType": "service",
+    "targetId": "65e100000000000000000015",
+    "shopId": "65b100000000000000000026",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000006"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-01T15:43:00.000Z"
+    },
+    "createdAt": "2026-10-29T17:56:00.000Z",
+    "updatedAt": "2026-10-29T17:56:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000058",
+    "userId": "65a100000000000000000002",
+    "targetType": "product",
+    "targetId": "65d100000000000000000009",
+    "shopId": "65b100000000000000000002",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000082"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-10-31T19:56:00.000Z"
+    },
+    "createdAt": "2026-10-30T11:13:00.000Z",
+    "updatedAt": "2026-10-30T11:13:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ca",
+    "userId": "65a10000000000000000002b",
+    "targetType": "service",
+    "targetId": "65e100000000000000000010",
+    "shopId": "65b10000000000000000001c",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000009a"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-30T12:55:00.000Z",
+    "updatedAt": "2026-10-30T12:55:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c9",
+    "userId": "65a100000000000000000028",
+    "targetType": "service",
+    "targetId": "65e100000000000000000011",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000098"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-30T13:32:00.000Z",
+    "updatedAt": "2026-10-30T13:32:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000057",
+    "userId": "65a100000000000000000002",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000a",
+    "shopId": "65b100000000000000000002",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000082"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-30T13:40:00.000Z",
+    "updatedAt": "2026-10-30T13:40:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c0",
+    "userId": "65a10000000000000000001c",
+    "targetType": "service",
+    "targetId": "65e100000000000000000009",
+    "shopId": "65b10000000000000000000b",
+    "rating": 3,
+    "comment": "Correct, but nothing special.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000008c"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-01T11:32:00.000Z"
+    },
+    "createdAt": "2026-10-30T18:51:00.000Z",
+    "updatedAt": "2026-10-30T18:51:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000097",
+    "userId": "65a10000000000000000004d",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000026",
+    "shopId": "65b100000000000000000026",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000006"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-30T19:59:00.000Z",
+    "updatedAt": "2026-10-30T19:59:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000059",
+    "userId": "65a100000000000000000002",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000002",
+    "shopId": "65b100000000000000000002",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000082"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-10-31T16:25:00.000Z",
+    "updatedAt": "2026-10-31T16:25:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000056",
+    "userId": "65a100000000000000000002",
+    "targetType": "product",
+    "targetId": "65d100000000000000000008",
+    "shopId": "65b100000000000000000002",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000082"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-01T09:22:00.000Z",
+    "updatedAt": "2026-11-01T09:22:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b1",
+    "userId": "65a10000000000000000001d",
+    "targetType": "service",
+    "targetId": "65e100000000000000000007",
+    "shopId": "65b100000000000000000008",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000061"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-03T16:20:00.000Z"
+    },
+    "createdAt": "2026-11-02T20:29:00.000Z",
+    "updatedAt": "2026-11-02T20:29:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b2",
+    "userId": "65a10000000000000000001d",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000008",
+    "shopId": "65b100000000000000000008",
+    "rating": 5,
+    "comment": "Great value for the price.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000061"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-11-05T15:37:00.000Z"
+    },
+    "createdAt": "2026-11-04T02:21:00.000Z",
+    "updatedAt": "2026-11-04T02:21:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000c",
+    "userId": "65a10000000000000000003b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000002",
+    "shopId": "65b100000000000000000001",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000013"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-04T14:16:00.000Z",
+    "updatedAt": "2026-11-04T14:16:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a8",
+    "userId": "65a100000000000000000030",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000b",
+    "shopId": "65b10000000000000000000c",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000038"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-04T15:38:00.000Z",
+    "updatedAt": "2026-11-04T15:38:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ab",
+    "userId": "65a100000000000000000005",
+    "targetType": "service",
+    "targetId": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000003d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-04T15:43:00.000Z",
+    "updatedAt": "2026-11-04T15:43:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000cb",
+    "userId": "65a10000000000000000002b",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000001c",
+    "shopId": "65b10000000000000000001c",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000009a"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-04T21:45:00.000Z",
+    "updatedAt": "2026-11-04T21:45:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000d",
+    "userId": "65a10000000000000000003b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000005",
+    "shopId": "65b100000000000000000001",
+    "rating": 1,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000013"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Sorry for the wait — we have added a second person on Saturdays.",
+      "at": "2026-11-05T19:41:00.000Z"
+    },
+    "createdAt": "2026-11-05T11:10:00.000Z",
+    "updatedAt": "2026-11-05T11:10:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000bc",
+    "userId": "65a100000000000000000015",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000a",
+    "shopId": "65b10000000000000000000b",
+    "rating": 1,
+    "comment": "Very disappointed.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000078"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-05T19:35:00.000Z",
+    "updatedAt": "2026-11-05T19:35:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000095",
+    "userId": "65a100000000000000000036",
+    "targetType": "service",
+    "targetId": "65e100000000000000000012",
+    "shopId": "65b100000000000000000024",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000003"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-06T20:57:00.000Z",
+    "updatedAt": "2026-11-06T20:57:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000012",
+    "userId": "65a10000000000000000002f",
+    "targetType": "product",
+    "targetId": "65d100000000000000000017",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "Top qualité, merci beaucoup.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000001e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-07T12:51:00.000Z",
+    "updatedAt": "2026-11-07T12:51:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a4",
+    "userId": "65a100000000000000000051",
+    "targetType": "service",
+    "targetId": "65e100000000000000000019",
+    "shopId": "65b10000000000000000002d",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000033"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-07T20:46:00.000Z",
+    "updatedAt": "2026-11-07T20:46:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a2",
+    "userId": "65a100000000000000000008",
+    "targetType": "service",
+    "targetId": "65e100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000029"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-08T18:36:00.000Z",
+    "updatedAt": "2026-11-08T18:36:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000045",
+    "userId": "65a100000000000000000048",
+    "targetType": "product",
+    "targetId": "65d100000000000000000036",
+    "shopId": "65b10000000000000000000d",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000072"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-10T17:52:00.000Z"
+    },
+    "createdAt": "2026-11-08T20:02:00.000Z",
+    "updatedAt": "2026-11-08T20:02:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008d",
+    "userId": "65a10000000000000000000a",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000a2",
+    "shopId": "65b10000000000000000001d",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ce"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-12T02:20:00.000Z"
+    },
+    "createdAt": "2026-11-09T02:53:00.000Z",
+    "updatedAt": "2026-11-09T02:53:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000013",
+    "userId": "65a10000000000000000002f",
+    "targetType": "product",
+    "targetId": "65d100000000000000000013",
+    "shopId": "65b100000000000000000005",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000001e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-10T06:29:00.000Z",
+    "updatedAt": "2026-11-10T06:29:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000e",
+    "userId": "65a10000000000000000003b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000004",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000013"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-10T10:32:00.000Z",
+    "updatedAt": "2026-11-10T10:32:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006b",
+    "userId": "65a100000000000000000043",
+    "targetType": "product",
+    "targetId": "65d100000000000000000036",
+    "shopId": "65b10000000000000000000d",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a1"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-10T12:56:00.000Z",
+    "updatedAt": "2026-11-10T12:56:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c7",
+    "userId": "65a100000000000000000003",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000024",
+    "shopId": "65b100000000000000000024",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000094"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-11T12:26:00.000Z"
+    },
+    "createdAt": "2026-11-10T18:45:00.000Z",
+    "updatedAt": "2026-11-10T18:45:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000067",
+    "userId": "65a100000000000000000026",
+    "targetType": "product",
+    "targetId": "65d10000000000000000004d",
+    "shopId": "65b100000000000000000010",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000095"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-10T21:35:00.000Z",
+    "updatedAt": "2026-11-10T21:35:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000086",
+    "userId": "65a10000000000000000004b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000010",
+    "shopId": "65b100000000000000000004",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000c0"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-12T20:00:00.000Z"
+    },
+    "createdAt": "2026-11-10T22:58:00.000Z",
+    "updatedAt": "2026-11-10T22:58:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000068",
+    "userId": "65a100000000000000000021",
+    "targetType": "product",
+    "targetId": "65d100000000000000000089",
+    "shopId": "65b100000000000000000019",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000096"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-11T17:05:00.000Z",
+    "updatedAt": "2026-11-11T17:05:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000052",
+    "userId": "65a10000000000000000003c",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000e0",
+    "shopId": "65b10000000000000000002b",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-12T06:07:00.000Z",
+    "updatedAt": "2026-11-12T06:07:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000001a",
+    "userId": "65a10000000000000000000f",
+    "targetType": "product",
+    "targetId": "65d100000000000000000059",
+    "shopId": "65b100000000000000000012",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000002b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-12T22:31:00.000Z",
+    "updatedAt": "2026-11-12T22:31:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008e",
+    "userId": "65a10000000000000000000a",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000a8",
+    "shopId": "65b10000000000000000001d",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ce"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-13T02:36:00.000Z",
+    "updatedAt": "2026-11-13T02:36:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000bd",
+    "userId": "65a100000000000000000015",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000000b",
+    "shopId": "65b10000000000000000000b",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000078"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-13T13:14:00.000Z",
+    "updatedAt": "2026-11-13T13:14:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c6",
+    "userId": "65a100000000000000000003",
+    "targetType": "service",
+    "targetId": "65e100000000000000000012",
+    "shopId": "65b100000000000000000024",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000094"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-13T13:30:00.000Z",
+    "updatedAt": "2026-11-13T13:30:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000c5",
+    "userId": "65a100000000000000000021",
+    "targetType": "service",
+    "targetId": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000093"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-13T17:04:00.000Z",
+    "updatedAt": "2026-11-13T17:04:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000011",
+    "userId": "65a10000000000000000002f",
+    "targetType": "product",
+    "targetId": "65d100000000000000000014",
+    "shopId": "65b100000000000000000005",
+    "rating": 5,
+    "comment": "The craftsmanship is outstanding.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000001e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-14T13:07:00.000Z",
+    "updatedAt": "2026-11-14T13:07:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000085",
+    "userId": "65a10000000000000000004b",
+    "targetType": "product",
+    "targetId": "65d10000000000000000000f",
+    "shopId": "65b100000000000000000004",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000c0"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Merci pour votre confiance !",
+      "at": "2026-11-15T21:27:00.000Z"
+    },
+    "createdAt": "2026-11-15T01:36:00.000Z",
+    "updatedAt": "2026-11-15T01:36:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000bb",
+    "userId": "65a100000000000000000049",
+    "targetType": "service",
+    "targetId": "65e100000000000000000013",
+    "shopId": "65b100000000000000000024",
+    "rating": 4,
+    "comment": "Good experience, I would come back.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000074"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-15T12:34:00.000Z",
+    "updatedAt": "2026-11-15T12:34:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000008a",
+    "userId": "65a100000000000000000016",
+    "targetType": "product",
+    "targetId": "65d10000000000000000008f",
+    "shopId": "65b10000000000000000001a",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000ca"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-15T13:28:00.000Z",
+    "updatedAt": "2026-11-15T13:28:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000051",
+    "userId": "65a10000000000000000003c",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000df",
+    "shopId": "65b10000000000000000002b",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007f"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-17T06:37:00.000Z",
+    "updatedAt": "2026-11-17T06:37:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b6",
+    "userId": "65a10000000000000000000e",
+    "targetType": "service",
+    "targetId": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000067"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-17T21:35:00.000Z",
+    "updatedAt": "2026-11-17T21:35:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000093",
+    "userId": "65a10000000000000000003b",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000bb",
+    "shopId": "65b100000000000000000022",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000db"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-17T22:31:00.000Z",
+    "updatedAt": "2026-11-17T22:31:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004f",
+    "userId": "65a10000000000000000000d",
+    "targetType": "product",
+    "targetId": "65d10000000000000000002e",
+    "shopId": "65b100000000000000000009",
+    "rating": 3,
+    "comment": "OK for the price.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000007d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-18T05:08:00.000Z",
+    "updatedAt": "2026-11-18T05:08:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000069",
+    "userId": "65a100000000000000000021",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000019",
+    "shopId": "65b100000000000000000019",
+    "rating": 2,
+    "comment": "Quality is average.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000096"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-21T07:39:00.000Z"
+    },
+    "createdAt": "2026-11-18T14:33:00.000Z",
+    "updatedAt": "2026-11-18T14:33:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009c",
+    "userId": "65a100000000000000000002",
+    "targetType": "service",
+    "targetId": "65e100000000000000000003",
+    "shopId": "65b100000000000000000003",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000012"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-18T15:47:00.000Z",
+    "updatedAt": "2026-11-18T15:47:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000002e",
+    "userId": "65a100000000000000000018",
+    "targetType": "product",
+    "targetId": "65d100000000000000000052",
+    "shopId": "65b100000000000000000011",
+    "rating": 4,
+    "comment": "Friendly service and good advice.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000053"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-19T19:34:00.000Z",
+    "updatedAt": "2026-11-19T19:34:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b7",
+    "userId": "65a100000000000000000012",
+    "targetType": "service",
+    "targetId": "65e100000000000000000007",
+    "shopId": "65b100000000000000000008",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000068"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-20T00:46:00.000Z",
+    "updatedAt": "2026-11-20T00:46:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000a",
+    "userId": "65a100000000000000000026",
+    "targetType": "product",
+    "targetId": "65d100000000000000000084",
+    "shopId": "65b100000000000000000018",
+    "rating": 4,
+    "comment": "Très bien, juste un peu cher.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f10000000000000000000e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-20T08:59:00.000Z",
+    "updatedAt": "2026-11-20T08:59:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000088",
+    "userId": "65a100000000000000000011",
+    "targetType": "product",
+    "targetId": "65d10000000000000000005f",
+    "shopId": "65b100000000000000000013",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000c7"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-21T08:17:00.000Z",
+    "updatedAt": "2026-11-21T08:17:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000092",
+    "userId": "65a10000000000000000003b",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000bc",
+    "shopId": "65b100000000000000000022",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000db"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-22T09:29:00.000Z"
+    },
+    "createdAt": "2026-11-22T06:37:00.000Z",
+    "updatedAt": "2026-11-22T06:37:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000ad",
+    "userId": "65a100000000000000000012",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000c",
+    "shopId": "65b10000000000000000000c",
+    "rating": 1,
+    "comment": "Very disappointed.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000004c"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-22T12:16:00.000Z",
+    "updatedAt": "2026-11-22T12:16:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000078",
+    "userId": "65a100000000000000000014",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ae",
+    "shopId": "65b10000000000000000001f",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b0"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-22T12:50:00.000Z",
+    "updatedAt": "2026-11-22T12:50:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000094",
+    "userId": "65a10000000000000000003b",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000022",
+    "shopId": "65b100000000000000000022",
+    "rating": 2,
+    "comment": "Had to wait a long time and nobody called back.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000db"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-22T23:36:00.000Z",
+    "updatedAt": "2026-11-22T23:36:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004a",
+    "userId": "65a10000000000000000002c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000005e",
+    "shopId": "65b100000000000000000013",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000077"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-11-24T19:43:00.000Z"
+    },
+    "createdAt": "2026-11-23T00:46:00.000Z",
+    "updatedAt": "2026-11-23T00:46:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000087",
+    "userId": "65a10000000000000000002b",
+    "targetType": "product",
+    "targetId": "65d100000000000000000069",
+    "shopId": "65b100000000000000000014",
+    "rating": 1,
+    "comment": "Arrived damaged and the shop did not answer.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000c4"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for the feedback, we will improve the packaging.",
+      "at": "2026-11-25T06:55:00.000Z"
+    },
+    "createdAt": "2026-11-23T04:20:00.000Z",
+    "updatedAt": "2026-11-23T04:20:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000070",
+    "userId": "65a10000000000000000002e",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000c6",
+    "shopId": "65b100000000000000000023",
+    "rating": 5,
+    "comment": "Parfait, je recommande !",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a8"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-23T08:20:00.000Z",
+    "updatedAt": "2026-11-23T08:20:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006f",
+    "userId": "65a100000000000000000050",
+    "targetType": "shop",
+    "targetId": "65b10000000000000000001a",
+    "shopId": "65b10000000000000000001a",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a6"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T00:32:00.000Z",
+    "updatedAt": "2026-11-24T00:32:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000071",
+    "userId": "65a10000000000000000002e",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000023",
+    "shopId": "65b100000000000000000023",
+    "rating": 2,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a8"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T04:29:00.000Z",
+    "updatedAt": "2026-11-24T04:29:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000009e",
+    "userId": "65a10000000000000000003d",
+    "targetType": "service",
+    "targetId": "65e100000000000000000017",
+    "shopId": "65b10000000000000000002a",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000001e"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T12:27:00.000Z",
+    "updatedAt": "2026-11-24T12:27:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000d1",
+    "userId": "65a100000000000000000042",
+    "targetType": "service",
+    "targetId": "65e100000000000000000018",
+    "shopId": "65b10000000000000000002c",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f2000000000000000000b3"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T14:37:00.000Z",
+    "updatedAt": "2026-11-24T14:37:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005e",
+    "userId": "65a10000000000000000002e",
+    "targetType": "product",
+    "targetId": "65d100000000000000000075",
+    "shopId": "65b100000000000000000016",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000085"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T19:15:00.000Z",
+    "updatedAt": "2026-11-24T19:15:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000b9",
+    "userId": "65a100000000000000000035",
+    "targetType": "service",
+    "targetId": "65e100000000000000000004",
+    "shopId": "65b100000000000000000004",
+    "rating": 5,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000006b"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-24T21:05:00.000Z",
+    "updatedAt": "2026-11-24T21:05:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000049",
+    "userId": "65a10000000000000000002c",
+    "targetType": "product",
+    "targetId": "65d10000000000000000005f",
+    "shopId": "65b100000000000000000013",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000077"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-25T22:07:00.000Z"
+    },
+    "createdAt": "2026-11-24T21:43:00.000Z",
+    "updatedAt": "2026-11-24T21:43:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005b",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000e9",
+    "shopId": "65b10000000000000000002c",
+    "rating": 3,
+    "comment": "Decent quality, packaging could be better.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000084"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-11-25T22:24:00.000Z"
+    },
+    "createdAt": "2026-11-25T11:16:00.000Z",
+    "updatedAt": "2026-11-25T11:16:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000044",
+    "userId": "65a100000000000000000025",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000aa",
+    "shopId": "65b10000000000000000001e",
+    "rating": 1,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000071"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you! Please share a photo when it’s on your table.",
+      "at": "2026-11-26T00:17:00.000Z"
+    },
+    "createdAt": "2026-11-25T14:26:00.000Z",
+    "updatedAt": "2026-11-25T14:26:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000004b",
+    "userId": "65a10000000000000000002c",
+    "targetType": "shop",
+    "targetId": "65b100000000000000000013",
+    "shopId": "65b100000000000000000013",
+    "rating": 1,
+    "comment": "The appointment was not respected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000077"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-25T17:46:00.000Z",
+    "updatedAt": "2026-11-25T17:46:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005c",
+    "userId": "65a10000000000000000002e",
+    "targetType": "product",
+    "targetId": "65d100000000000000000079",
+    "shopId": "65b100000000000000000016",
+    "rating": 5,
+    "comment": "Even better in person. Thank you!",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000085"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-25T18:17:00.000Z",
+    "updatedAt": "2026-11-25T18:17:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a1",
+    "userId": "65a100000000000000000027",
+    "targetType": "service",
+    "targetId": "65e10000000000000000000d",
+    "shopId": "65b100000000000000000016",
+    "rating": 2,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000020"
+    },
+    "status": "published",
+    "reply": {
+      "text": "Thank you for your kind words, see you soon!",
+      "at": "2026-11-28T03:49:00.000Z"
+    },
+    "createdAt": "2026-11-25T20:08:00.000Z",
+    "updatedAt": "2026-11-25T20:08:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000098",
+    "userId": "65a100000000000000000046",
+    "targetType": "service",
+    "targetId": "65e100000000000000000019",
+    "shopId": "65b10000000000000000002d",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000009"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-25T20:48:00.000Z",
+    "updatedAt": "2026-11-25T20:48:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000a3",
+    "userId": "65a100000000000000000039",
+    "targetType": "service",
+    "targetId": "65e100000000000000000013",
+    "shopId": "65b100000000000000000024",
+    "rating": 5,
+    "comment": "Arrived quickly and well packed. Will order again.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f20000000000000000002d"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-25T21:15:00.000Z",
+    "updatedAt": "2026-11-25T21:15:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000028",
+    "userId": "65a100000000000000000025",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b3",
+    "shopId": "65b100000000000000000020",
+    "rating": 3,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000040"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-26T09:33:00.000Z",
+    "updatedAt": "2026-11-26T09:33:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005d",
+    "userId": "65a10000000000000000002e",
+    "targetType": "product",
+    "targetId": "65d100000000000000000077",
+    "shopId": "65b100000000000000000016",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000085"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-26T14:55:00.000Z",
+    "updatedAt": "2026-11-26T14:55:00.000Z"
+  },
+  {
+    "_id": "65f3000000000000000000af",
+    "userId": "65a100000000000000000010",
+    "targetType": "service",
+    "targetId": "65e100000000000000000001",
+    "shopId": "65b100000000000000000001",
+    "rating": 3,
+    "comment": "Bien mais l’attente était longue.",
+    "verified": true,
+    "source": {
+      "type": "reservation",
+      "id": "65f200000000000000000052"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-26T16:37:00.000Z",
+    "updatedAt": "2026-11-26T16:37:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000027",
+    "userId": "65a100000000000000000025",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000b4",
+    "shopId": "65b100000000000000000020",
+    "rating": 4,
+    "comment": "Very good overall, delivery took a little longer than expected.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000040"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-27T08:36:00.000Z",
+    "updatedAt": "2026-11-27T08:36:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000005a",
+    "userId": "65a10000000000000000003a",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000ec",
+    "shopId": "65b10000000000000000002c",
+    "rating": 5,
+    "comment": "Beautiful work, exactly as in the photos.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000084"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-27T12:31:00.000Z",
+    "updatedAt": "2026-11-27T12:31:00.000Z"
+  },
+  {
+    "_id": "65f300000000000000000077",
+    "userId": "65a100000000000000000014",
+    "targetType": "product",
+    "targetId": "65d1000000000000000000af",
+    "shopId": "65b10000000000000000001f",
+    "rating": 4,
+    "comment": null,
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000b0"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-27T15:33:00.000Z",
+    "updatedAt": "2026-11-27T15:33:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000000f",
+    "userId": "65a100000000000000000003",
+    "targetType": "product",
+    "targetId": "65d100000000000000000084",
+    "shopId": "65b100000000000000000018",
+    "rating": 4,
+    "comment": "Nice quality, colours slightly different from the photo.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f100000000000000000015"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-27T21:55:00.000Z",
+    "updatedAt": "2026-11-27T21:55:00.000Z"
+  },
+  {
+    "_id": "65f30000000000000000006e",
+    "userId": "65a100000000000000000050",
+    "targetType": "product",
+    "targetId": "65d10000000000000000008e",
+    "shopId": "65b10000000000000000001a",
+    "rating": 5,
+    "comment": "Excellent quality and very kind welcome.",
+    "verified": true,
+    "source": {
+      "type": "order",
+      "id": "65f1000000000000000000a6"
+    },
+    "status": "published",
+    "reply": null,
+    "createdAt": "2026-11-28T01:09:00.000Z",
+    "updatedAt": "2026-11-28T01:09:00.000Z"
+  }
+]

@@ -1,0 +1,4229 @@
+[
+  {
+    "_id": "65b100000000000000000001",
+    "ownerId": "65a100000000000000000052",
+    "name": "Dar Fakhar",
+    "slug": "dar-fakhar-nabeul",
+    "description": "Family pottery workshop shaping and hand-painting Nabeul ceramics for three generations.",
+    "about": "Family pottery workshop shaping and hand-painting Nabeul ceramics for three generations.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-nabeul-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Nabeul",
+      "governorate": "Nabeul",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.74429,
+          36.46025
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 082",
+      "whatsapp": "21620000082",
+      "email": "contact@dar-fakhar-nabeul.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B43039601",
+        "submittedAt": "2025-03-15T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-03-17T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 3
+    },
+    "createdAt": "2025-03-14T09:00:00.000Z",
+    "updatedAt": "2025-03-14T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000002",
+    "ownerId": "65a100000000000000000053",
+    "name": "El Hedi Chechia",
+    "slug": "el-hedi-chechia",
+    "description": "Hand-felted chechias and traditional menswear from the heart of Souk Ech-Chaouachia.",
+    "about": "Hand-felted chechias and traditional menswear from the heart of Souk Ech-Chaouachia.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/shop-chechia.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Tunis",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.18392,
+          36.81099
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 083",
+      "whatsapp": "21652000083",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-67579",
+        "submittedAt": "2025-02-03T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-02-05T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 3
+    },
+    "createdAt": "2025-02-02T09:00:00.000Z",
+    "updatedAt": "2025-02-02T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000003",
+    "ownerId": "65a100000000000000000054",
+    "name": "Zarbia Kairouan",
+    "slug": "zarbia-kairouan",
+    "description": "Hand-knotted zarbia and woven mergoum rugs made by artisan weavers of Kairouan.",
+    "about": "Hand-knotted zarbia and woven mergoum rugs made by artisan weavers of Kairouan.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Kairouan",
+      "governorate": "Kairouan",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.1022,
+          35.67087
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 084",
+      "whatsapp": "21620000084",
+      "email": null,
+      "website": "https://zarbia-kairouan.example"
+    },
+    "socialLinks": [],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B53765145",
+        "submittedAt": "2025-05-22T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-05-24T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 4,
+      "count": 4
+    },
+    "createdAt": "2025-05-21T09:00:00.000Z",
+    "updatedAt": "2025-05-21T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000004",
+    "ownerId": "65a100000000000000000055",
+    "name": "Mkhabez Hergla",
+    "slug": "mkhabez-hergla",
+    "description": "Wood-fired tabouna bread, makroudh and traditional pastries baked fresh every morning.",
+    "about": "Wood-fired tabouna bread, makroudh and traditional pastries baked fresh every morning.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/shop-hergla-bakery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Hergla",
+      "governorate": "Sousse",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.5093,
+          36.03468
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "06:00",
+        "to": "11:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 085",
+      "whatsapp": "21650000085",
+      "email": "contact@mkhabez-hergla.example",
+      "website": "https://mkhabez-hergla.example"
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/mkhabezhergla"
+      }
+    ],
+    "isFeatured": true,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 2,
+      "count": 2
+    },
+    "createdAt": "2025-08-30T09:00:00.000Z",
+    "updatedAt": "2025-08-30T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000005",
+    "ownerId": "65a100000000000000000056",
+    "name": "Attar El Medina",
+    "slug": "attar-el-medina",
+    "description": "Jasmine, rose and amber essences blended by hand in the old medina of Tunis.",
+    "about": "Jasmine, rose and amber essences blended by hand in the old medina of Tunis.\n\nAll products are blended or pressed on site from Tunisian ingredients, without synthetic fillers.",
+    "categoryId": "65c100000000000000000005",
+    "imageUrl": "/images/mock/shop-perfume.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Tunis",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.17938,
+          36.80163
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 086",
+      "whatsapp": "21650000086",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/attarelmedina"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B91019791",
+        "submittedAt": "2025-06-12T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-06-14T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "createdAt": "2025-06-11T09:00:00.000Z",
+    "updatedAt": "2025-06-11T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000006",
+    "ownerId": "65a100000000000000000057",
+    "name": "Atelier Fadhel",
+    "slug": "atelier-fadhel",
+    "description": "Silver jewellery crafted to order, inspired by Amazigh and Andalusian motifs.",
+    "about": "Silver jewellery crafted to order, inspired by Amazigh and Andalusian motifs.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/shop-sousse-jewelry.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Sousse",
+      "governorate": "Sousse",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.59864,
+          35.81823
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 087",
+      "whatsapp": "21652000087",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-45327",
+        "submittedAt": "2025-10-05T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-10-04T09:00:00.000Z",
+    "updatedAt": "2025-10-04T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000007",
+    "ownerId": "65a100000000000000000058",
+    "name": "Fakhar Guellala",
+    "slug": "fakhar-guellala",
+    "description": "Unglazed clay jars and tableware from the historic potters’ village of Guellala.",
+    "about": "Unglazed clay jars and tableware from the historic potters’ village of Guellala.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-guellala-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Djerba",
+      "governorate": "Médenine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.86542,
+          33.87836
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 088",
+      "whatsapp": "21620000088",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-07-19T09:00:00.000Z",
+    "updatedAt": "2025-07-19T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000008",
+    "ownerId": "65a100000000000000000059",
+    "name": "Dar Ommi Terroir",
+    "slug": "dar-ommi-terroir",
+    "description": "Homemade harissa, Deglet Nour dates and cold-pressed olive oil from local farms.",
+    "about": "Homemade harissa, Deglet Nour dates and cold-pressed olive oil from local farms.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/shop-sfax-grocer.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Sfax",
+      "governorate": "Sfax",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.75316,
+          34.74549
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 089",
+      "whatsapp": "21698000089",
+      "email": "contact@dar-ommi-terroir.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "8585073A",
+        "submittedAt": "2025-09-09T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-09-11T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 3
+    },
+    "createdAt": "2025-09-08T09:00:00.000Z",
+    "updatedAt": "2025-09-08T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000009",
+    "ownerId": "65a10000000000000000005a",
+    "name": "Épices du Sahara",
+    "slug": "epices-du-sahara",
+    "description": "Ras el hanout, tabel, dried chillies and desert herbs sold by weight at the Douz market.",
+    "about": "Ras el hanout, tabel, dried chillies and desert herbs sold by weight at the Douz market.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/shop-douz-spices.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Market square",
+      "city": "Douz",
+      "governorate": "Kébili",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.01792,
+          33.45357
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 090",
+      "whatsapp": "21620000090",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/epicesdusahara"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-01-15T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000a",
+    "ownerId": "65a10000000000000000005b",
+    "name": "Henna Souk Jara",
+    "slug": "henna-souk-jara",
+    "description": "Dried henna leaves and fine henna powder from the oasis of Gabès, ground on site.",
+    "about": "Dried henna leaves and fine henna powder from the oasis of Gabès, ground on site.\n\nAll products are blended or pressed on site from Tunisian ingredients, without synthetic fillers.",
+    "categoryId": "65c100000000000000000005",
+    "imageUrl": "/images/mock/shop-gabes-henna.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Gabès",
+      "governorate": "Gabès",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.08953,
+          33.87157
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 091",
+      "whatsapp": "21652000091",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/hennasoukjara"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-02T09:00:00.000Z",
+    "updatedAt": "2026-03-02T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000b",
+    "ownerId": "65a10000000000000000005c",
+    "name": "Couture Lella",
+    "slug": "couture-lella-sousse",
+    "description": "Dressmaking, alterations and made-to-measure traditional outfits in the Sousse medina.",
+    "about": "Dressmaking, alterations and made-to-measure traditional outfits in the Sousse medina.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-sousse-dressmaker.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Sousse",
+      "governorate": "Sousse",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.61251,
+          35.81988
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 092",
+      "whatsapp": "21620000092",
+      "email": "contact@couture-lella-sousse.example",
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/couturelella"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B77773394",
+        "submittedAt": "2026-05-28T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-05-30T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 4,
+      "count": 2
+    },
+    "createdAt": "2026-05-27T09:00:00.000Z",
+    "updatedAt": "2026-05-27T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000c",
+    "ownerId": "65a10000000000000000005d",
+    "name": "Tailleur Ben Salah",
+    "slug": "tailleur-ben-salah",
+    "description": "Suits, hems and quick repairs by a master tailor with thirty years in Bab Souika.",
+    "about": "Suits, hems and quick repairs by a master tailor with thirty years in Bab Souika.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-tunis-tailor.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Tunis",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.17531,
+          36.81463
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 093",
+      "whatsapp": "21622000093",
+      "email": "contact@tailleur-ben-salah.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-08-12T09:00:00.000Z",
+    "updatedAt": "2026-08-12T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000d",
+    "ownerId": "65a10000000000000000005e",
+    "name": "Dar El Harir",
+    "slug": "dar-el-harir-mahdia",
+    "description": "Silk weaving from Mahdia: wedding shawls, tassels and hand-loomed scarves.",
+    "about": "Silk weaving from Mahdia: wedding shawls, tassels and hand-loomed scarves.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/product-silk-tassel.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Mahdia",
+      "governorate": "Mahdia",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          11.0721,
+          35.49693
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 094",
+      "whatsapp": null,
+      "email": "contact@dar-el-harir-mahdia.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "7225771N",
+        "submittedAt": "2025-04-04T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-04-06T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 5,
+      "count": 2
+    },
+    "createdAt": "2025-04-03T09:00:00.000Z",
+    "updatedAt": "2025-04-03T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000e",
+    "ownerId": "65a10000000000000000005f",
+    "name": "Bijoux Yasmina",
+    "slug": "bijoux-yasmina-djerba",
+    "description": "Filigree silver and khomsa pendants made by a small family atelier in Houmt Souk.",
+    "about": "Filigree silver and khomsa pendants made by a small family atelier in Houmt Souk.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/shop-sousse-jewelry.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Djerba",
+      "governorate": "Médenine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.86071,
+          33.87394
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 095",
+      "whatsapp": "21652000095",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/bijouxyasmina"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B61369016",
+        "submittedAt": "2025-11-21T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-11-23T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-11-20T09:00:00.000Z",
+    "updatedAt": "2025-11-20T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000000f",
+    "ownerId": "65a100000000000000000060",
+    "name": "Babouches Rania",
+    "slug": "babouches-rania-kairouan",
+    "description": "Leather balgha slippers stitched by hand, in natural tones and bright embroidered fronts.",
+    "about": "Leather balgha slippers stitched by hand, in natural tones and bright embroidered fronts.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/product-jebba.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Market square",
+      "city": "Kairouan",
+      "governorate": "Kairouan",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.10171,
+          35.68416
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 096",
+      "whatsapp": null,
+      "email": "contact@babouches-rania-kairouan.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-12788",
+        "submittedAt": "2026-04-10T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-04-09T09:00:00.000Z",
+    "updatedAt": "2026-04-09T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000010",
+    "ownerId": "65a100000000000000000061",
+    "name": "Maison Safsari",
+    "slug": "maison-safsari-tunis",
+    "description": "Contemporary takes on the jebba and safsari, cut from Tunisian linen and cotton.",
+    "about": "Contemporary takes on the jebba and safsari, cut from Tunisian linen and cotton.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/product-jebba.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "La Marsa",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.33255,
+          36.87976
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "10:00",
+        "to": "14:00"
+      },
+      {
+        "weekday": 1,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 097",
+      "whatsapp": null,
+      "email": "contact@maison-safsari-tunis.example",
+      "website": "https://maison-safsari-tunis.example"
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-24759",
+        "submittedAt": "2025-12-02T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-12-04T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-12-01T09:00:00.000Z",
+    "updatedAt": "2025-12-01T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000011",
+    "ownerId": "65a100000000000000000062",
+    "name": "Fil d’Or Atelier",
+    "slug": "fil-d-or-atelier-monastir",
+    "description": "Gold-thread embroidery for ceremonial blouses, waistcoats and bridal accessories.",
+    "about": "Gold-thread embroidery for ceremonial blouses, waistcoats and bridal accessories.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/product-silk-tassel.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Monastir",
+      "governorate": "Monastir",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.80754,
+          35.76254
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 098",
+      "whatsapp": null,
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "rejected",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-56954",
+        "submittedAt": "2026-09-15T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-09-17T09:00:00.000Z",
+      "rejectionReason": "The registration number does not match the shop owner’s name."
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-09-14T09:00:00.000Z",
+    "updatedAt": "2026-09-14T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000012",
+    "ownerId": "65a100000000000000000063",
+    "name": "Zitouna Oils",
+    "slug": "zitouna-oils-sfax",
+    "description": "Single-estate olive oils from the groves around Sfax, pressed within a day of harvest.",
+    "about": "Single-estate olive oils from the groves around Sfax, pressed within a day of harvest.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-oil-honey.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Sfax",
+      "governorate": "Sfax",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.75414,
+          34.73887
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 099",
+      "whatsapp": "21622000099",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/zitounaoils"
+      }
+    ],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B95829043",
+        "submittedAt": "2025-03-29T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-03-31T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 2,
+      "count": 1
+    },
+    "createdAt": "2025-03-28T09:00:00.000Z",
+    "updatedAt": "2025-03-28T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000013",
+    "ownerId": "65a100000000000000000064",
+    "name": "Dattes de Tozeur",
+    "slug": "dattes-de-tozeur",
+    "description": "Deglet Nour dates hand-sorted in the Tozeur oasis, sold on the branch or boxed.",
+    "about": "Deglet Nour dates hand-sorted in the Tozeur oasis, sold on the branch or boxed.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-dates.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Tozeur",
+      "governorate": "Tozeur",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.12595,
+          33.91819
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 100",
+      "whatsapp": "21652000100",
+      "email": "contact@dattes-de-tozeur.example",
+      "website": "https://dattes-de-tozeur.example"
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/dattesdetozeur"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B45487212",
+        "submittedAt": "2025-10-18T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-10-20T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 3,
+      "count": 2
+    },
+    "createdAt": "2025-10-17T09:00:00.000Z",
+    "updatedAt": "2025-10-17T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000014",
+    "ownerId": "65a100000000000000000065",
+    "name": "Mielerie Zaghouan",
+    "slug": "mielerie-zaghouan",
+    "description": "Thyme and rosemary honey from hives on the slopes of Jebel Zaghouan.",
+    "about": "Thyme and rosemary honey from hives on the slopes of Jebel Zaghouan.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-oil-honey.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Zaghouan",
+      "governorate": "Zaghouan",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.1525,
+          36.40734
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 101",
+      "whatsapp": "21622000101",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/mieleriezaghouan"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "2128117N",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-02-14T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-02-11T09:00:00.000Z",
+    "updatedAt": "2026-02-11T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000015",
+    "ownerId": "65a100000000000000000066",
+    "name": "Pâtisserie El Bey",
+    "slug": "patisserie-el-bey-sousse",
+    "description": "Samsa, baklawa and kaak warka made to family recipes, boxed for weddings and Eid.",
+    "about": "Samsa, baklawa and kaak warka made to family recipes, boxed for weddings and Eid.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-makroudh.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Sousse",
+      "governorate": "Sousse",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.59902,
+          35.82468
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "06:00",
+        "to": "11:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "05:30",
+        "to": "13:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 102",
+      "whatsapp": null,
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/patisserieelbey"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "5455237B",
+        "submittedAt": "2026-06-23T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-06-22T09:00:00.000Z",
+    "updatedAt": "2026-06-22T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000016",
+    "ownerId": "65a100000000000000000067",
+    "name": "Harissa Cap Bon",
+    "slug": "harissa-cap-bon-kelibia",
+    "description": "Sun-dried Cap Bon chillies pounded into harissa, plus tabel and preserved lemons.",
+    "about": "Sun-dried Cap Bon chillies pounded into harissa, plus tabel and preserved lemons.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-harissa.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Kélibia",
+      "governorate": "Nabeul",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          11.09033,
+          36.85258
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 103",
+      "whatsapp": "21622000103",
+      "email": "contact@harissa-cap-bon-kelibia.example",
+      "website": "https://harissa-cap-bon-kelibia.example"
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/harissacapbon"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B43025175",
+        "submittedAt": "2025-08-06T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-08-08T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-08-05T09:00:00.000Z",
+    "updatedAt": "2025-08-05T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000017",
+    "ownerId": "65a100000000000000000068",
+    "name": "Moulin El Kef",
+    "slug": "moulin-el-kef",
+    "description": "Stone-ground durum wheat, hand-rolled couscous and bsissa from the north-west highlands.",
+    "about": "Stone-ground durum wheat, hand-rolled couscous and bsissa from the north-west highlands.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/shop-douz-spices.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Le Kef",
+      "governorate": "Le Kef",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.70586,
+          36.18959
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 104",
+      "whatsapp": "21622000104",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/moulinelkef"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-07-30T09:00:00.000Z",
+    "updatedAt": "2026-07-30T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000018",
+    "ownerId": "65a100000000000000000069",
+    "name": "Poterie Sejnane",
+    "slug": "poterie-sejnane",
+    "description": "Hand-shaped Sejnane pottery fired in open kilns and painted with ochre and black motifs.",
+    "about": "Hand-shaped Sejnane pottery fired in open kilns and painted with ochre and black motifs.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-guellala-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Market square",
+      "city": "Sejnane",
+      "governorate": "Bizerte",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.23386,
+          37.05442
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 105",
+      "whatsapp": "21652000105",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-51582",
+        "submittedAt": "2025-07-01T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-07-03T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-06-30T09:00:00.000Z",
+    "updatedAt": "2025-06-30T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000019",
+    "ownerId": "65a10000000000000000006a",
+    "name": "Atelier Fekhar Moknine",
+    "slug": "atelier-fekhar-moknine",
+    "description": "Glazed tajines, mugs and serving bowls thrown on the wheel in Moknine.",
+    "about": "Glazed tajines, mugs and serving bowls thrown on the wheel in Moknine.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/product-mini-tajine.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Moknine",
+      "governorate": "Monastir",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.90664,
+          35.64054
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:30",
+        "to": "18:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 106",
+      "whatsapp": "21652000106",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "9561783A",
+        "submittedAt": "2025-09-26T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-09-28T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 2,
+      "count": 1
+    },
+    "createdAt": "2025-09-25T09:00:00.000Z",
+    "updatedAt": "2025-09-25T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001a",
+    "ownerId": "65a10000000000000000006b",
+    "name": "Alfa & Co",
+    "slug": "alfa-and-co-kasserine",
+    "description": "Baskets, mats and bags woven from alfa grass by a women’s cooperative near Kasserine.",
+    "about": "Baskets, mats and bags woven from alfa grass by a women’s cooperative near Kasserine.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Market square",
+      "city": "Kasserine",
+      "governorate": "Kasserine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.83722,
+          35.15838
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 107",
+      "whatsapp": "21622000107",
+      "email": "contact@alfa-and-co-kasserine.example",
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/alfaco"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B28774748",
+        "submittedAt": "2026-05-06T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 5,
+      "count": 2
+    },
+    "createdAt": "2026-05-05T09:00:00.000Z",
+    "updatedAt": "2026-05-05T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001b",
+    "ownerId": "65a10000000000000000006c",
+    "name": "Nahas El Medina",
+    "slug": "nahas-el-medina-tunis",
+    "description": "Chased copper trays, jugs and lanterns hammered in the coppersmiths’ souk.",
+    "about": "Chased copper trays, jugs and lanterns hammered in the coppersmiths’ souk.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-nabeul-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Tunis",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.18012,
+          36.81374
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "13:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "17:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 108",
+      "whatsapp": "21622000108",
+      "email": "contact@nahas-el-medina-tunis.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B87388393",
+        "submittedAt": "2025-04-19T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-04-21T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-04-18T09:00:00.000Z",
+    "updatedAt": "2025-04-18T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001c",
+    "ownerId": "65a10000000000000000006d",
+    "name": "Bois d’Olivier Sfax",
+    "slug": "bois-d-olivier-sfax",
+    "description": "Spoons, boards and bowls turned from fallen olive wood.",
+    "about": "Spoons, boards and bowls turned from fallen olive wood.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/product-mini-tajine.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Sfax",
+      "governorate": "Sfax",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.76945,
+          34.74248
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 109",
+      "whatsapp": "21650000109",
+      "email": "contact@bois-d-olivier-sfax.example",
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/boisdoliviersfax"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "createdAt": "2026-10-02T09:00:00.000Z",
+    "updatedAt": "2026-10-02T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001d",
+    "ownerId": "65a10000000000000000006e",
+    "name": "Mergoum Gafsa",
+    "slug": "mergoum-gafsa",
+    "description": "Bold geometric mergoum and kilim woven on village looms around Gafsa.",
+    "about": "Bold geometric mergoum and kilim woven on village looms around Gafsa.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Gafsa",
+      "governorate": "Gafsa",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.78186,
+          34.42308
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 110",
+      "whatsapp": null,
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/mergoumgafsa"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "7916295A",
+        "submittedAt": "2025-07-08T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-07-10T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-07-07T09:00:00.000Z",
+    "updatedAt": "2025-07-07T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001e",
+    "ownerId": "65a10000000000000000006f",
+    "name": "Fanous Sidi Bou",
+    "slug": "fanous-sidi-bou",
+    "description": "Birdcage lamps, brass lanterns and blue-and-white ironwork from the village on the hill.",
+    "about": "Birdcage lamps, brass lanterns and blue-and-white ironwork from the village on the hill.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/shop-nabeul-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Sidi Bou Saïd",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.34785,
+          36.8688
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 111",
+      "whatsapp": "21652000111",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/fanoussidibou"
+      }
+    ],
+    "isFeatured": true,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B46839938",
+        "submittedAt": "2025-05-03T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-05-05T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "createdAt": "2025-05-02T09:00:00.000Z",
+    "updatedAt": "2025-05-02T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000001f",
+    "ownerId": "65a100000000000000000070",
+    "name": "Kilim El Jem",
+    "slug": "kilim-el-jem",
+    "description": "Flat-woven kilims, runners and floor cushions in desert colours.",
+    "about": "Flat-woven kilims, runners and floor cushions in desert colours.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "El Jem",
+      "governorate": "Mahdia",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.70982,
+          35.28684
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "22 000 112",
+      "whatsapp": "21622000112",
+      "email": "contact@kilim-el-jem.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "9664290B",
+        "submittedAt": "2026-03-22T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-21T09:00:00.000Z",
+    "updatedAt": "2026-03-21T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000020",
+    "ownerId": "65a100000000000000000071",
+    "name": "Dar Bahja Déco",
+    "slug": "dar-bahja-deco-hammamet",
+    "description": "Cushions, ceramic clocks and tableware for bright, Mediterranean interiors.",
+    "about": "Cushions, ceramic clocks and tableware for bright, Mediterranean interiors.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/product-nabeul-plate.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Hammamet",
+      "governorate": "Nabeul",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.60826,
+          36.40949
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "10:00",
+        "to": "14:00"
+      },
+      {
+        "weekday": 1,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 113",
+      "whatsapp": "21620000113",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B36730177",
+        "submittedAt": "2025-11-09T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-11-11T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 3,
+      "count": 1
+    },
+    "createdAt": "2025-11-08T09:00:00.000Z",
+    "updatedAt": "2025-11-08T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000021",
+    "ownerId": "65a100000000000000000072",
+    "name": "Jasmin de Hammamet",
+    "slug": "jasmin-de-hammamet",
+    "description": "Jasmine and orange-blossom waters distilled from Cap Bon gardens.",
+    "about": "Jasmine and orange-blossom waters distilled from Cap Bon gardens.\n\nAll products are blended or pressed on site from Tunisian ingredients, without synthetic fillers.",
+    "categoryId": "65c100000000000000000005",
+    "imageUrl": "/images/mock/shop-perfume.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Hammamet",
+      "governorate": "Nabeul",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.60695,
+          36.39256
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "10:00",
+        "to": "14:00"
+      },
+      {
+        "weekday": 1,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 114",
+      "whatsapp": null,
+      "email": "contact@jasmin-de-hammamet.example",
+      "website": "https://jasmin-de-hammamet.example"
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/jasmindehammamet"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "9840674A",
+        "submittedAt": "2025-06-02T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-06-04T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 3,
+      "count": 1
+    },
+    "createdAt": "2025-06-01T09:00:00.000Z",
+    "updatedAt": "2025-06-01T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000022",
+    "ownerId": "65a100000000000000000073",
+    "name": "Savonnerie Zarzis",
+    "slug": "savonnerie-zarzis",
+    "description": "Cold-process olive oil soaps and tfal clay masks made in small batches.",
+    "about": "Cold-process olive oil soaps and tfal clay masks made in small batches.\n\nAll products are blended or pressed on site from Tunisian ingredients, without synthetic fillers.",
+    "categoryId": "65c100000000000000000005",
+    "imageUrl": "/images/mock/shop-gabes-henna.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Zarzis",
+      "governorate": "Médenine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          11.11109,
+          33.50575
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 115",
+      "whatsapp": "21620000115",
+      "email": "contact@savonnerie-zarzis.example",
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/savonneriezarzis"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "8176605B",
+        "submittedAt": "2025-12-16T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-12-18T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 2,
+      "count": 1
+    },
+    "createdAt": "2025-12-15T09:00:00.000Z",
+    "updatedAt": "2025-12-15T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000023",
+    "ownerId": "65a100000000000000000074",
+    "name": "Hendi Kasserine",
+    "slug": "hendi-kasserine",
+    "description": "Prickly pear seed oil pressed from fruit grown on the Kasserine plateau.",
+    "about": "Prickly pear seed oil pressed from fruit grown on the Kasserine plateau.\n\nAll products are blended or pressed on site from Tunisian ingredients, without synthetic fillers.",
+    "categoryId": "65c100000000000000000005",
+    "imageUrl": "/images/mock/shop-perfume.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Kasserine",
+      "governorate": "Kasserine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.83554,
+          35.17741
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 116",
+      "whatsapp": "21652000116",
+      "email": "contact@hendi-kasserine.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 3.3,
+      "count": 3
+    },
+    "createdAt": "2026-08-27T09:00:00.000Z",
+    "updatedAt": "2026-08-27T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000024",
+    "ownerId": "65a100000000000000000075",
+    "name": "Réparation Express Ariana",
+    "slug": "reparation-express-ariana",
+    "description": "Phone screens, batteries and small appliances repaired while you wait.",
+    "about": "Phone screens, batteries and small appliances repaired while you wait.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-tunis-tailor.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Ariana",
+      "governorate": "Ariana",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.19837,
+          36.86446
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 117",
+      "whatsapp": "21650000117",
+      "email": "contact@reparation-express-ariana.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B41694422",
+        "submittedAt": "2025-10-29T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-10-31T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "createdAt": "2025-10-28T09:00:00.000Z",
+    "updatedAt": "2025-10-28T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000025",
+    "ownerId": "65a100000000000000000076",
+    "name": "Vélo Atelier La Marsa",
+    "slug": "velo-atelier-la-marsa",
+    "description": "Bicycle tune-ups, wheel truing and puncture repairs by the beach road.",
+    "about": "Bicycle tune-ups, wheel truing and puncture repairs by the beach road.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-tunis-tailor.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "La Marsa",
+      "governorate": "Tunis",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.31984,
+          36.88193
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "10:00",
+        "to": "14:00"
+      },
+      {
+        "weekday": 1,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 118",
+      "whatsapp": "21620000118",
+      "email": "contact@velo-atelier-la-marsa.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "5891779B",
+        "submittedAt": "2026-01-23T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-01-25T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-01-22T09:00:00.000Z",
+    "updatedAt": "2026-01-22T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000026",
+    "ownerId": "65a100000000000000000077",
+    "name": "Henna Art Bizerte",
+    "slug": "henna-art-bizerte",
+    "description": "Henna designs for weddings and outinga celebrations, at the studio or at home.",
+    "about": "Henna designs for weddings and outinga celebrations, at the studio or at home.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-gabes-henna.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Bizerte",
+      "governorate": "Bizerte",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.88338,
+          37.26892
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "10:00",
+        "to": "14:00"
+      },
+      {
+        "weekday": 1,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "10:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 119",
+      "whatsapp": "21650000119",
+      "email": "contact@henna-art-bizerte.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B98071003",
+        "submittedAt": "2026-06-04T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "createdAt": "2026-06-03T09:00:00.000Z",
+    "updatedAt": "2026-06-03T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000027",
+    "ownerId": "65a100000000000000000078",
+    "name": "Studio Lumière Monastir",
+    "slug": "studio-lumiere-monastir",
+    "description": "Portrait and event photography, plus passport photos printed in ten minutes.",
+    "about": "Portrait and event photography, plus passport photos printed in ten minutes.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-sousse-dressmaker.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Market square",
+      "city": "Monastir",
+      "governorate": "Monastir",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.81977,
+          35.75848
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "50 000 120",
+      "whatsapp": null,
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B60234336",
+        "submittedAt": "2025-09-13T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-09-15T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-09-12T09:00:00.000Z",
+    "updatedAt": "2025-09-12T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000028",
+    "ownerId": "65a100000000000000000079",
+    "name": "Corail de Tabarka",
+    "slug": "corail-de-tabarka",
+    "description": "Silver and coral-red jewellery from the coast of Tabarka, polished in the shop.",
+    "about": "Silver and coral-red jewellery from the coast of Tabarka, polished in the shop.\n\nEverything is cut and finished by hand in the workshop behind the counter. Sizes can be adjusted while you wait.",
+    "categoryId": "65c100000000000000000001",
+    "imageUrl": "/images/mock/shop-sousse-jewelry.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Tabarka",
+      "governorate": "Jendouba",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          8.76328,
+          36.95549
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 121",
+      "whatsapp": "21698000121",
+      "email": "contact@corail-de-tabarka.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "artisan_card",
+        "registrationNumber": "ART-59998",
+        "submittedAt": "2025-07-25T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-07-27T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 1,
+      "count": 1
+    },
+    "createdAt": "2025-07-24T09:00:00.000Z",
+    "updatedAt": "2025-07-24T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b100000000000000000029",
+    "ownerId": "65a10000000000000000007a",
+    "name": "Grenier de Béja",
+    "slug": "grenier-de-beja",
+    "description": "Durum wheat, semolina, couscous and chickpeas from the farms of the Béja plain.",
+    "about": "Durum wheat, semolina, couscous and chickpeas from the farms of the Béja plain.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/shop-sfax-grocer.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Béja",
+      "governorate": "Béja",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.18191,
+          36.72306
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "20 000 122",
+      "whatsapp": "21620000122",
+      "email": "contact@grenier-de-beja.example",
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "4258967A",
+        "submittedAt": "2025-10-10T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-10-12T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-10-09T09:00:00.000Z",
+    "updatedAt": "2025-10-09T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000002a",
+    "ownerId": "65a10000000000000000007b",
+    "name": "Jardins de Sidi Bouzid",
+    "slug": "jardins-de-sidi-bouzid",
+    "description": "Olive oil, almonds and dried chillies sold straight from family farms.",
+    "about": "Olive oil, almonds and dried chillies sold straight from family farms.\n\nProducts are prepared in small batches and sold within weeks, so stock changes with the season.",
+    "categoryId": "65c100000000000000000002",
+    "imageUrl": "/images/mock/product-oil-honey.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Souk district",
+      "city": "Sidi Bouzid",
+      "governorate": "Sidi Bouzid",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.48286,
+          35.04261
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "08:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "08:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "52 000 123",
+      "whatsapp": "21652000123",
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "pending",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "2293697A",
+        "submittedAt": "2026-04-29T09:00:00.000Z"
+      }
+    },
+    "rating": {
+      "average": 4,
+      "count": 1
+    },
+    "createdAt": "2026-04-28T09:00:00.000Z",
+    "updatedAt": "2026-04-28T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000002b",
+    "ownerId": "65a10000000000000000007c",
+    "name": "Tissage Siliana",
+    "slug": "tissage-siliana",
+    "description": "Wool blankets, kilims and cushion covers woven by the mountain villages of Siliana.",
+    "about": "Wool blankets, kilims and cushion covers woven by the mountain villages of Siliana.\n\nPieces are sourced directly from the makers, with the name of the artisan on every label. Delivery anywhere in Tunisia.",
+    "categoryId": "65c100000000000000000004",
+    "imageUrl": "/images/mock/shop-kairouan-carpets.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Centre-ville",
+      "city": "Siliana",
+      "governorate": "Siliana",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          9.37249,
+          36.07774
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 124",
+      "whatsapp": null,
+      "email": null,
+      "website": null
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/tissagesiliana"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B57284658",
+        "submittedAt": "2025-12-01T09:00:00.000Z"
+      },
+      "reviewedAt": "2025-12-03T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2025-11-30T09:00:00.000Z",
+    "updatedAt": "2025-11-30T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000002c",
+    "ownerId": "65a10000000000000000007d",
+    "name": "Ksour Tataouine",
+    "slug": "ksour-tataouine",
+    "description": "Baskets, clay pieces and woven bags from the ksour villages of the south.",
+    "about": "Baskets, clay pieces and woven bags from the ksour villages of the south.\n\nEach piece is made and finished by hand, so colours and sizes vary slightly. Custom orders are welcome.",
+    "categoryId": "65c100000000000000000003",
+    "imageUrl": "/images/mock/shop-guellala-pottery.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Old town",
+      "city": "Tataouine",
+      "governorate": "Tataouine",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.45371,
+          32.93445
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "19:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 125",
+      "whatsapp": "21698000125",
+      "email": "contact@ksour-tataouine.example",
+      "website": "https://ksour-tataouine.example"
+    },
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.example/ksourtataouine"
+      }
+    ],
+    "isFeatured": false,
+    "verification": {
+      "status": "unverified"
+    },
+    "rating": {
+      "average": 4,
+      "count": 2
+    },
+    "createdAt": "2026-09-03T09:00:00.000Z",
+    "updatedAt": "2026-09-03T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000002d",
+    "ownerId": "65a10000000000000000007e",
+    "name": "Tech Service Ben Arous",
+    "slug": "tech-service-ben-arous",
+    "description": "Phone, laptop and small appliance repairs with a quote before any work.",
+    "about": "Phone, laptop and small appliance repairs with a quote before any work.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-tunis-tailor.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Medina",
+      "city": "Ben Arous",
+      "governorate": "Ben Arous",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.22325,
+          36.74974
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 126",
+      "whatsapp": null,
+      "email": "contact@tech-service-ben-arous.example",
+      "website": "https://tech-service-ben-arous.example"
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "verified",
+      "request": {
+        "document": "tax_card",
+        "registrationNumber": "7066926B",
+        "submittedAt": "2026-03-11T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-03-13T09:00:00.000Z"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-03-10T09:00:00.000Z",
+    "updatedAt": "2026-03-10T09:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "_id": "65b10000000000000000002e",
+    "ownerId": "65a10000000000000000007f",
+    "name": "Couture Manouba",
+    "slug": "couture-manouba",
+    "description": "Alterations and school-uniform tailoring for families in Manouba.",
+    "about": "Alterations and school-uniform tailoring for families in Manouba.\n\nAppointments can be booked online; walk-ins are welcome when a slot is free.",
+    "categoryId": "65c100000000000000000006",
+    "imageUrl": "/images/mock/shop-sousse-dressmaker.webp",
+    "logoUrl": null,
+    "location": {
+      "area": "Harbour quarter",
+      "city": "Manouba",
+      "governorate": "La Manouba",
+      "geo": {
+        "type": "Point",
+        "coordinates": [
+          10.09313,
+          36.79995
+        ]
+      }
+    },
+    "openingHours": [
+      {
+        "weekday": 0,
+        "open": false,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 1,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": true,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": true,
+        "from": "09:00",
+        "to": "14:00"
+      }
+    ],
+    "contact": {
+      "phone": "98 000 127",
+      "whatsapp": "21698000127",
+      "email": "contact@couture-manouba.example",
+      "website": "https://couture-manouba.example"
+    },
+    "socialLinks": [],
+    "isFeatured": false,
+    "verification": {
+      "status": "suspended",
+      "request": {
+        "document": "rne_extract",
+        "registrationNumber": "B91702308",
+        "submittedAt": "2026-02-19T09:00:00.000Z"
+      },
+      "reviewedAt": "2026-02-21T09:00:00.000Z",
+      "suspendedReason": "Repeated customer complaints are under review."
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "createdAt": "2026-02-18T09:00:00.000Z",
+    "updatedAt": "2026-02-18T09:00:00.000Z",
+    "deletedAt": null
+  }
+]

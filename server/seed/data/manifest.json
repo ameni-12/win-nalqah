@@ -1,0 +1,23 @@
+{
+  "description": "Win Nal9ah seed data set. Fictional data for development and demos only.",
+  "anchor": "2026-11-28T10:00:00.000Z",
+  "timezone": "Africa/Tunis (UTC+1); slots are local \"YYYY-MM-DDTHH:mm\"",
+  "seed": 20261128,
+  "counts": {
+    "categories": 6,
+    "users": 127,
+    "shops": 46,
+    "products": 236,
+    "services": 27,
+    "orders": 220,
+    "reservations": 180,
+    "reviews": 209,
+    "favorites": 238
+  },
+  "demoAccounts": {
+    "admin": "admin@demo.example",
+    "customer": "amira@demo.example",
+    "seller": "lella@demo.example"
+  },
+  "passwords": "Not stored. The loader hashes one shared demo password (bcrypt) for every account."
+}
