@@ -7,8 +7,8 @@ import type { PaginatedResponse, Shop, ShopQuery } from '@/types/marketplace'
 
 export async function getShops(query: ShopQuery = {}): Promise<PaginatedResponse<Shop>> {
   if (env.useMocks) {
-    const { mockResponse, mockShops, paginate } = await loadMocks()
-    return mockResponse(paginate(applyShopQuery(mockShops, query), query.page, query.pageSize))
+    const { catalogShops, mockResponse, paginate } = await loadMocks()
+    return mockResponse(paginate(applyShopQuery(catalogShops(), query), query.page, query.pageSize))
   }
 
   const { data } = await apiClient.get<PaginatedResponse<Shop>>('/shops', { params: query })
@@ -18,8 +18,8 @@ export async function getShops(query: ShopQuery = {}): Promise<PaginatedResponse
 /** Returns null when no shop exists with this id. */
 export async function getShopById(shopId: string): Promise<Shop | null> {
   if (env.useMocks) {
-    const { mockResponse, mockShops } = await loadMocks()
-    return mockResponse(mockShops.find((shop) => shop.id === shopId) ?? null)
+    const { catalogShops, mockResponse } = await loadMocks()
+    return mockResponse(catalogShops().find((shop) => shop.id === shopId) ?? null)
   }
 
   try {
@@ -34,8 +34,8 @@ export async function getShopById(shopId: string): Promise<Shop | null> {
 /** Cities that have at least one shop, for location filters. */
 export async function getShopCities(): Promise<string[]> {
   if (env.useMocks) {
-    const { mockResponse, mockShops } = await loadMocks()
-    const cities = [...new Set(mockShops.map((shop) => shop.location.city))]
+    const { catalogShops, mockResponse } = await loadMocks()
+    const cities = [...new Set(catalogShops().map((shop) => shop.location.city))]
     return mockResponse(cities.sort((a, b) => a.localeCompare(b, 'fr')))
   }
 

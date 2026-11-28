@@ -16,14 +16,15 @@ export async function getCategories(): Promise<Category[]> {
 /** Categories with shop, product and service counts. */
 export async function getCategoryOverview(): Promise<CategoryOverview[]> {
   if (env.useMocks) {
-    const { mockCategories, mockProducts, mockResponse, mockServices, mockShops } = await loadMocks()
+    const { catalogShops, mockCategories, mockProducts, mockResponse, mockServices } = await loadMocks()
+    const shops = catalogShops()
     const count = (items: { category: { slug: string } }[], slug: string) =>
       items.filter((item) => item.category.slug === slug).length
     return mockResponse(
       mockCategories.map((category) => ({
         ...category,
         counts: {
-          shops: count(mockShops, category.slug),
+          shops: count(shops, category.slug),
           products: count(mockProducts, category.slug),
           services: count(mockServices, category.slug),
         },

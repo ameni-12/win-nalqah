@@ -5,7 +5,7 @@ import { getCurrentUser, login, logout, register, updateProfile } from '../api/a
 export const sessionKey = ['session'] as const
 
 /** Queries scoped to the signed-in user; cleared on login/logout so accounts never see each other's data. */
-const USER_SCOPED_KEYS = [['favorites'], ['orders']] as const
+const USER_SCOPED_KEYS = [['favorites'], ['orders'], ['reservations'], ['seller']] as const
 
 export function useSession() {
   const { data: user = null, isPending } = useQuery({

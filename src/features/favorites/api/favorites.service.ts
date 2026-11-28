@@ -41,7 +41,7 @@ export async function getFavoriteItems(): Promise<FavoriteItems> {
       favorites.flatMap((favorite) => (favorite.kind === kind ? (source.find((item) => item.id === favorite.id) ?? []) : []))
     return mocks.mockResponse({
       products: pick('product', mocks.mockProducts),
-      shops: pick('shop', mocks.mockShops),
+      shops: pick('shop', mocks.catalogShops()),
       services: pick('service', mocks.mockServices),
     })
   }

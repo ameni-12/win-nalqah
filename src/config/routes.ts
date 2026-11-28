@@ -17,6 +17,9 @@ export const ROUTES = {
   reservationDetails: '/account/reservations/:reservationId',
   favorites: '/account/favorites',
   checkout: '/checkout/:shopId',
+  seller: '/seller',
+  sellerOnboarding: '/seller/onboarding',
+  sellerVerification: '/seller/verification',
 } as const
 
 export const paths = {

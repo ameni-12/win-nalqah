@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { CalendarDays, ChevronDown, Heart, LayoutDashboard, LogOut, ReceiptText } from 'lucide-react'
+import { CalendarDays, ChevronDown, Heart, LayoutDashboard, LogOut, ReceiptText, Store } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ROUTES } from '@/config/routes'
 import { cn } from '@/lib/cn'
@@ -7,6 +7,8 @@ import { toast } from '@/lib/toast-store'
 import type { User } from '@/types/account'
 import { UserAvatar } from '@/features/auth/components/UserAvatar'
 import { useLogout } from '@/features/auth/hooks/useSession'
+
+const SELLER_ITEM = { to: ROUTES.seller, label: 'Seller workspace', icon: Store }
 
 const ITEMS = [
   { to: ROUTES.account, label: 'My account', icon: LayoutDashboard },
@@ -62,7 +64,7 @@ export function AccountMenu({ user }: { user: User }) {
             <p className="truncate text-sm text-muted">{user.email}</p>
           </div>
           <div className="p-1.5">
-            {ITEMS.map((item) => (
+            {(user.role === 'seller' ? [SELLER_ITEM, ...ITEMS] : ITEMS).map((item) => (
               <Link
                 key={item.to}
                 to={item.to}

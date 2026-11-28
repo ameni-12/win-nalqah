@@ -25,11 +25,11 @@ export function SellerCtaSection() {
               discover what you make.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to={ROUTES.register} className={buttonStyles({ size: 'lg' })}>
+              <Link to={`${ROUTES.register}?role=seller`} className={buttonStyles({ size: 'lg' })}>
                 Open your shop
               </Link>
               <Link
-                to={ROUTES.login}
+                to={`${ROUTES.login}?redirect=${encodeURIComponent(ROUTES.seller)}`}
                 className={buttonStyles({ variant: 'inverse', size: 'lg' })}
               >
                 Seller login
