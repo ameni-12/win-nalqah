@@ -9,6 +9,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:watch": "vitest",
+    "seed:generate": "node server/seed/generate.mjs",
+    "seed:check": "node server/seed/check.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
