@@ -9,7 +9,7 @@ import { ShopAvatar } from './ShopAvatar'
 
 export function ShopCard({ shop }: { shop: Shop }) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white transition-shadow hover:shadow-card">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white card-lift hover:shadow-card">
       <div className="relative">
         <div className="overflow-hidden">
           <MediaImage

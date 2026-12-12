@@ -69,7 +69,7 @@ export function ContactPage() {
           <SectionHeader id="contact-form-title" title="Send us a message" />
 
           {send.isSuccess ? (
-            <div role="status" className="mt-8 rounded-2xl bg-white p-8 text-center shadow-sm ring-1 ring-line motion-safe:animate-[fade-up_350ms_ease-out_both]">
+            <div role="status" className="mt-8 rounded-2xl bg-white p-8 text-center shadow-sm ring-1 ring-line animate-fade-up">
               <CheckCircle2 className="mx-auto size-12 text-turquoise-700" aria-hidden="true" />
               <h3 className="mt-4 text-2xl font-semibold">Thank you, your message is on its way</h3>
               <p className="mt-2 text-muted">

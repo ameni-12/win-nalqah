@@ -24,6 +24,9 @@
   --font-display: 'Fraunces', ui-serif, Georgia, serif;
 
   --shadow-card: 0 1px 2px rgb(11 31 58 / 0.04), 0 8px 24px -12px rgb(11 31 58 / 0.18);
+
+  /* Entrance animation (fade + slight slide): usable as `animate-fade-up` */
+  --animate-fade-up: fade-up 350ms ease-out both;
 }
 
 @layer base {
@@ -45,6 +48,39 @@
 
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-turquoise;
+  }
+
+  /*
+   * Page entrance: every top-level block of a freshly rendered page fades in and slides up a few pixels.
+   * `backwards` (not `both`) leaves no transform behind afterwards, so fixed/sticky children are unaffected.
+   */
+  #main > * {
+    animation: fade-up 350ms ease-out backwards;
+  }
+}
+
+/** Cards that rise slightly on hover/focus; pair with an existing `hover:shadow-card`. */
+@utility card-lift {
+  transition:
+    transform 200ms ease-out,
+    box-shadow 200ms ease-out;
+  &:hover,
+  &:focus-within {
+    transform: translateY(-2px);
+  }
+}
+
+/* Motion accessibility: users who ask for less motion get no animations or transitions. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
   }
 }
 
