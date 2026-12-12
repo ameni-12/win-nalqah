@@ -32,6 +32,7 @@ export function getSlotOccupancy(reservations: Reservation[], serviceId: string)
 export const seatsLeft = (service: Service, occupancy: SlotOccupancy, slotStart: string) =>
   Math.max(service.capacity - (occupancy[slotStart] ?? 0), 0)
 
+/** A reservation can be cancelled only while its status allows it and the held time slot is still in the future. */
 export function canCancelReservation(reservation: Reservation, now = new Date()): boolean {
   return (
     CANCELLABLE_RESERVATION_STATUSES.includes(reservation.status) &&

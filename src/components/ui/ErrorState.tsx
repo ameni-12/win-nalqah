@@ -5,6 +5,7 @@ interface ErrorStateProps {
   onRetry: () => void
 }
 
+/** Inline, retryable error block; `role="alert"` announces it to screen readers. */
 export function ErrorState({
   message = 'We couldn’t load this section. Please check your connection and try again.',
   onRetry,

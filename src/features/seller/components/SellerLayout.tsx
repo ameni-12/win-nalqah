@@ -13,6 +13,7 @@ const TABS = [
   { to: ROUTES.sellerVerification, label: 'Verification', icon: ShieldCheck, end: false },
 ]
 
+/** Seller area entry: restricts it to the seller role and renders the workspace shell. */
 export function SellerLayout() {
   return (
     <RequireRole role="seller">

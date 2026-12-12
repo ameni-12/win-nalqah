@@ -10,6 +10,7 @@ interface QuantityStepperProps {
   size?: 'sm' | 'md'
 }
 
+/** Minus/plus control bounded by `min` and `max`; `label` names the item for screen readers. */
 export function QuantityStepper({ value, onChange, max, min = 1, label, size = 'md' }: QuantityStepperProps) {
   const button = cn(
     'flex items-center justify-center rounded-full text-navy transition-colors hover:bg-navy/5 disabled:opacity-30 disabled:hover:bg-transparent',

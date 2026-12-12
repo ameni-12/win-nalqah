@@ -41,6 +41,7 @@ function CountBadge({ count, pulseKey }: { count: number; pulseKey?: number }) {
   )
 }
 
+/** Top bar: main links, quick search (Ctrl/⌘ K), favorites, cart, account menu and the mobile menu. */
 export function Navbar() {
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)

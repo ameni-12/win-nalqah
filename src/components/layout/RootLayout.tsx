@@ -7,6 +7,7 @@ import { Footer } from './Footer'
 import { NavigationProgress } from './NavigationProgress'
 import { Navbar } from './Navbar'
 
+/** Shell shared by every route: skip link, navbar, page outlet, footer and global overlays (cart drawer, toasts). */
 export function RootLayout() {
   useNavigationAnimation()
   return (

@@ -109,6 +109,7 @@ export interface CartGroup {
   count: number
 }
 
+/** Groups cart lines by shop (each shop is checked out separately) with its subtotal and item count. */
 export function groupByShop(items: CartItem[]): CartGroup[] {
   const groups = new Map<string, CartGroup>()
   for (const item of items) {

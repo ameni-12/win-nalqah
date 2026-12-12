@@ -5,12 +5,14 @@ export const LOW_STOCK_THRESHOLD = 3
 
 export const totalStock = (product: Product) => product.variants.reduce((sum, variant) => sum + variant.stock, 0)
 
+/** Availability of one variant: "made to order" wins, otherwise it follows the variant stock thresholds. */
 export function getVariantAvailability(product: Product, variant: ProductVariant): ProductAvailability {
   if (product.madeToOrder) return 'made_to_order'
   if (variant.stock <= 0) return 'out_of_stock'
   return variant.stock <= LOW_STOCK_THRESHOLD ? 'low_stock' : 'in_stock'
 }
 
+/** Availability of a whole product, derived from its total stock across all variants. */
 export function getProductAvailability(product: Product): ProductAvailability {
   if (product.madeToOrder) return 'made_to_order'
   const stock = totalStock(product)

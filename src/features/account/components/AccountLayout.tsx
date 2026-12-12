@@ -16,6 +16,7 @@ const TABS = [
   { to: ROUTES.favorites, label: 'Favorites', icon: Heart, end: false },
 ]
 
+/** Account area entry: requires a login, then renders the member header and tabs around the nested page. */
 export function AccountLayout() {
   return (
     <RequireAuth>
