@@ -152,17 +152,6 @@ To reproduce: `npm run build && npm run preview`, then `npx lighthouse http://lo
 
 The app is a static single-page app: build with `npm run build` and publish `dist/`. `public/_redirects` (`/* /index.html 200`) makes deep links such as `/products/...` work on Netlify; other hosts need an equivalent fallback to `index.html`.
 
-## Team roles
-
-Fill in before submission.
-
-| Name | Role | Contributions |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 ## Docs
 
 - [`PROJECT_STATUS.md`](PROJECT_STATUS.md): current state, roadmap, next milestone

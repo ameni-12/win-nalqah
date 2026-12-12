@@ -25,7 +25,7 @@ Done
 - Objective 4 (frontend finalization and optimization): contact page (`/contact`, validated form, mock persistence, unit-tested schema); CSS-only entrance animations and hover/press effects with a global `prefers-reduced-motion` rule; accessibility pass (`lang="en"`, WCAG AA contrast fixes, one `h1` per page, heading order); performance pass (non-blocking fonts, `robots.txt`, Open Graph tags). Lighthouse (mobile, production build, 2026-12-12): home 99 / 100 / 100 / 100, shops 98 / 100 / 100 / 100, contact 100 / 100 / 100 / 100 (performance / accessibility / best practices / SEO). `public/_redirects` for Netlify. 68 unit tests.
 
 Remaining for Objective 4 (by hand)
-- Test on Chrome, Firefox and a real phone; fill in the team roles table in the README; deploy (Netlify or Vercel).
+- Test on Chrome, Firefox and a real phone; deploy (Netlify or Vercel).
 - Pages in the Objective 2 sitemap that don't exist yet: Promotions, Map, Admin space (not started; the map needs a new dependency).
 - Possible further optimization: hero images are served larger (640 px) than displayed (about 150 px on mobile); resizing them would save about 75 KB.
 
