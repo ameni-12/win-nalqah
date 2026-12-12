@@ -37,8 +37,8 @@ function AccountShell() {
         <Container className="relative flex flex-wrap items-center gap-5 py-10">
           <UserAvatar name={user.name} size="lg" className="ring-4 ring-white/10" />
           <div className="min-w-0 flex-1">
-            <p className="flex flex-wrap items-center gap-2">
-              <span className="font-display text-2xl font-semibold text-white sm:text-3xl">{user.name}</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="font-display text-2xl font-semibold text-white sm:text-3xl">{user.name}</h1>
               <span
                 className={cn(
                   'inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold',
@@ -48,7 +48,7 @@ function AccountShell() {
                 {user.role === 'seller' && <Store className="size-3.5" aria-hidden="true" />}
                 {user.role === 'seller' ? 'Seller' : 'Customer'}
               </span>
-            </p>
+            </div>
             <p className="mt-1 text-sm text-beige/70">
               {user.email} · Member since {formatMonthYear(user.createdAt)}
             </p>

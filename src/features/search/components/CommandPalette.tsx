@@ -275,7 +275,7 @@ function CommandPalette({ initialQuery, onClose }: { initialQuery: string; onClo
           maxLength={100}
           onChange={(event) => changeQuery(event.target.value)}
           onKeyDown={onKeyDown}
-          className="h-16 min-w-0 flex-1 bg-transparent text-lg text-ink outline-none placeholder:text-muted/70 focus-visible:outline-none"
+          className="h-16 min-w-0 flex-1 bg-transparent text-lg text-ink outline-none placeholder:text-muted focus-visible:outline-none"
         />
         {isFetching && hasQuery && <Loader2 className="size-5 shrink-0 animate-spin text-turquoise-700" aria-hidden="true" />}
         {query && (
