@@ -51,10 +51,11 @@
   }
 
   /*
-   * Page entrance: every top-level block of a freshly rendered page fades in and slides up a few pixels.
+   * Page entrance: after an in-app navigation (see useNavigationAnimation), every top-level block of the new
+   * page fades in and slides up a few pixels. Not on first load, so it never delays the largest contentful paint.
    * `backwards` (not `both`) leaves no transform behind afterwards, so fixed/sticky children are unaffected.
    */
-  #main > * {
+  html[data-navigated] #main > * {
     animation: fade-up 350ms ease-out backwards;
   }
 }

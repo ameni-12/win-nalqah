@@ -1,4 +1,5 @@
 import { Outlet, ScrollRestoration } from 'react-router-dom'
+import { useNavigationAnimation } from '@/hooks/useNavigationAnimation'
 import { CartDrawer } from '@/features/cart/components/CartDrawer'
 import { CommandPaletteProvider } from '@/features/search/components/CommandPalette'
 import { Toaster } from '@/components/ui/Toaster'
@@ -7,6 +8,7 @@ import { NavigationProgress } from './NavigationProgress'
 import { Navbar } from './Navbar'
 
 export function RootLayout() {
+  useNavigationAnimation()
   return (
     <CommandPaletteProvider>
       <div className="flex min-h-svh flex-col">
