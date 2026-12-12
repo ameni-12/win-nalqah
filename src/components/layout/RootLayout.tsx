@@ -1,4 +1,5 @@
 import { Outlet, ScrollRestoration } from 'react-router-dom'
+import { useNavigationAnimation } from '@/hooks/useNavigationAnimation'
 import { CartDrawer } from '@/features/cart/components/CartDrawer'
 import { CommandPaletteProvider } from '@/features/search/components/CommandPalette'
 import { Toaster } from '@/components/ui/Toaster'
@@ -6,7 +7,9 @@ import { Footer } from './Footer'
 import { NavigationProgress } from './NavigationProgress'
 import { Navbar } from './Navbar'
 
+/** Shell shared by every route: skip link, navbar, page outlet, footer and global overlays (cart drawer, toasts). */
 export function RootLayout() {
+  useNavigationAnimation()
   return (
     <CommandPaletteProvider>
       <div className="flex min-h-svh flex-col">

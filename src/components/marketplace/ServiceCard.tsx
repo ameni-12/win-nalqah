@@ -20,7 +20,7 @@ export function ServiceCard({ service, showShop = true }: ServiceCardProps) {
   const nextSlot = useMemo(() => getNextSlot(service, now), [service, now])
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white transition-shadow hover:shadow-card">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white card-lift hover:shadow-card">
       <div className="relative overflow-hidden">
         <MediaImage
           src={service.images[0]}

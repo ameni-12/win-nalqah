@@ -67,7 +67,7 @@ export function ShopsPage() {
               isError={isError}
               onRetry={() => void refetch()}
               getKey={(shop) => shop.id}
-              renderItem={(shop) => <ShopCard shop={shop} />}
+              renderItem={(shop) => <ShopCard shop={shop} headingLevel="h2" />}
               skeleton={<ShopCardSkeleton />}
               skeletonCount={PAGE_SIZE}
               emptyMessage="No shops match your filters."

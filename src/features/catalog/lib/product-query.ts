@@ -23,6 +23,7 @@ export const PRICE_RANGE_OPTIONS = [
   { value: '500-', label: 'Over 500 DT' },
 ] as const
 
+/** Turns a price-range option such as "50-100" into min/max bounds; an unknown or empty value means no filter. */
 export function parsePriceRange(value: string): Pick<ProductQuery, 'minPrice' | 'maxPrice'> {
   if (!PRICE_RANGE_OPTIONS.some((option) => option.value === value) || !value) return {}
   const [min, max] = value.split('-')

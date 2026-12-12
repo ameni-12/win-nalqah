@@ -20,6 +20,7 @@ npm run dev        # http://localhost:5173
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | ESLint |
 | `npm test` | Unit tests (Vitest); `npm run test:watch` while developing |
+| `npm run seed:generate` / `seed:check` | Regenerate / verify the backend seed data set |
 
 ### Environment
 
@@ -62,6 +63,9 @@ You can also register new accounts. Mock data is stored in your browser's `local
 - Send a booking request (no payment; you pay at the shop). The simulated shop answers after about 20 seconds: it confirms, or, for private appointments from 16:00, suggests an earlier time you can accept or decline.
 - **My reservations** shows upcoming, past and cancelled bookings, with cancel and **Add to calendar** (.ics).
 
+**Help**
+- **Contact** (`/contact`): a validated form (name, email, subject, message). Messages are saved in the browser's mock database in mock mode; signed-in visitors get name and email prefilled.
+
 **Coming next:** seller onboarding and the seller dashboard, then admin, backend and AI features.
 
 ## Tech stack
@@ -79,6 +83,7 @@ src/
     auth/         login, register, session, RequireAuth
     cart/         cart store and drawer
     catalog/      shops, products, services, categories
+    contact/      contact form, schema and service
     favorites/    favorites API, heart button, page
     home/         landing page sections
     orders/       checkout (with re-pricing), orders list, order details
@@ -118,6 +123,45 @@ Services define the contract the backend must implement. Connecting the backend 
 - Prices are in TND; format with `formatPrice` / `formatServicePrice` from `lib/format.ts`.
 - Accessibility: labelled controls, keyboard support for menus, dialogs and radio groups, and reduced-motion respected for animations.
 - Work happens on `feat/*` branches; `PROJECT_STATUS.md` is updated at the end of each milestone.
+
+## Accessibility and performance
+
+**Accessibility**
+- One `h1` per page, labelled form controls with linked error messages, `aria-label` on icon-only buttons, descriptive `alt` text, and a "Skip to content" link.
+- Dialogs (cart, search, booking) use the native `<dialog>`: focus is trapped, Escape closes, and focus returns to the trigger.
+- Colour pairs were checked against WCAG AA (4.5:1 for normal text); the `turquoise-700` token and placeholder colour were adjusted where they failed.
+- Animations are light, CSS-only, and switched off for visitors who set `prefers-reduced-motion: reduce`.
+- `<html lang="en">` matches the UI language.
+
+**Performance**
+- Every page except the home page is code-split (lazy routes); mock data is a separate chunk loaded only in mock mode.
+- Images are WebP, lazy-loaded below the fold, and the hero image is loaded with high priority.
+- Google Fonts load without blocking the first render; the page entrance animation only runs after the first in-app navigation, so it never delays the largest contentful paint.
+
+**Lighthouse** (mobile profile, production build served by `npm run preview`, headless Chrome, 2026-12-12; scores vary a little between runs):
+
+| Page | Performance | Accessibility | Best practices | SEO |
+|---|---|---|---|---|
+| Home `/` | 99 | 100 | 100 | 100 |
+| Shops `/shops` | 98 | 100 | 100 | 100 |
+| Contact `/contact` | 100 | 100 | 100 | 100 |
+
+To reproduce: `npm run build && npm run preview`, then `npx lighthouse http://localhost:4173 --only-categories=performance,accessibility,best-practices,seo`.
+
+## Deployment
+
+The app is a static single-page app: build with `npm run build` and publish `dist/`. `public/_redirects` (`/* /index.html 200`) makes deep links such as `/products/...` work on Netlify; other hosts need an equivalent fallback to `index.html`.
+
+## Team roles
+
+Fill in before submission.
+
+| Name | Role | Contributions |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 ## Docs
 

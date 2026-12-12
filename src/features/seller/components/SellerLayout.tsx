@@ -13,6 +13,7 @@ const TABS = [
   { to: ROUTES.sellerVerification, label: 'Verification', icon: ShieldCheck, end: false },
 ]
 
+/** Seller area entry: restricts it to the seller role and renders the workspace shell. */
 export function SellerLayout() {
   return (
     <RequireRole role="seller">
@@ -65,10 +66,10 @@ function SellerShell() {
           </span>
           <div className="min-w-0 flex-1">
             <p className="text-xs font-semibold tracking-wide text-amber uppercase">Seller workspace</p>
-            <p className="mt-1 flex flex-wrap items-center gap-2">
-              <span className="font-display text-2xl font-semibold text-white sm:text-3xl">{shop.name}</span>
+            <div className="mt-1 flex flex-wrap items-center gap-2">
+              <h1 className="font-display text-2xl font-semibold text-white sm:text-3xl">{shop.name}</h1>
               <VerificationBadge status={shop.verification.status} />
-            </p>
+            </div>
             <p className="mt-1 text-sm text-beige/70">
               {shop.category.name} · {shop.location.city}
             </p>

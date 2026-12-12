@@ -57,6 +57,10 @@ export const router = createBrowserRouter([
         lazy: () => import('@/features/search/pages/SearchPage').then((m) => ({ Component: m.SearchPage })),
       },
       {
+        path: ROUTES.contact,
+        lazy: () => import('@/features/contact/pages/ContactPage').then((m) => ({ Component: m.ContactPage })),
+      },
+      {
         path: ROUTES.login,
         lazy: () => import('@/features/auth/pages/LoginPage').then((m) => ({ Component: m.LoginPage })),
       },

@@ -3,7 +3,7 @@
 **Model:** hybrid local marketplace — product orders, service reservations, direct communication.
 **Scope:** customer, seller, admin and AI features. Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Features: [`docs/FEATURE_MATRIX.md`](docs/FEATURE_MATRIX.md).
 
-_Last updated: 2026-11-28_
+_Last updated: 2026-12-12_
 
 Backend groundwork: an Express + TypeScript + MongoDB API in `server/` serving the public catalogue (`/api/v1`: categories, shops, products, services, occupancy, search) with the same contract as the frontend mocks; in-memory MongoDB auto-seeded in development; 24 API tests. Seed data set (`server/seed/`): 46 shops across all 24 governorates, 236 products, 27 services, 220 orders, 180 reservations, 209 reviews. Deterministic generator + consistency checker (`npm run seed:generate`, `npm run seed:check`).
 
@@ -21,6 +21,13 @@ Done
 - Phase 3.2 (service bookings + hardening): two-week slot picker with live seat counts and party size; booking requests with server-side capacity/slot/double-booking checks; simulated shop answers (confirm or propose an earlier time); My reservations with accept/decline proposal, cancel and .ics export. Hardening: all pages moved into `features/`; mocks lazy-loaded via `loadMocks()` and hashed mock passwords; checkout re-pricing with a change notice and 409 on stale carts; Vitest with 47 unit tests over business rules.
 
 - Phase 2.2 + 4.1 (seller onboarding + workspace shell): `/seller/*` behind a seller-role guard (`RequireRole`); four-step onboarding wizard (shop details, location & contact, weekly opening hours, review) creating the shop through `POST /seller/shop`; new shops appear immediately in the public catalogue, search and category counts; verification request (`unverified → pending`) with document type and registration number; seller dashboard with today's orders/bookings/revenue, awaiting-reply counts, 7-day revenue chart, upcoming bookings and recent orders. The demo seller owns Couture Lella with a week of seeded bookings. 63 unit tests.
+
+- Objective 4 (frontend finalization and optimization): contact page (`/contact`, validated form, mock persistence, unit-tested schema); CSS-only entrance animations and hover/press effects with a global `prefers-reduced-motion` rule; accessibility pass (`lang="en"`, WCAG AA contrast fixes, one `h1` per page, heading order); performance pass (non-blocking fonts, `robots.txt`, Open Graph tags). Lighthouse (mobile, production build, 2026-12-12): home 99 / 100 / 100 / 100, shops 98 / 100 / 100 / 100, contact 100 / 100 / 100 / 100 (performance / accessibility / best practices / SEO). `public/_redirects` for Netlify. 68 unit tests.
+
+Remaining for Objective 4 (by hand)
+- Test on Chrome, Firefox and a real phone; fill in the team roles table in the README; deploy (Netlify or Vercel).
+- Pages in the Objective 2 sitemap that don't exist yet: Promotions, Map, Admin space (not started; the map needs a new dependency).
+- Possible further optimization: hero images are served larger (640 px) than displayed (about 150 px on mobile); resizing them would save about 75 KB.
 
 Remaining gaps
 - Ratings are typed but not displayed (reviews arrive in phase 3).

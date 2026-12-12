@@ -7,9 +7,15 @@ import { FavoriteButton } from '@/features/favorites/components/FavoriteButton'
 import { MediaImage } from '@/components/ui/MediaImage'
 import { ShopAvatar } from './ShopAvatar'
 
-export function ShopCard({ shop }: { shop: Shop }) {
+interface ShopCardProps {
+  shop: Shop
+  /** Heading level of the shop name; use `h2` on pages whose cards directly follow the page h1. */
+  headingLevel?: 'h2' | 'h3'
+}
+
+export function ShopCard({ shop, headingLevel: Heading = 'h3' }: ShopCardProps) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white transition-shadow hover:shadow-card">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-white card-lift hover:shadow-card">
       <div className="relative">
         <div className="overflow-hidden">
           <MediaImage
@@ -25,12 +31,12 @@ export function ShopCard({ shop }: { shop: Shop }) {
 
       <div className="flex flex-1 flex-col px-5 pt-9 pb-5">
         <p className="text-xs font-semibold tracking-wide text-brown uppercase">{shop.category.name}</p>
-        <h3 className="mt-1.5 flex items-center gap-1.5 text-xl font-semibold">
+        <Heading className="mt-1.5 flex items-center gap-1.5 text-xl font-semibold">
           {shop.name}
           {shop.isVerified && (
             <BadgeCheck className="size-5 shrink-0 text-turquoise-700" aria-label="Verified shop" role="img" />
           )}
-        </h3>
+        </Heading>
         <p className="mt-1.5 flex items-center gap-1.5 text-sm font-medium text-ink">
           <MapPin className="size-4 text-turquoise-700" aria-hidden="true" />
           {formatLocation(shop.location)}

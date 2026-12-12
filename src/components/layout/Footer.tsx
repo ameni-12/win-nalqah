@@ -14,6 +14,10 @@ const FOOTER_SECTIONS = [
     ],
   },
   {
+    title: 'Help',
+    links: [{ to: ROUTES.contact, label: 'Contact us' }],
+  },
+  {
     title: 'Sellers',
     links: [
       { to: ROUTES.register, label: 'Open your shop' },
@@ -25,7 +29,7 @@ const FOOTER_SECTIONS = [
 export function Footer() {
   return (
     <footer className="bg-navy text-beige/80">
-      <Container className="grid gap-10 py-14 md:grid-cols-[1.5fr_1fr_1fr]">
+      <Container className="grid gap-10 py-14 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
         <div className="max-w-sm space-y-4">
           <Logo tone="light" />
           <p className="text-sm leading-relaxed">

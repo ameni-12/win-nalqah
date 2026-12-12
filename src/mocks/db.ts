@@ -2,6 +2,7 @@
 // Tables live in localStorage so accounts, favorites, orders and reservations survive reloads;
 // falls back to memory when storage is unavailable.
 import type { Favorite, Order, Reservation, User } from '@/types/account'
+import type { ContactMessage } from '@/types/contact'
 import type { SellerShop } from '@/types/seller'
 import { seedDemoShopBookings } from './demo-bookings'
 import { mockShops } from './shops'
@@ -171,6 +172,7 @@ const TABLES = {
   orders: 'wn:mock:orders',
   reservations: 'wn:mock:reservations:v2',
   sellerShops: 'wn:mock:seller-shops',
+  contactMessages: 'wn:mock:contact-messages',
 }
 
 export const db = {
@@ -199,6 +201,11 @@ export const db = {
   sellerShops: {
     all: () => readTable(TABLES.sellerShops, seedSellerShops),
     save: (shops: SellerShop[]) => writeTable(TABLES.sellerShops, shops),
+  },
+  /** Messages sent through the contact form; starts empty (no fake visitors). */
+  contactMessages: {
+    all: () => readTable<ContactMessage[]>(TABLES.contactMessages, () => []),
+    save: (messages: ContactMessage[]) => writeTable(TABLES.contactMessages, messages),
   },
 }
 

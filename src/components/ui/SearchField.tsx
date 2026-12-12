@@ -53,7 +53,7 @@ export function SearchField({ value, onChange, label, placeholder, debounceMs = 
         autoComplete="off"
         maxLength={100}
         onChange={(event) => update(event.target.value)}
-        className="h-13 w-full rounded-full border border-line bg-white pr-12 pl-12 text-base text-ink shadow-sm transition-colors placeholder:text-muted/80 hover:border-navy/30 focus-visible:border-turquoise [&::-webkit-search-cancel-button]:hidden"
+        className="h-13 w-full rounded-full border border-line bg-white pr-12 pl-12 text-base text-ink shadow-sm transition-colors placeholder:text-muted hover:border-navy/30 focus-visible:border-turquoise [&::-webkit-search-cancel-button]:hidden"
       />
       {draft && (
         <button
