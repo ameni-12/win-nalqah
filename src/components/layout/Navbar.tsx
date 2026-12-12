@@ -17,6 +17,8 @@ const NAV_LINKS = [
   { to: ROUTES.products, label: 'Products' },
   { to: ROUTES.services, label: 'Services' },
   { to: ROUTES.categories, label: 'Categories' },
+  // `wideOnly`: shown in the desktop bar from 1280px up (it stays readable); always in the mobile menu.
+  { to: ROUTES.contact, label: 'Contact', wideOnly: true },
 ] as const
 
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
@@ -56,7 +58,7 @@ export function Navbar() {
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-1">
             {NAV_LINKS.map((link) => (
-              <li key={link.to}>
+              <li key={link.to} className={'wideOnly' in link ? 'hidden xl:block' : undefined}>
                 <NavLink to={link.to} className={navLinkClass}>
                   {link.label}
                 </NavLink>

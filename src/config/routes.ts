@@ -8,6 +8,7 @@ export const ROUTES = {
   serviceDetails: '/services/:serviceId',
   categories: '/categories',
   search: '/search',
+  contact: '/contact',
   login: '/login',
   register: '/register',
   account: '/account',
